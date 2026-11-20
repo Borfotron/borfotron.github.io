@@ -1,4 +1,690 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+Brutal Skirmish added.
+Blazing Crescendo added.
+Legionary Charge added.
+Facebreaker added.
+Bout Security added.
+Navori Bladescout added.
+Guardian Tree added.
+Deadly Dance added.
+Spirit Tree's Guidance added.
+Emerald Awakener added.
+Forest added.
+Island added.
+Mountain added.
+Plains added.
+Swamp added.
+Wastes added.
+afsdgadsfgearg added.
+Sai'nen Thousand-Tailed added.
+Iron Ballista added.
+Rare White 1-Drop added.
+Bard's Intervention added.
+Sion, Undead Juggernaut added.
+AHRI added.
+Rare White 4-Drop added.
+Yasuo, the Unforgiven added.
+Fallen Rider added.
+Reckless Trifarian added.
+
+CR08 Medium Creature removed.
+CR10 Noncreature removed.
+CR12 Noncreature removed.
+CR13 Noncreature removed.
+CR14 Noncreature removed.
+CG05 Small Creature removed.
+CG06 Small Creature removed.
+CG09 Large Creature removed.
+CG12 Noncreature removed.
+CG13 Noncreature removed.
+CG14 Noncreature removed.
+CL04 Noncreature removed.
+CL09 Noncreature removed.
+CL10 Noncreature removed.
+CL11 Noncreature removed.
+CL14 Noncreature removed.
+CL17 Noncreature removed.
+UW15 Noncreature removed.
+UU06 Large Creature removed.
+UR04 Small Creature removed.
+Cithria of Cloudfield removed.
+RW10 Noncreature removed.
+RR01 Small Creature removed.
+RR09 Large Creature removed.
+RM10 Medium Creature removed.
+MM08 Large Creature removed.
+Garen, Might of Demacia removed.
+
+Black Rose Pigeons
+rules_text: Flying
+As long as you've drawn two or more cards this turn, this creature gets +2/+0. => Flying
+As long as you've drawn two or more cards this turn, this creature gets +1/+0.
+pt: 2/2 => 2/3
+
+Fae Bladetwirler
+rules_text: Vigilance
+Whenever a creature leaves the battlefield without dying, put a +1/+1 counter on this creature. This ability triggers only once each turn. => Vigilance
+Whenever a creature leaves the battlefield without dying during your turn, put a +1/+1 counter on this creature. This ability triggers only once each turn.
+
+Rivershaper
+rules_text: When this creature enters, draw a card. => Prowess
+When this creature enters, draw a card.
+pt: 2/2 => 1/2
+
+Claws of the Dragon
+cost: {3}{UR} => {4}{UR}
+rules_text: Prowess
+This creature costs {2} less to cast if you've cast another spell this turn. => Prowess, prowess [i](Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn twice.)[/i]
+pt: 3/3 => 4/4
+
+Royal Shimmerwing
+rules_text: Vigilance
+When this creature enters, surveil 2. [i](Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)[/i] => Flash
+Flying, vigilance
+When this creature enters, untap target creature you control. Surveil 1.
+pt: 3/3 => 3/2
+
+Gruesome Theatre
+cost: {4}{U} => {3}{U}{U}
+rules_text: The owner of target creature puts it into their library fourth from the top.
+Basic landcycling {2} => The owner of target creature puts it into their library fourth from the top or on the bottom.
+Basic landcycling {2}
+
+Moral Support
+rules_text: Exile target creature you control, then return that card to the battlefield under its owner's control. If it's a Ninja, put a +1/+1 counter on it. => Exile target creature you control, then return that card to the battlefield under its owner's control. The top card of your library enters the spirit realm. [i](Look at it, then exile it face down. You may pay {7} once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)[/i]
+
+Deny
+rules_text: Choose one — 
+• Counter target spell unless its controller pays {2}.
+• Counter target activated or triggered ability from a nonland source. => Choose one — 
+• Counter target spell unless its controller pays {2}.
+• Counter target activated or triggered ability from a nonland source unless its controller pays {2}.
+
+Manasoul Student
+rules_text: Defender
+Whenever you cast your first noncreature spell each turn, add {U}. Until end of turn, this creature can attack as though it didn't have defender. => Defender
+Whenever you cast a noncreature spell, add {U}. Until end of turn, this creature can attack as though it didn't have defender. This ability triggers only once each turn.
+
+Prancing Sea Spirits
+rules_text: Flash
+{1}{U}, Discard this card: The top two cards of your library enter the spirit realm. [i](Look at them, then exile them face down. You may pay {7} once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)[/i] => Flash
+{1}{U}, Discard this card: Up to one target creature gets -2/-0 until end of turn. The top two cards of your library enter the spirit realm. [i](Look at them, then exile them face down. You may pay {7} once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)[/i]
+
+Legion Rearguard
+rules_text: This creature can't block. => This creature can't block unless you control another Soldier.
+
+Shadow Fiend
+rules_text: Sneak {1}{WB}{WB} [i](You may cast this spell for {1}{WB}{WB} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+You may cast this creature from your graveyard for its sneak cost. If you do, it enters with a finality counter. => Sneak {2}{WB}{WB} [i](You may cast this spell for {2}{WB}{WB} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+You may cast this card from your graveyard for its sneak cost.
+
+Armored Tuskrider
+rules_text: Menace
+Whenever this creature attacks, you may sacrifice another creature or discard a card. If you do, draw a card and put a +1/+1 counter on this creature.
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i] => Menace
+Whenever this creature enters or attacks, you may sacrifice another creature or discard a card. If you do, draw a card and put a +1/+1 counter on this creature.
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i]
+pt: 5/4 => 4/4
+
+Elegant Edge
+rules_text: Formation [i](Whenever you cast your second spell each turn, you may activate one of this creature's abilities without paying its costs.)[/i]
+{4}{R}: Put a +1/+1 counter on this creature. => Formation [i](Whenever you cast your second spell each turn, you may activate one of this creature's abilities without paying its costs.)[/i]
+At the beginning of combat on your turn, if you control a creature with power 4 or greater, this creature gains menace until end of turn.
+{4}{R}: Put a +1/+1 counter on this creature.
+
+Solemn Stagehand
+rules_text: Whenever you cast your first noncreature spell each turn, put a +1/+1 counter on this creature. => This creature has first strike during your turn.
+Whenever you cast your first noncreature spell each turn, put a +1/+1 counter on this creature.
+
+Harsh Winds
+rules_text: Enchant creature
+When this Aura enters, tap enchanted creature and put three stun counters on it.
+Whenever enchanted creature becomes untapped, destroy it. => Enchant creature
+When this Aura enters, tap enchanted creature.
+Enchanted creature doesn't untap during its controller's untap step, and its activated abilities can't be activated.
+
+Shrieking Spinner
+cost: {1}{R} => {2}{R}
+pt: 2/2 => 3/3
+
+Trifarian Shieldbreaker
+
+Legion Grenadier
+
+Greenglade Duo
+rules_text: The first time this creature attacks, it can't be blocked until end of turn.
+{6}: Create a 1/1 white Ninja creature token with “The first time this creature attacks, it can't be blocked until end of turn.” When you do, put a +1/+1 counter on target Ninja you control. => The first time this creature attacks, it can't be blocked until end of turn.
+{6}: Create a 1/1 white Ninja creature token with “This creature can't be blocked as long as it hasn't dealt damage.” When you do, put a +1/+1 counter on target Ninja you control.
+
+Greenglade Lookout
+
+Inspiring Mentor
+
+Kindly Tavernkeeper
+
+Pit Professional
+
+CG10 Noncreature
+type:  => Instant
+rules_text:  => Kicker {4} [i](You may pay an additional {4} as you cast this spell.)[/i]
+Target creature you control fights target creature you don't control. If this spell was kicked, put two +1/+1 counters on the creature you control.
+
+CG11 Noncreature
+
+CA01 Small Creature
+
+CA02 MediumWall Creature
+
+CA03 Large Creature
+
+CA04 Noncreature
+
+CA05 Noncreature
+
+CA06 Noncreature
+
+CA07 Noncreature
+
+CA08 Noncreature
+
+CL01 Noncreature
+
+CL02 Noncreature
+
+CL03 Noncreature
+
+CL05 Noncreature
+
+CL06 Noncreature
+
+CL07 Noncreature
+
+CL08 Noncreature
+
+CL12 Noncreature
+
+CL13 Noncreature
+
+CL15 Noncreature
+
+CL16 Noncreature
+
+CL18 Noncreature
+
+Kinkou Student
+
+UW02 Small Creature
+
+UW03 Small Creature
+
+UW04 Small Creature
+
+UW05 Small Creature
+
+UW06 Small Creature
+
+UW07 Small Creature
+
+Shadow Apprentice
+
+UW09 Medium Creature
+
+UW10 Medium Creature
+
+UW11 Medium Creature
+
+UW12 Medium Creature
+
+UW13 Noncreature
+
+Honor
+
+UW16 Noncreature
+
+UW17 Noncreature
+
+UU01 Small Creature
+
+UU02 Small Creature
+
+Ionian Hookmaster
+
+Solitary Monk
+
+UU05 Large Creature
+
+UU07 Noncreature
+
+UU08 Noncreature
+
+UU09 Noncreature
+
+Shadow Assassin
+
+UU11 Noncreature
+
+UU12 Noncreature
+
+UU13 Noncreature
+
+UU14 Noncreature
+
+UU15 Noncreature
+
+UU16 Noncreature
+
+UB01 Small Creature
+
+Legion Saboteur
+
+UB03 Small Creature
+
+UB04 Small Creature
+
+UB05 Small Creature
+
+Hapless Aristocrat
+
+Arachnoid Host
+
+UB08 Medium Creature
+
+UB09 Medium Creature
+
+UB10 Medium Creature
+
+UB11 Medium Creature
+
+UB12 Noncreature
+
+UB13 Noncreature
+
+UB14 Noncreature
+
+UB15 Noncreature
+
+UB16 Noncreature
+
+UR01 Small Creature
+
+Arena Battlecaster
+rules_text: When this creature attacks, other creatures you control get +1/+0 until end of turn. => Whenever this creature attacks, other creatures you control get +1/+0 until end of turn.
+
+Trifarian Hopeful
+
+Legion Marauder
+rules_text: When this creature attacks, you get a legion counter.
+This creature gets +1/+1 for each legion counter you have.
+A deck can have any number of cards named Legion Marauder. => Whenever this creature attacks, you get a legion counter.
+This creature gets +1/+1 for each legion counter you have.
+A deck can have any number of cards named Legion Marauder.
+
+UR06 Medium Creature
+
+UR07 Medium Creature
+
+Horns of the Dragon
+
+UR09 Noncreature
+
+UR10 Noncreature
+
+Swain's Vision
+
+UR12 Noncreature
+
+UR13 Noncreature
+
+UR14 Noncreature
+
+UR15 Noncreature
+
+UR16 Noncreature
+
+UG01 Small Creature
+
+UG02 Small Creature
+
+UG03 Small Creature
+
+UG04 Small Creature
+
+UG05 Small Creature
+
+UG06 Medium Creature
+
+Scaled Snapper
+
+UG08 Medium Creature
+
+UG09 Large Creature
+
+UG10 Large Creature
+
+UG11 Noncreature
+
+UG12 Noncreature
+
+UG13 Noncreature
+
+UG14 Noncreature
+
+UG15 Noncreature
+
+UG16 Noncreature
+
+Greenglade Caretaker
+
+UM02 Small Creature
+
+Eye of the Dragon
+
+Cloud Drinker
+
+UM05 Small Creature
+
+Kinkou Wayfinder
+
+UM07 Small Creature
+
+Windsinger
+
+Legion General
+
+UM10 Small Creature
+
+Scales of the Dragon
+
+UM12 Medium Creature
+
+Silent Shadowseer
+
+Thorn of the Rose
+
+UM16 Medium Creature
+
+Navori Highwaymen
+
+UM18 Large Creature
+
+UM19 Large Creature
+
+UM20 Large Creature
+
+UA01 SmallWall Creature
+
+UA02 Large Creature
+
+UA03 Noncreature
+
+UA04 Noncreature
+
+UA05 Noncreature
+
+UL01 Noncreature
+
+UL02 Noncreature
+
+UL03 Noncreature
+
+RW03 Small Creature
+
+RW04 Small Creature
+
+All-Seeing Oracle
+
+RW08 Medium Creature
+
+RW09 Medium Creature
+
+RW11 Noncreature
+
+RW12 Noncreature
+
+RU01 Small Creature
+
+Rare 3-Drop
+
+RU03 Medium Creature
+
+RU04 MediumWall Creature
+
+RU05 Large Creature
+
+RU06 Large Creature
+
+Dancing Droplet
+
+RU08 Noncreature
+
+RU09 Noncreature
+
+RU10 Noncreature
+
+RB01 Small Creature
+
+RB04 Medium Creature
+
+RB05 Medium Creature
+
+RB06 Medium Creature
+
+RB07 Medium Creature
+
+RB08 Large Creature
+
+RB09 Large Creature
+
+RB10 Noncreature
+
+RB11 Noncreature
+
+Death Mark
+
+RR03 Small Creature
+
+RR04 SmallWall Creature
+
+RR05 Medium Creature
+
+RR06 Medium Creature
+
+Trifarian Assessor
+
+Grand Reckoning
+
+RR11 Noncreature
+
+RR12 Noncreature
+
+Riven, the Exile
+
+RG02 Medium Creature
+
+Ivern, the Green Father
+rules_text: Defender, reach
+Ivern enters with a shield counter on him. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i]
+When the last shield counter is removed from Ivern, create Daisy, a legendary 10/10 green Plant creature token with vigilance and trample. => Defender, reach
+Ivern enters with a shield counter on him. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i]
+When the last shield counter is removed from Ivern, create Daisy, a legendary 7/7 green Treefolk creature token with vigilance, reach, and trample.
+pt: 0/10 => 0/7
+
+RG04 MediumWall Creature
+
+RG05 Large Creature
+
+RG06 Noncreature
+
+RG07 Noncreature
+
+RG08 Noncreature
+
+RG09 Noncreature
+
+RM01 Small Creature
+
+RM02 Small Creature
+cost: {W}{U} => {U}{B}
+
+RM03 Small Creature
+
+Draven, Glorious Executioner
+
+Akali, Rogue Assassin
+
+Lissandra, the Last Iceborn
+
+Khada Jhin, the Virtuoso
+
+RM13 MediumWall Creature
+
+RA01 Noncreature
+
+RA02 Noncreature
+
+RA03 Noncreature
+
+RA04 Noncreature
+
+RA05 Noncreature
+
+RA06 Noncreature
+
+RL01 Noncreature
+
+RL02 Noncreature
+
+RL03 Noncreature
+
+RL04 Noncreature
+
+RL05 Noncreature
+
+RL06 Noncreature
+
+RL07 Noncreature
+
+RL08 Noncreature
+
+RX01 Medium Creature
+
+Irelia, the Defiant Blade
+rules_text:  => Whenever you attack, create a tapped and attacking 1/1 colorless Construct Equipment artifact creature token with “Equipped creature gets +1/+0” and reconfigure {1}. You may attach it to Irelia. [i]({1}: Attach to target creature you control; or unattach from a creature. Reconfigure only as a sorcery. While attached, it isn't a creature.)[/i]
+pt:  => 1/2
+
+MU01 Medium Creature
+
+MU02 Medium Creature
+
+MB01 Small Creature
+
+MR01 Large Creature
+
+MR02 Noncreature
+
+MG01 Medium Creature
+
+MG02 LargeWall Creature
+
+MM01 SmallWall Creature
+
+MM02 Medium Creature
+
+MM03 Medium Creature
+
+MM04 Medium Creature
+
+Bard, the Wandering Caretaker
+rules_text: Whenever you activate a loyalty ability of Bard, you may exile target creature. Return that card to the battlefield under its owner's control at the beginning of the next end step.
+[+1]: Create a 1/1 white Spirit creature token named Meep with flying and “When this creature leaves the battlefield, draw a card.”
+[-1]: Bard phases out. [i](Treat it and anything attached to it as though they don't exist until its controller's next turn.)[/i]
+[-3]: Until end of turn, if a permanent entering causes an ability of a permanent you control to trigger, that ability triggers an additional time. => As a loyalty ability of Bard resolves, you may exile target creature. Return that card to the battlefield under its owner's control at the beginning of the next end step.
+[+1]: Create a 1/1 white Spirit creature token named Meep with flying and “When this creature leaves the battlefield, draw a card.”
+[-1]: Bard phases out. [i](Treat it and anything attached to it as though they don't exist until its controller's next turn.)[/i]
+[-3]: Until end of turn, if a permanent entering or leaving the battlefield causes an ability of a permanent you control to trigger, that ability triggers an additional time.
+special_text: Whenever you activate a loyalty ability of Bard, you may exile target creature. Return that card to the battlefield under its owner's control at the beginning of the next end step.
+[+1]: Create a 1/1 white Spirit creature token named Meep with flying and “When this creature leaves the battlefield, draw a card.”
+[-1]: Bard phases out. [i](Treat it and anything attached to it as though they don't exist until its controller's next turn.)[/i]
+[-3]: Until end of turn, if a permanent entering causes an ability of a permanent you control to trigger, that ability triggers an additional time. => As a loyalty ability of Bard resolves, you may exile target creature. Return that card to the battlefield under its owner's control at the beginning of the next end step.
+[+1]: Create a 1/1 white Spirit creature token named Meep with flying and “When this creature leaves the battlefield, draw a card.”
+[-1]: Bard phases out. [i](Treat it and anything attached to it as though they don't exist until its controller's next turn.)[/i]
+[-3]: Until end of turn, if a permanent entering or leaving the battlefield causes an ability of a permanent you control to trigger, that ability triggers an additional time.
+
+Usan, Kinkou Heir
+
+Invasion of Ionia
+
+Yasuo, the Unforgiven
+cost: {2}{W} => {2}{G}{W}{U}
+rules_text: Whenever an effect you control causes a permanent to leave the battlefield without dying, choose a color. Yasuo gets +2/+0 and gains protection from that color until end of turn.
+Tactical [i](When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)[/i] => First strike
+When Yasuo enters, return up to one target creature to its owner's hand.
+If a creature an opponent controls would be returned to its owner's hand, instead Yasuo deals damage equal to his power to that creature.
+pt: 3/4 => 5/4
+
+MM09 Large Creature
+
+MA01 Noncreature
+
+MA02 Noncreature
+
+MX01 Large Creature
+
+RR08
+
+Darius, Hand of Noxus
+
+Shen, the Eye of Twilight
+
+Annie, Burning Child
+
+Sahn-Uzal, Warlord
+cost: {3}{B}{B} => {2}{B}{B}
+rules_text:  => Menace, trample, ward {2}
+As an additional cost to cast this spell, sacrifice a creature.
+Sahn-Uzal escapes transformed.
+Escape—{4}{B}{B}, Exile six other cards from your graveyard. [i](You may cast this card from your graveyard for its escape cost.)[/i]
+pt:  => 7/6
+
+Zed, Master of Shadows
+
+Tail of the Dragon
+
+Black Rose Spy
+
+Lee Sin, the Blind Monk
+cost: {2}{G}{U}{R} => {3}{U}{R}
+pt: 4/5 => 4/4
+
+Minah Swiftfoot
+cost: {4}{W}{U} => {4}{U}{U}
+
+Vastayan Disciple
+
+Wuju Disciple
+
+Imperial Demolitionist
+cost: {3}{R} => {2}{R}
+pt: 3/3 => 2/3
+
+Lady Elise
+
+Sett, the Boss
+
+LeBlanc, the Deceiver
+rules_text: Discard a card: LeBlanc gains hexproof until end of turn and becomes a copy of target creature until end of turn, except she has this ability and the following abilities. Activate only once per turn.
+Tactical [i](When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)[/i] => {WU}, Exile target creature you control: Until end of turn, LeBlanc gains hexproof and becomes a copy of the exiled creature. Return the exiled creature to the battlefield under its owner's control at the beginning of the next end step. Activate only once per turn as a sorcery.
+
+The Darkin Fan
+
+The Wings and the Wave
+
+Precious Pet
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.

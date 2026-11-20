@@ -5,7 +5,7 @@
 			<name>IOI</name>
 			<longname>Invasion of Ionia</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-10-30</releasedate>
+			<releasedate>2026-11-19</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -14,7 +14,7 @@
 			<text>Choose one — 
 • Destroy target creature with power 4 or greater.
 • Surveil 1, then draw a card. (To surveil 1, look at the top card of your library. You may put it into your graveyard.)</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/0.png" num="28">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/0.png" num="29">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -68,7 +68,7 @@ This creature enters with a +1/+1 counter on it if it was cast for its sneak cos
 			<name>Rally the Legion</name>
 			<text>Create a 2/2 red Soldier creature token.
 Flashback {3}{RW} (You may cast this card from your graveyard for its flashback cost. Then exile it.)</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/3.png" num="256">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/3.png" num="255">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -122,7 +122,7 @@ When this creature enters or leaves the battlefield, surveil 1.</text>
 			<text>Vigilance
 When this creature enters, surveil 1.
 Whenever one or more cards leave your graveyard, this creature gets +1/+1 until end of turn.</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/6.png" num="5">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/6.png" num="7">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -161,7 +161,7 @@ Whenever a creature you control leaves the battlefield without dying, this creat
 When this creature enters, choose one — 
 • Return another target permanent you control to its owner&apos;s hand.
 • Exile up to one target card from a graveyard. You gain 2 life.</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/8.png" num="4">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/8.png" num="5">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -180,7 +180,7 @@ When this creature enters, choose one —
 			<text>Flying
 When this creature enters, create two 1/1 white Ninja creature tokens with &quot;This creature can&apos;t be blocked if it hasn&apos;t dealt damage yet.&quot;
 Basic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/9.png" num="8">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/9.png" num="9">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -199,7 +199,7 @@ Basic landcycling {2} ({2}, Discard this card: Search your library for a basic l
 			<text>Choose one — 
 • Put two +1/+1 counters on target creature you control. It gains lifelink and indestructible until end of turn.
 • Return target creature card with mana value 3 or less from your graveyard to the battlefield with an additional +1/+1 counter on it.</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/10.png" num="25">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/10.png" num="26">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -232,7 +232,7 @@ Basic landcycling {2} ({2}, Discard this card: Search your library for a basic l
 			<name>Steel Tempest</name>
 			<text>This spell costs {2} less to cast if it targets a tapped creature.
 Exile target nonland permanent.</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/12.png" num="26">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/12.png" num="27">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -248,8 +248,8 @@ Exile target nonland permanent.</text>
 		<card>
 			<name>Black Rose Pigeons</name>
 			<text>Flying
-As long as you&apos;ve drawn two or more cards this turn, this creature gets +2/+0.</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/13.png" num="250">IOI</set>
+As long as you&apos;ve drawn two or more cards this turn, this creature gets +1/+0.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/13.png" num="249">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -259,14 +259,14 @@ As long as you&apos;ve drawn two or more cards this turn, this creature gets +2/
 				<cmc>3</cmc>
 				<colors>UB</colors>
 				<coloridentity>UB</coloridentity>
-				<pt>2/2</pt>
+				<pt>2/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
 			<name>Fae Bladetwirler</name>
 			<text>Vigilance
-Whenever a creature leaves the battlefield without dying, put a +1/+1 counter on this creature. This ability triggers only once each turn.</text>
+Whenever a creature leaves the battlefield without dying during your turn, put a +1/+1 counter on this creature. This ability triggers only once each turn.</text>
 			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/14.png" num="48">IOI</set>
 			<prop>
 				<layout>normal</layout>
@@ -283,8 +283,9 @@ Whenever a creature leaves the battlefield without dying, put a +1/+1 counter on
 		</card>
 		<card>
 			<name>Rivershaper</name>
-			<text>When this creature enters, draw a card.</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/15.png" num="57">IOI</set>
+			<text>Prowess
+When this creature enters, draw a card.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/15.png" num="58">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -294,7 +295,7 @@ Whenever a creature leaves the battlefield without dying, put a +1/+1 counter on
 				<cmc>3</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
-				<pt>2/2</pt>
+				<pt>1/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -317,27 +318,27 @@ Whenever a creature leaves the battlefield without dying, put a +1/+1 counter on
 		</card>
 		<card>
 			<name>Claws of the Dragon</name>
-			<text>Prowess
-This creature costs {2} less to cast if you&apos;ve cast another spell this turn.</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/17.png" num="251">IOI</set>
+			<text>Prowess, prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn twice.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/17.png" num="250">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Creature — Human Monk</type>
 				<maintype>Creature</maintype>
-				<manacost>3U/R</manacost>
-				<cmc>4</cmc>
+				<manacost>4U/R</manacost>
+				<cmc>5</cmc>
 				<colors>UR</colors>
 				<coloridentity>UR</coloridentity>
-				<pt>3/3</pt>
+				<pt>4/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
 			<name>Royal Shimmerwing</name>
-			<text>Vigilance
-When this creature enters, surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/18.png" num="58">IOI</set>
+			<text>Flash
+Flying, vigilance
+When this creature enters, untap target creature you control. Surveil 1.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/18.png" num="59">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -347,13 +348,13 @@ When this creature enters, surveil 2. (Look at the top two cards of your library
 				<cmc>4</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
-				<pt>3/3</pt>
+				<pt>3/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
 			<name>Gruesome Theatre</name>
-			<text>The owner of target creature puts it into their library fourth from the top.
+			<text>The owner of target creature puts it into their library fourth from the top or on the bottom.
 Basic landcycling {2}</text>
 			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/19.png" num="49">IOI</set>
 			<prop>
@@ -361,7 +362,7 @@ Basic landcycling {2}</text>
 				<side>front</side>
 				<type>Sorcery</type>
 				<maintype>Sorcery</maintype>
-				<manacost>4U</manacost>
+				<manacost>3UU</manacost>
 				<cmc>5</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
@@ -388,8 +389,8 @@ Basic landcycling {2}</text>
 		</card>
 		<card>
 			<name>Moral Support</name>
-			<text>Exile target creature you control, then return that card to the battlefield under its owner&apos;s control. If it&apos;s a Ninja, put a +1/+1 counter on it.</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/21.png" num="52">IOI</set>
+			<text>Exile target creature you control, then return that card to the battlefield under its owner&apos;s control. The top card of your library enters the spirit realm. (Look at it, then exile it face down. You may pay {7} once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/21.png" num="53">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -406,7 +407,7 @@ Basic landcycling {2}</text>
 			<name>Deny</name>
 			<text>Choose one — 
 • Counter target spell unless its controller pays {2}.
-• Counter target activated or triggered ability from a nonland source.</text>
+• Counter target activated or triggered ability from a nonland source unless its controller pays {2}.</text>
 			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/22.png" num="47">IOI</set>
 			<prop>
 				<layout>normal</layout>
@@ -423,7 +424,7 @@ Basic landcycling {2}</text>
 		<card>
 			<name>Manasoul Student</name>
 			<text>Defender
-Whenever you cast your first noncreature spell each turn, add {U}. Until end of turn, this creature can attack as though it didn&apos;t have defender.</text>
+Whenever you cast a noncreature spell, add {U}. Until end of turn, this creature can attack as though it didn&apos;t have defender. This ability triggers only once each turn.</text>
 			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/23.png" num="51">IOI</set>
 			<prop>
 				<layout>normal</layout>
@@ -457,8 +458,8 @@ Whenever you cast your first noncreature spell each turn, add {U}. Until end of 
 		<card>
 			<name>Prancing Sea Spirits</name>
 			<text>Flash
-{1}{U}, Discard this card: The top two cards of your library enter the spirit realm. (Look at them, then exile them face down. You may pay {7} once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/25.png" num="55">IOI</set>
+{1}{U}, Discard this card: Up to one target creature gets -2/-0 until end of turn. The top two cards of your library enter the spirit realm. (Look at them, then exile them face down. You may pay {7} once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/25.png" num="56">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -493,7 +494,7 @@ Whenever you cast your first noncreature spell each turn, add {U}. Until end of 
 			<name>Basilisk Rider</name>
 			<text>Deathtouch
 {1}{BG}, Discard this card: Put a +1/+1 counter and a deathtouch counter on target creature you control.</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/27.png" num="249">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/27.png" num="248">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -509,7 +510,7 @@ Whenever you cast your first noncreature spell each turn, add {U}. Until end of 
 		</card>
 		<card>
 			<name>Legion Rearguard</name>
-			<text>This creature can&apos;t block.</text>
+			<text>This creature can&apos;t block unless you control another Soldier.</text>
 			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/28.png" num="92">IOI</set>
 			<prop>
 				<layout>normal</layout>
@@ -526,9 +527,9 @@ Whenever you cast your first noncreature spell each turn, add {U}. Until end of 
 		</card>
 		<card>
 			<name>Shadow Fiend</name>
-			<text>Sneak {1}{WB}{WB} (You may cast this spell for {1}{WB}{WB} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
-You may cast this creature from your graveyard for its sneak cost. If you do, it enters with a finality counter.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/29.png" num="259">IOI</set>
+			<text>Sneak {2}{WB}{WB} (You may cast this spell for {2}{WB}{WB} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
+You may cast this card from your graveyard for its sneak cost.</text>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/29.png" num="258">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -597,7 +598,7 @@ You may cast this creature from your graveyard for its sneak cost. If you do, it
 		<card>
 			<name>Armored Tuskrider</name>
 			<text>Menace
-Whenever this creature attacks, you may sacrifice another creature or discard a card. If you do, draw a card and put a +1/+1 counter on this creature.
+Whenever this creature enters or attacks, you may sacrifice another creature or discard a card. If you do, draw a card and put a +1/+1 counter on this creature.
 Basic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
 			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/33.png" num="84">IOI</set>
 			<prop>
@@ -609,7 +610,7 @@ Basic landcycling {2} ({2}, Discard this card: Search your library for a basic l
 				<cmc>6</cmc>
 				<colors>B</colors>
 				<coloridentity>B</coloridentity>
-				<pt>5/4</pt>
+				<pt>4/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -698,8 +699,9 @@ Destroy target creature.</text>
 		<card>
 			<name>Elegant Edge</name>
 			<text>Formation (Whenever you cast your second spell each turn, you may activate one of this creature&apos;s abilities without paying its costs.)
+At the beginning of combat on your turn, if you control a creature with power 4 or greater, this creature gains menace until end of turn.
 {4}{R}: Put a +1/+1 counter on this creature.</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/39.png" num="132">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/39.png" num="129">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -715,7 +717,8 @@ Destroy target creature.</text>
 		</card>
 		<card>
 			<name>Solemn Stagehand</name>
-			<text>Whenever you cast your first noncreature spell each turn, put a +1/+1 counter on this creature.</text>
+			<text>This creature has first strike during your turn.
+Whenever you cast your first noncreature spell each turn, put a +1/+1 counter on this creature.</text>
 			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/40.png" num="149">IOI</set>
 			<prop>
 				<layout>normal</layout>
@@ -733,8 +736,8 @@ Destroy target creature.</text>
 		<card>
 			<name>Harsh Winds</name>
 			<text>Enchant creature
-When this Aura enters, tap enchanted creature and put three stun counters on it.
-Whenever enchanted creature becomes untapped, destroy it.</text>
+When this Aura enters, tap enchanted creature.
+Enchanted creature doesn&apos;t untap during its controller&apos;s untap step, and its activated abilities can&apos;t be activated.</text>
 			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/41.png" num="50">IOI</set>
 			<prop>
 				<layout>normal</layout>
@@ -757,11 +760,11 @@ Whenever enchanted creature becomes untapped, destroy it.</text>
 				<side>front</side>
 				<type>Creature — Spider</type>
 				<maintype>Creature</maintype>
-				<manacost>1R</manacost>
-				<cmc>2</cmc>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
-				<pt>2/2</pt>
+				<pt>3/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -786,7 +789,7 @@ Whenever enchanted creature becomes untapped, destroy it.</text>
 			<name>Crowd Favorite</name>
 			<text>Trample
 This creature enters with a +1/+1 counter on it for each other creature you control.</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/44.png" num="131">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/44.png" num="128">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -801,26 +804,10 @@ This creature enters with a +1/+1 counter on it for each other creature you cont
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CR08 Medium Creature</name>
-			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/45.png" num="126">IOI</set>
-			<prop>
-				<layout>normal</layout>
-				<side>front</side>
-				<type>Creature</type>
-				<maintype>Creature</maintype>
-				<manacost>2R</manacost>
-				<cmc>3</cmc>
-				<colors>R</colors>
-				<coloridentity>R</coloridentity>
-			</prop>
-			<tablerow>2</tablerow>
-		</card>
-		<card>
 			<name>Trifarian Shieldbreaker</name>
 			<text>Haste, menace
 Basic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/46.png" num="154">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/45.png" num="154">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -835,20 +822,22 @@ Basic landcycling {2} ({2}, Discard this card: Search your library for a basic l
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CR10 Noncreature</name>
-			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/47.png" num="127">IOI</set>
+			<name>Brutal Skirmish</name>
+			<text>Choose one — 
+• Brutal Skirmish deals 2 damage to target creature.
+• Destroy target artifact.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/46.png" num="127">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type></type>
-				<maintype></maintype>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
 				<manacost>R</manacost>
 				<cmc>1</cmc>
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
 			</prop>
-			<tablerow>1</tablerow>
+			<tablerow>3</tablerow>
 		</card>
 		<card>
 			<name>Legion Grenadier</name>
@@ -856,7 +845,7 @@ Basic landcycling {2} ({2}, Discard this card: Search your library for a basic l
 When this creature dies, choose one — 
 • Discard a card, then draw a card.
 • It deals 1 damage to any target.</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/48.png" num="253">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/47.png" num="252">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -871,58 +860,61 @@ When this creature dies, choose one —
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CR12 Noncreature</name>
-			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/49.png" num="128">IOI</set>
+			<name>Blazing Crescendo</name>
+			<text>Target creature gets +3/+1 until end of turn.
+Exile the top card of your library. Until the end of your next turn, you may play that card.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/48.png" num="126">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type></type>
-				<maintype></maintype>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
 				<manacost>1R</manacost>
 				<cmc>2</cmc>
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
 			</prop>
-			<tablerow>1</tablerow>
+			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>CR13 Noncreature</name>
-			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/50.png" num="129">IOI</set>
+			<name>Legionary Charge</name>
+			<text>Draw a card. If this spell was cast from a graveyard, draw two cards instead.
+Flashback—{1}{R}{R}, Discard a card. (You may cast this card from your graveyard for its flashback cost. Then exile it.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/49.png" num="137">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type></type>
-				<maintype></maintype>
-				<manacost>2R</manacost>
-				<cmc>3</cmc>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
 			</prop>
-			<tablerow>1</tablerow>
+			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>CR14 Noncreature</name>
-			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/51.png" num="130">IOI</set>
+			<name>Facebreaker</name>
+			<text>Kicker {2}{R} (You may pay an additional {2}{R} as you cast this spell.)
+Facebreaker deals 3 damage to target creature. If this spell was kicked, it deals 6 damage to that creature instead.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/50.png" num="130">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type></type>
-				<maintype></maintype>
-				<manacost>4R</manacost>
-				<cmc>5</cmc>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
 			</prop>
-			<tablerow>1</tablerow>
+			<tablerow>3</tablerow>
 		</card>
 		<card>
 			<name>Greenglade Duo</name>
 			<text>The first time this creature attacks, it can&apos;t be blocked until end of turn.
-{6}: Create a 1/1 white Ninja creature token with &quot;The first time this creature attacks, it can&apos;t be blocked until end of turn.&quot; When you do, put a +1/+1 counter on target Ninja you control.</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/52.png" num="174">IOI</set>
+{6}: Create a 1/1 white Ninja creature token with &quot;This creature can&apos;t be blocked as long as it hasn&apos;t dealt damage.&quot; When you do, put a +1/+1 counter on target Ninja you control.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/51.png" num="170">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -939,7 +931,7 @@ When this creature dies, choose one —
 		<card>
 			<name>Greenglade Lookout</name>
 			<text>When this creature enters, the top card of your library enters the spirit realm. (Look at it, then exile it face down. You may pay {7} once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/53.png" num="175">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/52.png" num="171">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -956,7 +948,7 @@ When this creature dies, choose one —
 		<card>
 			<name>Inspiring Mentor</name>
 			<text>When this creature enters, create a 1/1 white Ninja creature token with &quot;This creature can&apos;t be blocked if it hasn&apos;t dealt damage yet.&quot;</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/54.png" num="11">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/53.png" num="11">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -971,41 +963,45 @@ When this creature dies, choose one —
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CG05 Small Creature</name>
-			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/55.png" num="166">IOI</set>
+			<name>Bout Security</name>
+			<text>Whenever this creature or another creature you control with power 4 or greater enters, target creature gets +1/+0 and gains trample until end of turn.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/54.png" num="165">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature</type>
+				<type>Creature — Human Mercenary</type>
 				<maintype>Creature</maintype>
 				<manacost>2G</manacost>
 				<cmc>3</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
+				<pt>2/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CG06 Small Creature</name>
-			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/56.png" num="167">IOI</set>
+			<name>Navori Bladescout</name>
+			<text>Sneak {3}{G} (You may cast this spell for {3}{G} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
+Trample
+This creature enters with an additional +1/+1 counter on it for each kind of counter among permanents you control.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/55.png" num="177">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature</type>
+				<type>Creature — Yordle Ninja Rogue</type>
 				<maintype>Creature</maintype>
 				<manacost>4G</manacost>
 				<cmc>5</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
+				<pt>4/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
 			<name>Kindly Tavernkeeper</name>
 			<text>When this creature enters, put a +1/+1 counter on up to one other target creature you control. You gain 3 life.</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/57.png" num="177">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/56.png" num="174">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1023,7 +1019,7 @@ When this creature dies, choose one —
 			<name>Pit Professional</name>
 			<text>Trample
 Whenever this creature enters, create a Treasure token.</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/58.png" num="255">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/57.png" num="254">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1038,41 +1034,45 @@ Whenever this creature enters, create a Treasure token.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CG09 Large Creature</name>
-			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/59.png" num="168">IOI</set>
+			<name>Guardian Tree</name>
+			<text>Trample
+Ward—Discard two land cards or pay {3}.
+Basic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/58.png" num="172">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature</type>
+				<type>Creature — Treefolk Spirit</type>
 				<maintype>Creature</maintype>
-				<manacost>5G</manacost>
+				<manacost>4GG</manacost>
 				<cmc>6</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
+				<pt>6/6</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
 			<name>CG10 Noncreature</name>
-			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/60.png" num="169">IOI</set>
+			<text>Kicker {4} (You may pay an additional {4} as you cast this spell.)
+Target creature you control fights target creature you don&apos;t control. If this spell was kicked, put two +1/+1 counters on the creature you control.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/59.png" num="166">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type></type>
-				<maintype></maintype>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
 				<manacost>G</manacost>
 				<cmc>1</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
 			</prop>
-			<tablerow>1</tablerow>
+			<tablerow>3</tablerow>
 		</card>
 		<card>
 			<name>CG11 Noncreature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/61.png" num="170">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/60.png" num="167">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1086,57 +1086,58 @@ Whenever this creature enters, create a Treasure token.</text>
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>CG12 Noncreature</name>
-			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/62.png" num="171">IOI</set>
+			<name>Deadly Dance</name>
+			<text>Target creature you control deals damage equal to its power to target creature you don&apos;t control.
+The top card of your library enters the spirit realm. (Look at it, then exile it face down. You may pay 7 once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/61.png" num="168">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type></type>
-				<maintype></maintype>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
 				<manacost>1G</manacost>
 				<cmc>2</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
 			</prop>
-			<tablerow>1</tablerow>
+			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>CG13 Noncreature</name>
-			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/63.png" num="172">IOI</set>
+			<name>Spirit Tree&apos;s Guidance</name>
+			<text>Search your library for a basic land card, put it onto the battlefield tapped, then shuffle. When you search your library this way, put a +1/+1 counter and your choice of a vigilance, reach, or trample counter on target creature you control.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/62.png" num="187">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type></type>
-				<maintype></maintype>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
 				<manacost>2G</manacost>
 				<cmc>3</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
 			</prop>
-			<tablerow>1</tablerow>
+			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>CG14 Noncreature</name>
+			<name>Emerald Awakener</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/64.png" num="173">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/63.png" num="169">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type></type>
-				<maintype></maintype>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
 				<manacost>2G</manacost>
 				<cmc>3</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
 			</prop>
-			<tablerow>1</tablerow>
+			<tablerow>3</tablerow>
 		</card>
 		<card>
 			<name>CA01 Small Creature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/65.png" num="263">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/64.png" num="263">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1150,7 +1151,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>CA02 MediumWall Creature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/66.png" num="264">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/65.png" num="264">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1164,7 +1165,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>CA03 Large Creature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/67.png" num="265">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/66.png" num="265">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1178,7 +1179,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>CA04 Noncreature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/68.png" num="266">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/67.png" num="266">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1192,7 +1193,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>CA05 Noncreature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/69.png" num="267">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/68.png" num="267">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1206,7 +1207,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>CA06 Noncreature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/70.png" num="268">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/69.png" num="268">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1220,7 +1221,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>CA07 Noncreature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/71.png" num="269">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/70.png" num="269">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1234,7 +1235,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>CA08 Noncreature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/72.png" num="270">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/71.png" num="270">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1248,7 +1249,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>CL01 Noncreature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/73.png" num="284">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/72.png" num="284">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1262,7 +1263,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>CL02 Noncreature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/74.png" num="285">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/73.png" num="285">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1276,7 +1277,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>CL03 Noncreature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/75.png" num="286">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/74.png" num="286">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1288,9 +1289,9 @@ Whenever this creature enters, create a Treasure token.</text>
 			<tablerow>0</tablerow>
 		</card>
 		<card>
-			<name>CL04 Noncreature</name>
+			<name>Forest</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/76.png" num="287">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/75.png" num="312">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1304,7 +1305,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>CL05 Noncreature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/77.png" num="288">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/76.png" num="287">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1318,7 +1319,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>CL06 Noncreature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/78.png" num="289">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/77.png" num="288">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1332,7 +1333,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>CL07 Noncreature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/79.png" num="290">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/78.png" num="289">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1346,7 +1347,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>CL08 Noncreature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/80.png" num="291">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/79.png" num="290">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1358,9 +1359,9 @@ Whenever this creature enters, create a Treasure token.</text>
 			<tablerow>0</tablerow>
 		</card>
 		<card>
-			<name>CL09 Noncreature</name>
+			<name>Island</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/81.png" num="292">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/80.png" num="309">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1372,9 +1373,9 @@ Whenever this creature enters, create a Treasure token.</text>
 			<tablerow>0</tablerow>
 		</card>
 		<card>
-			<name>CL10 Noncreature</name>
+			<name>Mountain</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/82.png" num="293">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/81.png" num="311">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1386,9 +1387,9 @@ Whenever this creature enters, create a Treasure token.</text>
 			<tablerow>0</tablerow>
 		</card>
 		<card>
-			<name>CL11 Noncreature</name>
+			<name>Plains</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/83.png" num="294">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/82.png" num="308">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1402,7 +1403,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>CL12 Noncreature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/84.png" num="295">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/83.png" num="291">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1416,7 +1417,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>CL13 Noncreature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/85.png" num="296">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/84.png" num="292">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1428,9 +1429,9 @@ Whenever this creature enters, create a Treasure token.</text>
 			<tablerow>0</tablerow>
 		</card>
 		<card>
-			<name>CL14 Noncreature</name>
+			<name>Swamp</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/86.png" num="297">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/85.png" num="310">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1444,7 +1445,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>CL15 Noncreature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/87.png" num="298">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/86.png" num="293">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1458,7 +1459,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>CL16 Noncreature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/88.png" num="299">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/87.png" num="294">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1470,9 +1471,9 @@ Whenever this creature enters, create a Treasure token.</text>
 			<tablerow>0</tablerow>
 		</card>
 		<card>
-			<name>CL17 Noncreature</name>
+			<name>Wastes</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/89.png" num="300">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/88.png" num="307">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1486,7 +1487,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>CL18 Noncreature</name>
 			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/90.png" num="301">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/89.png" num="295">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1500,7 +1501,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>Kinkou Student</name>
 			<text>Whenever a creature you control leaves the battlefield without dying, put a +1/+1 counter on this creature.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/91.png" num="15">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/90.png" num="15">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1517,7 +1518,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>UW02 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/92.png" num="29">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/91.png" num="30">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1533,7 +1534,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>UW03 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/93.png" num="30">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/92.png" num="31">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1549,7 +1550,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>UW04 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/94.png" num="31">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/93.png" num="32">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1565,7 +1566,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>UW05 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/95.png" num="32">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/94.png" num="33">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1581,7 +1582,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>UW06 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/96.png" num="33">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/95.png" num="34">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1597,7 +1598,7 @@ Whenever this creature enters, create a Treasure token.</text>
 		<card>
 			<name>UW07 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/97.png" num="34">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/96.png" num="35">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1615,7 +1616,7 @@ Whenever this creature enters, create a Treasure token.</text>
 			<text>Lifelink
 This creature can&apos;t be blocked as long as it hasn&apos;t dealt damage.
 Whenever this creature deals combat damage to a player, you may sacrifice another creature or exile three cards from your graveyard. If you do, draw a card.</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/98.png" num="257">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/97.png" num="256">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1632,7 +1633,7 @@ Whenever this creature deals combat damage to a player, you may sacrifice anothe
 		<card>
 			<name>UW09 Medium Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/99.png" num="35">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/98.png" num="36">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1648,7 +1649,7 @@ Whenever this creature deals combat damage to a player, you may sacrifice anothe
 		<card>
 			<name>UW10 Medium Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/100.png" num="36">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/99.png" num="37">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1664,7 +1665,7 @@ Whenever this creature deals combat damage to a player, you may sacrifice anothe
 		<card>
 			<name>UW11 Medium Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/101.png" num="37">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/100.png" num="38">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1680,7 +1681,7 @@ Whenever this creature deals combat damage to a player, you may sacrifice anothe
 		<card>
 			<name>UW12 Medium Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/102.png" num="38">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/101.png" num="39">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1697,7 +1698,7 @@ Whenever this creature deals combat damage to a player, you may sacrifice anothe
 			<name>UW13 Noncreature</name>
 			<text>Exile target creature you control, then return that card to the battlefield under its owner&apos;s control with a +1/+1 counter on it.
 Flashback {2}{W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/103.png" num="39">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/102.png" num="40">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1714,7 +1715,7 @@ Flashback {2}{W} (You may cast this card from your graveyard for its flashback c
 			<name>Honor</name>
 			<text>Put a +1/+1 counter on target creature.
 Draw a card.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/104.png" num="10">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/103.png" num="10">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1728,9 +1729,9 @@ Draw a card.</text>
 			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>UW15 Noncreature</name>
+			<name>afsdgadsfgearg</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/105.png" num="40">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/104.png" num="3">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1746,7 +1747,7 @@ Draw a card.</text>
 		<card>
 			<name>UW16 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/106.png" num="41">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/105.png" num="41">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1762,7 +1763,7 @@ Draw a card.</text>
 		<card>
 			<name>UW17 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/107.png" num="42">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/106.png" num="42">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1778,7 +1779,7 @@ Draw a card.</text>
 		<card>
 			<name>UU01 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/108.png" num="68">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/107.png" num="69">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1794,7 +1795,7 @@ Draw a card.</text>
 		<card>
 			<name>UU02 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/109.png" num="69">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/108.png" num="70">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1811,7 +1812,7 @@ Draw a card.</text>
 			<name>Ionian Hookmaster</name>
 			<text>Formation (Whenever you cast your second spell each turn, you may activate one of this creature&apos;s abilities without paying its costs.)
 {T}, Discard a card: Draw a card.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/110.png" num="252">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/109.png" num="251">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1829,7 +1830,7 @@ Draw a card.</text>
 			<name>Solitary Monk</name>
 			<text>As an additional cost to cast this spell, return a creature you control to its owner&apos;s hand.
 This creature can&apos;t be blocked.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/111.png" num="67">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/110.png" num="68">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1846,7 +1847,7 @@ This creature can&apos;t be blocked.</text>
 		<card>
 			<name>UU05 Large Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/112.png" num="70">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/111.png" num="71">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1860,25 +1861,27 @@ This creature can&apos;t be blocked.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>UU06 Large Creature</name>
-			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/113.png" num="71">IOI</set>
+			<name>Sai&apos;nen Thousand-Tailed</name>
+			<text>Vigilance
+When Sai&apos;nen enters, draw two cards. Creatures you control get +1/+1 until end of turn.</text>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/112.png" num="229">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature</type>
+				<type>Legendary Creature — Fox Spirit</type>
 				<maintype>Creature</maintype>
-				<manacost>6U</manacost>
-				<cmc>7</cmc>
-				<colors>U</colors>
-				<coloridentity>U</coloridentity>
+				<manacost>4WU</manacost>
+				<cmc>6</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>3/5</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
 			<name>UU07 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/114.png" num="72">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/113.png" num="72">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1894,7 +1897,7 @@ This creature can&apos;t be blocked.</text>
 		<card>
 			<name>UU08 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/115.png" num="73">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/114.png" num="73">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1910,7 +1913,7 @@ This creature can&apos;t be blocked.</text>
 		<card>
 			<name>UU09 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/116.png" num="74">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/115.png" num="74">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1927,7 +1930,7 @@ This creature can&apos;t be blocked.</text>
 			<name>Shadow Assassin</name>
 			<text>Flying
 When this creature enters, you lose 1 life and draw a card.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/117.png" num="258">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/116.png" num="257">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1944,7 +1947,7 @@ When this creature enters, you lose 1 life and draw a card.</text>
 		<card>
 			<name>UU11 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/118.png" num="75">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/117.png" num="75">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1960,7 +1963,7 @@ When this creature enters, you lose 1 life and draw a card.</text>
 		<card>
 			<name>UU12 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/119.png" num="76">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/118.png" num="76">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1976,7 +1979,7 @@ When this creature enters, you lose 1 life and draw a card.</text>
 		<card>
 			<name>UU13 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/120.png" num="77">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/119.png" num="77">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1992,7 +1995,7 @@ When this creature enters, you lose 1 life and draw a card.</text>
 		<card>
 			<name>UU14 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/121.png" num="78">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/120.png" num="78">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2008,7 +2011,7 @@ When this creature enters, you lose 1 life and draw a card.</text>
 		<card>
 			<name>UU15 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/122.png" num="79">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/121.png" num="79">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2024,7 +2027,7 @@ When this creature enters, you lose 1 life and draw a card.</text>
 		<card>
 			<name>UU16 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/123.png" num="80">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/122.png" num="80">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2040,7 +2043,7 @@ When this creature enters, you lose 1 life and draw a card.</text>
 		<card>
 			<name>UB01 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/124.png" num="110">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/123.png" num="110">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2057,7 +2060,7 @@ When this creature enters, you lose 1 life and draw a card.</text>
 			<name>Legion Saboteur</name>
 			<text>Menace
 Whenever this creature deals combat damage to a player, you mill a card and lose 1 life. You may play that card this turn.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/125.png" num="254">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/124.png" num="253">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2074,7 +2077,7 @@ Whenever this creature deals combat damage to a player, you mill a card and lose
 		<card>
 			<name>UB03 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/126.png" num="111">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/125.png" num="111">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2090,7 +2093,7 @@ Whenever this creature deals combat damage to a player, you mill a card and lose
 		<card>
 			<name>UB04 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/127.png" num="112">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/126.png" num="112">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2106,7 +2109,7 @@ Whenever this creature deals combat damage to a player, you mill a card and lose
 		<card>
 			<name>UB05 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/128.png" num="113">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/127.png" num="113">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2122,7 +2125,7 @@ Whenever this creature deals combat damage to a player, you mill a card and lose
 		<card>
 			<name>Hapless Aristocrat</name>
 			<text>When this creature leaves the battlefield or your graveyard, create a 2/1 black Spider creature token with reach.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/129.png" num="87">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/128.png" num="87">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2139,7 +2142,7 @@ Whenever this creature deals combat damage to a player, you mill a card and lose
 		<card>
 			<name>Arachnoid Host</name>
 			<text>When this creature enters, mill four cards. When you do, you may exile a creature card from your graveyard. Put a flying counter on this creature if the exiled card has flying. The same is true for first strike, double strike, deathtouch, hexproof, haste, indestructible, lifelink, menace, reach, trample, and vigilance.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/130.png" num="83">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/129.png" num="83">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2156,7 +2159,7 @@ Whenever this creature deals combat damage to a player, you mill a card and lose
 		<card>
 			<name>UB08 Medium Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/131.png" num="114">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/130.png" num="114">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2172,7 +2175,7 @@ Whenever this creature deals combat damage to a player, you mill a card and lose
 		<card>
 			<name>UB09 Medium Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/132.png" num="115">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/131.png" num="115">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2188,7 +2191,7 @@ Whenever this creature deals combat damage to a player, you mill a card and lose
 		<card>
 			<name>UB10 Medium Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/133.png" num="116">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/132.png" num="116">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2204,7 +2207,7 @@ Whenever this creature deals combat damage to a player, you mill a card and lose
 		<card>
 			<name>UB11 Medium Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/134.png" num="117">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/133.png" num="117">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2220,7 +2223,7 @@ Whenever this creature deals combat damage to a player, you mill a card and lose
 		<card>
 			<name>UB12 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/135.png" num="118">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/134.png" num="118">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2236,7 +2239,7 @@ Whenever this creature deals combat damage to a player, you mill a card and lose
 		<card>
 			<name>UB13 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/136.png" num="119">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/135.png" num="119">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2252,7 +2255,7 @@ Whenever this creature deals combat damage to a player, you mill a card and lose
 		<card>
 			<name>UB14 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/137.png" num="120">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/136.png" num="120">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2268,7 +2271,7 @@ Whenever this creature deals combat damage to a player, you mill a card and lose
 		<card>
 			<name>UB15 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/138.png" num="121">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/137.png" num="121">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2284,7 +2287,7 @@ Whenever this creature deals combat damage to a player, you mill a card and lose
 		<card>
 			<name>UB16 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/139.png" num="122">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/138.png" num="122">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2300,7 +2303,7 @@ Whenever this creature deals combat damage to a player, you mill a card and lose
 		<card>
 			<name>UR01 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/140.png" num="155">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/139.png" num="155">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2315,8 +2318,8 @@ Whenever this creature deals combat damage to a player, you mill a card and lose
 		</card>
 		<card>
 			<name>Arena Battlecaster</name>
-			<text>When this creature attacks, other creatures you control get +1/+0 until end of turn.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/141.png" num="125">IOI</set>
+			<text>Whenever this creature attacks, other creatures you control get +1/+0 until end of turn.</text>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/140.png" num="125">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2334,7 +2337,7 @@ Whenever this creature deals combat damage to a player, you mill a card and lose
 			<name>Trifarian Hopeful</name>
 			<text>Trample
 This creature enters with a +1/+1 counter on it if you control two or more other Soldiers.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/142.png" num="153">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/141.png" num="153">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2349,27 +2352,30 @@ This creature enters with a +1/+1 counter on it if you control two or more other
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>UR04 Small Creature</name>
-			<text></text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/143.png" num="156">IOI</set>
+			<name>Iron Ballista</name>
+			<text>Trample
+When this Vehicle enters, it deals 3 damage to any target.
+Crew 3 (Tap any number of creatures you control with total power 3 or more: This Vehicle becomes an artifact creature until end of turn.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/142.png" num="135">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature</type>
-				<maintype>Creature</maintype>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
 				<manacost>2R</manacost>
 				<cmc>3</cmc>
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
+				<pt>4/3</pt>
 			</prop>
-			<tablerow>2</tablerow>
+			<tablerow>1</tablerow>
 		</card>
 		<card>
 			<name>Legion Marauder</name>
-			<text>When this creature attacks, you get a legion counter.
+			<text>Whenever this creature attacks, you get a legion counter.
 This creature gets +1/+1 for each legion counter you have.
 A deck can have any number of cards named Legion Marauder.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/144.png" num="136">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/143.png" num="136">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2386,7 +2392,7 @@ A deck can have any number of cards named Legion Marauder.</text>
 		<card>
 			<name>UR06 Medium Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/145.png" num="157">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/144.png" num="156">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2402,7 +2408,7 @@ A deck can have any number of cards named Legion Marauder.</text>
 		<card>
 			<name>UR07 Medium Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/146.png" num="158">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/145.png" num="157">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2419,7 +2425,7 @@ A deck can have any number of cards named Legion Marauder.</text>
 			<name>Horns of the Dragon</name>
 			<text>Double strike
 Whenever you cast a noncreature spell, this creature gains trample until end of turn.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/147.png" num="134">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/146.png" num="133">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2436,7 +2442,7 @@ Whenever you cast a noncreature spell, this creature gains trample until end of 
 		<card>
 			<name>UR09 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/148.png" num="159">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/147.png" num="158">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2452,7 +2458,7 @@ Whenever you cast a noncreature spell, this creature gains trample until end of 
 		<card>
 			<name>UR10 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/149.png" num="160">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/148.png" num="159">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2469,7 +2475,7 @@ Whenever you cast a noncreature spell, this creature gains trample until end of 
 			<name>Swain&apos;s Vision</name>
 			<text>When you cast this spell and when you discard this card, creatures you control get +1/+0 until end of turn.
 Exile the top two cards of your library. You may play those cards until the end of your next turn.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/150.png" num="151">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/149.png" num="151">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2485,7 +2491,7 @@ Exile the top two cards of your library. You may play those cards until the end 
 		<card>
 			<name>UR12 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/151.png" num="161">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/150.png" num="160">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2501,7 +2507,7 @@ Exile the top two cards of your library. You may play those cards until the end 
 		<card>
 			<name>UR13 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/152.png" num="162">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/151.png" num="161">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2517,7 +2523,7 @@ Exile the top two cards of your library. You may play those cards until the end 
 		<card>
 			<name>UR14 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/153.png" num="163">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/152.png" num="162">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2533,7 +2539,7 @@ Exile the top two cards of your library. You may play those cards until the end 
 		<card>
 			<name>UR15 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/154.png" num="164">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/153.png" num="163">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2549,7 +2555,7 @@ Exile the top two cards of your library. You may play those cards until the end 
 		<card>
 			<name>UR16 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/155.png" num="165">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/154.png" num="164">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2565,7 +2571,7 @@ Exile the top two cards of your library. You may play those cards until the end 
 		<card>
 			<name>UG01 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/156.png" num="189">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/155.png" num="188">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2581,7 +2587,7 @@ Exile the top two cards of your library. You may play those cards until the end 
 		<card>
 			<name>UG02 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/157.png" num="190">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/156.png" num="189">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2597,7 +2603,7 @@ Exile the top two cards of your library. You may play those cards until the end 
 		<card>
 			<name>UG03 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/158.png" num="191">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/157.png" num="190">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2613,7 +2619,7 @@ Exile the top two cards of your library. You may play those cards until the end 
 		<card>
 			<name>UG04 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/159.png" num="192">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/158.png" num="191">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2629,7 +2635,7 @@ Exile the top two cards of your library. You may play those cards until the end 
 		<card>
 			<name>UG05 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/160.png" num="193">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/159.png" num="192">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2645,7 +2651,7 @@ Exile the top two cards of your library. You may play those cards until the end 
 		<card>
 			<name>UG06 Medium Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/161.png" num="194">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/160.png" num="193">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2664,7 +2670,7 @@ Exile the top two cards of your library. You may play those cards until the end 
 At the beginning of each combat, choose one —
 • This creature gets +3/+0 until end of turn.
 • This creature gets +0/+3 until end of turn.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/162.png" num="188">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/161.png" num="186">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2681,7 +2687,7 @@ At the beginning of each combat, choose one —
 		<card>
 			<name>UG08 Medium Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/163.png" num="195">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/162.png" num="194">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2697,7 +2703,7 @@ At the beginning of each combat, choose one —
 		<card>
 			<name>UG09 Large Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/164.png" num="196">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/163.png" num="195">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2713,7 +2719,7 @@ At the beginning of each combat, choose one —
 		<card>
 			<name>UG10 Large Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/165.png" num="197">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/164.png" num="196">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2729,7 +2735,7 @@ At the beginning of each combat, choose one —
 		<card>
 			<name>UG11 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/166.png" num="198">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/165.png" num="197">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2745,7 +2751,7 @@ At the beginning of each combat, choose one —
 		<card>
 			<name>UG12 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/167.png" num="199">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/166.png" num="198">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2761,7 +2767,7 @@ At the beginning of each combat, choose one —
 		<card>
 			<name>UG13 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/168.png" num="200">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/167.png" num="199">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2777,7 +2783,7 @@ At the beginning of each combat, choose one —
 		<card>
 			<name>UG14 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/169.png" num="201">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/168.png" num="200">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2793,7 +2799,7 @@ At the beginning of each combat, choose one —
 		<card>
 			<name>UG15 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/170.png" num="202">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/169.png" num="201">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2809,7 +2815,7 @@ At the beginning of each combat, choose one —
 		<card>
 			<name>UG16 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/171.png" num="203">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/170.png" num="202">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2826,7 +2832,7 @@ At the beginning of each combat, choose one —
 			<name>Greenglade Caretaker</name>
 			<text>{T}: Add one mana of any color.
 {1}{GU}, {T}: You gain 1 life. The top card of your library enters the spirit realm. (Look at it, then exile it face down. You may pay {7} once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/172.png" num="211">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/171.png" num="211">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2843,7 +2849,7 @@ At the beginning of each combat, choose one —
 		<card>
 			<name>UM02 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/173.png" num="237">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/172.png" num="235">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2859,7 +2865,7 @@ At the beginning of each combat, choose one —
 		<card>
 			<name>Eye of the Dragon</name>
 			<text>Whenever you cast your second spell each turn, create a tapped 2/1 white Dragon creature token with lifelink.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/174.png" num="210">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/173.png" num="210">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2877,7 +2883,7 @@ At the beginning of each combat, choose one —
 			<name>Cloud Drinker</name>
 			<text>Flying, prowess
 Noncreature spells you cast cost {1} less to cast.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/175.png" num="207">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/174.png" num="207">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2894,7 +2900,7 @@ Noncreature spells you cast cost {1} less to cast.</text>
 		<card>
 			<name>UM05 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/176.png" num="238">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/175.png" num="236">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2911,7 +2917,7 @@ Noncreature spells you cast cost {1} less to cast.</text>
 			<name>Kinkou Wayfinder</name>
 			<text>Sneak {1}{G}{W} (You may cast this spell for {1}{G}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
 Whenever this creature deals combat damage to a player, put a +1/+1 counter on each Ninja you control.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/177.png" num="214">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/176.png" num="214">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2928,7 +2934,7 @@ Whenever this creature deals combat damage to a player, put a +1/+1 counter on e
 		<card>
 			<name>UM07 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/178.png" num="239">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/177.png" num="237">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2946,7 +2952,7 @@ Whenever this creature deals combat damage to a player, put a +1/+1 counter on e
 			<text>Formation (Whenever you cast your second spell each turn, you may activate one of this creature&apos;s abilities without paying its costs.)
 Flying, vigilance
 {2}{W}{U}, {T}: Exile another target creature you control, then return it to the battlefield under its owner&apos;s control. Activate only during your turn.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/179.png" num="247">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/178.png" num="245">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2965,7 +2971,7 @@ Flying, vigilance
 			<text>Menace
 Other Soldiers you control have menace.
 Whenever you cast a Soldier spell, create 2/2 red Soldier creature token.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/180.png" num="217">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/179.png" num="217">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2982,7 +2988,7 @@ Whenever you cast a Soldier spell, create 2/2 red Soldier creature token.</text>
 		<card>
 			<name>UM10 Small Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/181.png" num="240">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/180.png" num="238">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2999,7 +3005,7 @@ Whenever you cast a Soldier spell, create 2/2 red Soldier creature token.</text>
 			<name>Scales of the Dragon</name>
 			<text>Prowess
 When this creature enters, look at the top five cards of your library. You may reveal a noncreature, nonland card or a card with Tactical from among them and put it into your hand. Put the rest on the bottom of your library in a random order.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/182.png" num="232">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/181.png" num="230">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3018,7 +3024,7 @@ When this creature enters, look at the top five cards of your library. You may r
 			<text>Menace
 Whenever a Soldier you control attacks, add {B} or {R}. (You lose this mana at end of combat.)
 {6}: Create a 2/2 red Human Soldier creature token.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/183.png" num="241">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/182.png" num="239">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3035,7 +3041,7 @@ Whenever a Soldier you control attacks, add {B} or {R}. (You lose this mana at e
 		<card>
 			<name>Silent Shadowseer</name>
 			<text>Whenever another creature you control enters, put your choice of a +1/+1, trample, or menace counter on it.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/184.png" num="235">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/183.png" num="233">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3053,7 +3059,7 @@ Whenever a Soldier you control attacks, add {B} or {R}. (You lose this mana at e
 			<name>Thorn of the Rose</name>
 			<text>Lifelink
 Whenever you draw your second card each turn, each opponent sacrifices a creature unless they discard a card.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/185.png" num="236">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/184.png" num="234">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3070,7 +3076,7 @@ Whenever you draw your second card each turn, each opponent sacrifices a creatur
 		<card>
 			<name>UM16 Medium Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/186.png" num="242">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/185.png" num="240">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3087,7 +3093,7 @@ Whenever you draw your second card each turn, each opponent sacrifices a creatur
 			<name>Navori Highwaymen</name>
 			<text>When this creature enters, if it&apos;s not a token, create a token that&apos;s a copy of it.
 Whenever one or more counters are put on this creature, put the same number and kinds of counters on up to one other target creature with the same name. This doesn&apos;t cause abilities of that creature to trigger.</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/187.png" num="226">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/186.png" num="224">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3104,7 +3110,7 @@ Whenever one or more counters are put on this creature, put the same number and 
 		<card>
 			<name>UM18 Large Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/188.png" num="243">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/187.png" num="241">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3120,7 +3126,7 @@ Whenever one or more counters are put on this creature, put the same number and 
 		<card>
 			<name>UM19 Large Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/189.png" num="244">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/188.png" num="242">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3136,7 +3142,7 @@ Whenever one or more counters are put on this creature, put the same number and 
 		<card>
 			<name>UM20 Large Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/190.png" num="245">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/189.png" num="243">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3152,7 +3158,7 @@ Whenever one or more counters are put on this creature, put the same number and 
 		<card>
 			<name>UA01 SmallWall Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/191.png" num="279">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/190.png" num="279">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3166,7 +3172,7 @@ Whenever one or more counters are put on this creature, put the same number and 
 		<card>
 			<name>UA02 Large Creature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/192.png" num="280">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/191.png" num="280">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3180,7 +3186,7 @@ Whenever one or more counters are put on this creature, put the same number and 
 		<card>
 			<name>UA03 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/193.png" num="281">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/192.png" num="281">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3194,7 +3200,7 @@ Whenever one or more counters are put on this creature, put the same number and 
 		<card>
 			<name>UA04 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/194.png" num="282">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/193.png" num="282">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3208,7 +3214,7 @@ Whenever one or more counters are put on this creature, put the same number and 
 		<card>
 			<name>UA05 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/195.png" num="283">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/194.png" num="283">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3222,7 +3228,7 @@ Whenever one or more counters are put on this creature, put the same number and 
 		<card>
 			<name>UL01 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/196.png" num="310">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/195.png" num="304">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3236,7 +3242,7 @@ Whenever one or more counters are put on this creature, put the same number and 
 		<card>
 			<name>UL02 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/197.png" num="311">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/196.png" num="305">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3250,7 +3256,7 @@ Whenever one or more counters are put on this creature, put the same number and 
 		<card>
 			<name>UL03 Noncreature</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/198.png" num="312">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/197.png" num="306">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3262,15 +3268,13 @@ Whenever one or more counters are put on this creature, put the same number and 
 			<tablerow>0</tablerow>
 		</card>
 		<card>
-			<name>Cithria of Cloudfield</name>
-			<text>Formation (Whenever you cast your second spell each turn, you may activate one of this creature&apos;s abilities without paying its costs.)
-{W}{W}: Put a +1/+1 counter on Cithria.
-{2}{W}{W}: Cithria becomes a Human Soldier with base power and toughness 4/5, flying, first strike, and vigilance. Activate only if she has three or more counters on her.</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/199.png" num="6">IOI</set>
+			<name>Rare White 1-Drop</name>
+			<text></text>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/198.png" num="18">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Legendary Creature — Human</type>
+				<type>Creature</type>
 				<maintype>Creature</maintype>
 				<manacost>W</manacost>
 				<cmc>1</cmc>
@@ -3283,7 +3287,7 @@ Whenever one or more counters are put on this creature, put the same number and 
 		<card>
 			<name>RW03 Small Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/200.png" num="18">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/199.png" num="20">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3299,7 +3303,7 @@ Whenever one or more counters are put on this creature, put the same number and 
 		<card>
 			<name>RW04 Small Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/201.png" num="19">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/200.png" num="21">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3318,7 +3322,7 @@ Whenever one or more counters are put on this creature, put the same number and 
 As this creature enters, choose a nonland card name.
 Spells with the chosen name cost {3} more to cast.
 {2}{U}: Return this creature to its owner&apos;s hand.</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/202.png" num="3">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/201.png" num="4">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3335,7 +3339,7 @@ Spells with the chosen name cost {3} more to cast.
 		<card>
 			<name>RW08 Medium Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/203.png" num="20">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/202.png" num="22">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3351,7 +3355,7 @@ Spells with the chosen name cost {3} more to cast.
 		<card>
 			<name>RW09 Medium Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/204.png" num="21">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/203.png" num="23">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3365,25 +3369,27 @@ Spells with the chosen name cost {3} more to cast.
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>RW10 Noncreature</name>
-			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/205.png" num="22">IOI</set>
+			<name>Bard&apos;s Intervention</name>
+			<text>Choose one — 
+• Exile target creature you control. Return it to the battlefield under its owner&apos;s control at the beginning of the next end step.
+• Exile target creature you don&apos;t control. It&apos;s controller gains life equal to its power.</text>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/204.png" num="6">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type></type>
-				<maintype></maintype>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
 				<manacost>1W</manacost>
 				<cmc>2</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
 			</prop>
-			<tablerow>1</tablerow>
+			<tablerow>3</tablerow>
 		</card>
 		<card>
 			<name>RW11 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/206.png" num="23">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/205.png" num="24">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3399,7 +3405,7 @@ Spells with the chosen name cost {3} more to cast.
 		<card>
 			<name>RW12 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/207.png" num="24">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/206.png" num="25">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3415,7 +3421,7 @@ Spells with the chosen name cost {3} more to cast.
 		<card>
 			<name>RU01 Small Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/208.png" num="59">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/207.png" num="60">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3431,7 +3437,7 @@ Spells with the chosen name cost {3} more to cast.
 		<card>
 			<name>Rare 3-Drop</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/209.png" num="56">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/208.png" num="57">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3447,7 +3453,7 @@ Spells with the chosen name cost {3} more to cast.
 		<card>
 			<name>RU03 Medium Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/210.png" num="60">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/209.png" num="61">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3463,7 +3469,7 @@ Spells with the chosen name cost {3} more to cast.
 		<card>
 			<name>RU04 MediumWall Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/211.png" num="61">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/210.png" num="62">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3479,7 +3485,7 @@ Spells with the chosen name cost {3} more to cast.
 		<card>
 			<name>RU05 Large Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/212.png" num="62">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/211.png" num="63">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3495,7 +3501,7 @@ Spells with the chosen name cost {3} more to cast.
 		<card>
 			<name>RU06 Large Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/213.png" num="63">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/212.png" num="64">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3512,7 +3518,7 @@ Spells with the chosen name cost {3} more to cast.
 			<name>Dancing Droplet</name>
 			<text>This creature can&apos;t be blocked.
 When this creature is returned to its owner&apos;s hand, draw a card.</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/214.png" num="46">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/213.png" num="46">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3529,7 +3535,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>RU08 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/215.png" num="64">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/214.png" num="65">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3545,7 +3551,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>RU09 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/216.png" num="65">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/215.png" num="66">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3561,7 +3567,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>RU10 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/217.png" num="66">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/216.png" num="67">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3577,7 +3583,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>RB01 Small Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/218.png" num="97">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/217.png" num="97">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3593,7 +3599,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>RB04 Medium Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/219.png" num="98">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/218.png" num="98">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3609,7 +3615,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>RB05 Medium Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/220.png" num="99">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/219.png" num="99">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3625,7 +3631,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>RB06 Medium Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/221.png" num="100">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/220.png" num="100">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3641,7 +3647,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>RB07 Medium Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/222.png" num="101">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/221.png" num="101">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3657,7 +3663,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>RB08 Large Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/223.png" num="102">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/222.png" num="102">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3673,7 +3679,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>RB09 Large Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/224.png" num="103">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/223.png" num="103">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3689,7 +3695,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>RB10 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/225.png" num="104">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/224.png" num="104">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3705,7 +3711,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>RB11 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/226.png" num="105">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/225.png" num="105">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3721,7 +3727,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>Death Mark</name>
 			<text>Put a finality counter on target creature. At the beginning of its controller&apos;s next upkeep, that player sacrifices it. (If a permanent with a finality counter would die, exile it instead.)</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/227.png" num="85">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/226.png" num="85">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3735,25 +3741,9 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>RR01 Small Creature</name>
-			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/228.png" num="139">IOI</set>
-			<prop>
-				<layout>normal</layout>
-				<side>front</side>
-				<type>Creature</type>
-				<maintype>Creature</maintype>
-				<manacost>1R</manacost>
-				<cmc>2</cmc>
-				<colors>R</colors>
-				<coloridentity>R</coloridentity>
-			</prop>
-			<tablerow>2</tablerow>
-		</card>
-		<card>
 			<name>RR03 Small Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/229.png" num="140">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/227.png" num="141">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3769,7 +3759,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>RR04 SmallWall Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/230.png" num="141">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/228.png" num="142">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3785,7 +3775,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>RR05 Medium Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/231.png" num="142">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/229.png" num="143">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3801,7 +3791,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>RR06 Medium Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/232.png" num="143">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/230.png" num="144">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3817,7 +3807,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>Trifarian Assessor</name>
 			<text>When this creature enters, for each Soldier you control, exile the top card of your library. You may play those cards until the end of your next turn.</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/233.png" num="152">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/231.png" num="152">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3832,25 +3822,28 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>RR09 Large Creature</name>
-			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/234.png" num="145">IOI</set>
+			<name>Sion, Undead Juggernaut</name>
+			<text>Menace, trample, haste
+Sion&apos;s power is equal to the number of cards in your graveyard.
+If this card would be put into your graveyard from anywhere other than the battlefield, put a menace counter on target creature you control, then shuffle this card into your library.</text>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/232.png" num="259">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature</type>
+				<type>Legendary Creature — Zombie Soldier</type>
 				<maintype>Creature</maintype>
-				<manacost>5R</manacost>
-				<cmc>6</cmc>
-				<colors>R</colors>
-				<coloridentity>R</coloridentity>
+				<manacost>5B/RB/R</manacost>
+				<cmc>7</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>*/8</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
 			<name>Grand Reckoning</name>
 			<text>Grand Reckoning deals 2 damage to each creature. If you control a creature with power 4 or greater, it deals 3 damage to each creature instead.</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/235.png" num="133">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/233.png" num="132">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3866,7 +3859,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>RR11 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/236.png" num="146">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/234.png" num="146">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3882,7 +3875,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>RR12 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/237.png" num="147">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/235.png" num="147">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3898,7 +3891,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>Riven, the Exile</name>
 			<text>At the beginning of combat on your turn, put your choice of a +1/+1, vigilance, or trample counter on Riven. Then if she has three or more kinds of counters on her and you don&apos;t control The Runic Blade, create The Runic Blade, a legendary colorless Equipment artifact token with &quot;Equipped creature gets +1/+1 for each kind of counter on it.&quot; and equip {2}. Then attach it to Riven.</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/238.png" num="187">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/236.png" num="185">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3915,7 +3908,7 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 		<card>
 			<name>RG02 Medium Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/239.png" num="180">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/237.png" num="178">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3932,8 +3925,8 @@ When this creature is returned to its owner&apos;s hand, draw a card.</text>
 			<name>Ivern, the Green Father</name>
 			<text>Defender, reach
 Ivern enters with a shield counter on him. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)
-When the last shield counter is removed from Ivern, create Daisy, a legendary 10/10 green Plant creature token with vigilance and trample.</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/240.png" num="176">IOI</set>
+When the last shield counter is removed from Ivern, create Daisy, a legendary 7/7 green Treefolk creature token with vigilance, reach, and trample.</text>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/238.png" num="173">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3943,14 +3936,14 @@ When the last shield counter is removed from Ivern, create Daisy, a legendary 10
 				<cmc>5</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
-				<pt>0/10</pt>
+				<pt>0/7</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
 			<name>RG04 MediumWall Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/241.png" num="181">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/239.png" num="179">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3966,7 +3959,7 @@ When the last shield counter is removed from Ivern, create Daisy, a legendary 10
 		<card>
 			<name>RG05 Large Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/242.png" num="182">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/240.png" num="180">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3982,7 +3975,7 @@ When the last shield counter is removed from Ivern, create Daisy, a legendary 10
 		<card>
 			<name>RG06 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/243.png" num="183">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/241.png" num="181">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3998,7 +3991,7 @@ When the last shield counter is removed from Ivern, create Daisy, a legendary 10
 		<card>
 			<name>RG07 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/244.png" num="184">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/242.png" num="182">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4014,7 +4007,7 @@ When the last shield counter is removed from Ivern, create Daisy, a legendary 10
 		<card>
 			<name>RG08 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/245.png" num="185">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/243.png" num="183">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4030,7 +4023,7 @@ When the last shield counter is removed from Ivern, create Daisy, a legendary 10
 		<card>
 			<name>RG09 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/246.png" num="186">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/244.png" num="184">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4046,7 +4039,7 @@ When the last shield counter is removed from Ivern, create Daisy, a legendary 10
 		<card>
 			<name>RM01 Small Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/247.png" num="227">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/245.png" num="225">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4062,23 +4055,23 @@ When the last shield counter is removed from Ivern, create Daisy, a legendary 10
 		<card>
 			<name>RM02 Small Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/248.png" num="228">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/246.png" num="226">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Creature</type>
 				<maintype>Creature</maintype>
-				<manacost>WU</manacost>
+				<manacost>UB</manacost>
 				<cmc>2</cmc>
-				<colors>WU</colors>
-				<coloridentity>WU</coloridentity>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
 			<name>RM03 Small Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/249.png" num="229">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/247.png" num="227">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4095,7 +4088,7 @@ When the last shield counter is removed from Ivern, create Daisy, a legendary 10
 			<name>Draven, Glorious Executioner</name>
 			<text>First strike, haste
 At the beginning of your end step, you may pay {2}. If you do, put two +1/+1 counters on Draven. Otherwise, remove all +1/+1 counters from him and you lose that much life and draw that many cards.</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/250.png" num="209">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/248.png" num="209">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4114,7 +4107,7 @@ At the beginning of your end step, you may pay {2}. If you do, put two +1/+1 cou
 			<text>Sneak {3}{R}{W}
 Double strike
 Whenever Akali deals combat damage to a player and whenever you cast your second spell each turn, you may discard a card. If you do, draw a card. If you discarded a nonland card this way, Akali deals 1 damage to any target.</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/251.png" num="205">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/249.png" num="205">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4132,7 +4125,7 @@ Whenever Akali deals combat damage to a player and whenever you cast your second
 			<name>Lissandra, the Last Iceborn</name>
 			<text>Whenever Lissandra enters or attacks, create a tapped 8/8 blue Elemental creature token with trample named Frozen Thrall. Put eight stun counters on it.
 Whenever an opponent casts a spell or activates an ability that isn&apos;t a mana ability, untap up to one target creature you control.</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/252.png" num="218">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/250.png" num="218">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4147,18 +4140,18 @@ Whenever an opponent casts a spell or activates an ability that isn&apos;t a man
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>RM10 Medium Creature</name>
+			<name>AHRI</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/253.png" num="230">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/251.png" num="204">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Creature</type>
 				<maintype>Creature</maintype>
-				<manacost>2WB</manacost>
-				<cmc>4</cmc>
-				<colors>WB</colors>
-				<coloridentity>WB</coloridentity>
+				<manacost>2GUR</manacost>
+				<cmc>5</cmc>
+				<colors>URG</colors>
+				<coloridentity>URG</coloridentity>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -4166,7 +4159,7 @@ Whenever an opponent casts a spell or activates an ability that isn&apos;t a man
 			<name>Khada Jhin, the Virtuoso</name>
 			<text>Ward—Sacrifice a creature.
 Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each opponent and you gain 4 life. Draw four cards and put four +1/+1 counters on Jhin. This ability triggers only once.</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/254.png" num="213">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/252.png" num="213">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4183,7 +4176,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>RM13 MediumWall Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/255.png" num="231">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/253.png" num="228">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4199,7 +4192,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>RA01 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/256.png" num="273">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/254.png" num="273">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4213,7 +4206,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>RA02 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/257.png" num="274">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/255.png" num="274">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4227,7 +4220,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>RA03 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/258.png" num="275">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/256.png" num="275">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4241,7 +4234,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>RA04 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/259.png" num="276">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/257.png" num="276">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4255,7 +4248,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>RA05 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/260.png" num="277">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/258.png" num="277">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4269,7 +4262,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>RA06 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/261.png" num="278">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/259.png" num="278">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4283,7 +4276,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>RL01 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/262.png" num="302">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/260.png" num="296">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4297,7 +4290,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>RL02 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/263.png" num="303">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/261.png" num="297">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4311,7 +4304,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>RL03 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/264.png" num="304">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/262.png" num="298">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4325,7 +4318,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>RL04 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/265.png" num="305">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/263.png" num="299">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4339,7 +4332,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>RL05 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/266.png" num="306">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/264.png" num="300">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4353,7 +4346,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>RL06 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/267.png" num="307">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/265.png" num="301">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4367,7 +4360,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>RL07 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/268.png" num="308">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/266.png" num="302">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4381,7 +4374,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>RL08 Noncreature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/269.png" num="309">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/267.png" num="303">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4395,7 +4388,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>RX01 Medium Creature</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/270.png" num="2">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/268.png" num="2">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4408,8 +4401,8 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		</card>
 		<card>
 			<name>Irelia, the Defiant Blade</name>
-			<text></text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/271.png" num="12">IOI</set>
+			<text>Whenever you attack, create a tapped and attacking 1/1 colorless Construct Equipment artifact creature token with &quot;Equipped creature gets +1/+0&quot; and reconfigure {1}. You may attach it to Irelia. ({1}: Attach to target creature you control; or unattach from a creature. Reconfigure only as a sorcery. While attached, it isn&apos;t a creature.)</text>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/269.png" num="12">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4419,13 +4412,14 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 				<cmc>2</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
+				<pt>1/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
 			<name>MU01 Medium Creature</name>
 			<text></text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/272.png" num="53">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/270.png" num="54">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4441,7 +4435,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>MU02 Medium Creature</name>
 			<text></text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/273.png" num="54">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/271.png" num="55">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4457,7 +4451,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>MB01 Small Creature</name>
 			<text></text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/274.png" num="93">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/272.png" num="93">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4473,7 +4467,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>MR01 Large Creature</name>
 			<text></text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/275.png" num="137">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/273.png" num="138">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4489,7 +4483,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>MR02 Noncreature</name>
 			<text></text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/276.png" num="138">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/274.png" num="139">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4505,7 +4499,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>MG01 Medium Creature</name>
 			<text></text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/277.png" num="178">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/275.png" num="175">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4521,7 +4515,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>MG02 LargeWall Creature</name>
 			<text></text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/278.png" num="179">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/276.png" num="176">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4537,7 +4531,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>MM01 SmallWall Creature</name>
 			<text></text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/279.png" num="220">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/277.png" num="219">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4553,7 +4547,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>MM02 Medium Creature</name>
 			<text></text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/280.png" num="221">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/278.png" num="220">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4569,7 +4563,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>MM03 Medium Creature</name>
 			<text></text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/281.png" num="222">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/279.png" num="221">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4585,7 +4579,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		<card>
 			<name>MM04 Medium Creature</name>
 			<text></text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/282.png" num="223">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/280.png" num="222">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4600,11 +4594,11 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 		</card>
 		<card>
 			<name>Bard, the Wandering Caretaker</name>
-			<text>Whenever you activate a loyalty ability of Bard, you may exile target creature. Return that card to the battlefield under its owner&apos;s control at the beginning of the next end step.
+			<text>As a loyalty ability of Bard resolves, you may exile target creature. Return that card to the battlefield under its owner&apos;s control at the beginning of the next end step.
 [+1]: Create a 1/1 white Spirit creature token named Meep with flying and &quot;When this creature leaves the battlefield, draw a card.&quot;
 [-1]: Bard phases out. (Treat it and anything attached to it as though they don&apos;t exist until its controller&apos;s next turn.)
-[-3]: Until end of turn, if a permanent entering causes an ability of a permanent you control to trigger, that ability triggers an additional time.</text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/283.png" num="206">IOI</set>
+[-3]: Until end of turn, if a permanent entering or leaving the battlefield causes an ability of a permanent you control to trigger, that ability triggers an additional time.</text>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/281.png" num="206">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4623,7 +4617,7 @@ Whenever you cast your fourth spell in a turn, Jhin deals 4 damage to each oppon
 			<text>Sneak {2}{W}{B} (You may cast this spell for {2}{W}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
 First strike, ward {2}
 Whenever Usan deals combat damage to a player, exile target creature that player controls until Usan leaves the battlefield.</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/284.png" num="246">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/282.png" num="244">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4643,7 +4637,7 @@ Whenever Usan deals combat damage to a player, exile target creature that player
 I — 
 II — 
 III —</text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/285.png" num="212">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/283.png" num="212">IOI</set>
 			<prop>
 				<layout>saga</layout>
 				<side>front</side>
@@ -4657,25 +4651,28 @@ III —</text>
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>MM08 Large Creature</name>
-			<text></text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/286.png" num="224">IOI</set>
+			<name>Yasuo, the Unforgiven</name>
+			<text>First strike
+When Yasuo enters, return up to one target creature to its owner&apos;s hand.
+If a creature an opponent controls would be returned to its owner&apos;s hand, instead Yasuo deals damage equal to his power to that creature.</text>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/284.png" num="246">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature</type>
+				<type>Legendary Creature — Human Warrior</type>
 				<maintype>Creature</maintype>
-				<manacost>2UBR</manacost>
+				<manacost>2GWU</manacost>
 				<cmc>5</cmc>
-				<colors>UBR</colors>
-				<coloridentity>UBR</coloridentity>
+				<colors>WUG</colors>
+				<coloridentity>WUG</coloridentity>
+				<pt>5/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
 			<name>MM09 Large Creature</name>
 			<text></text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/287.png" num="225">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/285.png" num="223">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4691,7 +4688,7 @@ III —</text>
 		<card>
 			<name>MA01 Noncreature</name>
 			<text></text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/288.png" num="271">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/286.png" num="271">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4705,7 +4702,7 @@ III —</text>
 		<card>
 			<name>MA02 Noncreature</name>
 			<text></text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/289.png" num="272">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/287.png" num="272">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4719,7 +4716,7 @@ III —</text>
 		<card>
 			<name>MX01 Large Creature</name>
 			<text></text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/290.png" num="1">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/288.png" num="1">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4733,7 +4730,7 @@ III —</text>
 		<card>
 			<name>RR08</name>
 			<text></text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/291.png" num="144">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/289.png" num="145">IOI</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4754,7 +4751,7 @@ Double all damage other Soldiers you control would deal to opponents.
 Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
 ---
 (Back): Darius&apos; Decimate</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/292_front.png" num="208a">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/290_front.png" num="208a">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -4774,7 +4771,7 @@ Tactical (When this creature dies, exile it from your graveyard. You may cast it
 			<text>Darius&apos; Decimate deals 5 damage to each opponent. Then if any opponent has 10 or less life, create a 2/2 red Soldier creature token with menace.
 ---
 (Front): Darius, Hand of Noxus</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/292_back.png" num="208b">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/290_back.png" num="208b">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -4795,7 +4792,7 @@ At the beginning of your end step, the top card of your library enters the spiri
 Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
 ---
 (Back): Shen&apos;s Stand United</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/294_front.png" num="234a">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/292_front.png" num="232a">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -4815,7 +4812,7 @@ Tactical (When this creature dies, exile it from your graveyard. You may cast it
 			<text>Two target creatures controlled by different players each enter the spirit realm. (Exile them. Players may pay {7} once a turn as a sorcery to play any number of cards in their spirit realm without paying their mana costs.)
 ---
 (Front): Shen, the Eye of Twilight</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/294_back.png" num="234b">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/292_back.png" num="232b">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -4836,7 +4833,7 @@ At the beginning of the damage step, if Annie is unblocked, she deals 2 damage t
 Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
 ---
 (Back): Annie&apos;s Summon Tibbers</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/296_front.png" num="124a">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/294_front.png" num="124a">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -4857,7 +4854,7 @@ Tactical (When this creature dies, exile it from your graveyard. You may cast it
 Create Tibbers, a legendary 6/6 red Demon Bear creature token with menace and &quot;Whenever Tibbers enters or attacks, he deals 3 damage to any target.&quot;
 ---
 (Front): Annie, Burning Child</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/296_back.png" num="124b">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/294_back.png" num="124b">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -4872,17 +4869,14 @@ Create Tibbers, a legendary 6/6 red Demon Bear creature token with menace and &q
 			<related attach="transform">Annie, Burning Child</related>
 		</card>
 		<card>
-			<name>Garen, Might of Demacia</name>
-			<text>Vigilance
-Whenever you activate an ability of a creature you control with Formation, copy that ability. You may choose new targets for the copy. (Whenever you cast your second spell each turn, you may activate one of this creature&apos;s abilities without paying its costs.)
-Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
----
-(Back): Garen&apos;s Demacian Justice</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/298_front.png" num="9a">IOI</set>
+			<name>Rare White 4-Drop</name>
+			<text>---
+(Back):</text>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/296_front.png" num="19a">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
-				<type>Legendary Creature — Human Soldier</type>
+				<type>Creature</type>
 				<maintype>Creature</maintype>
 				<manacost>3W</manacost>
 				<cmc>4</cmc>
@@ -4891,51 +4885,13 @@ Tactical (When this creature dies, exile it from your graveyard. You may cast it
 				<pt>4/5</pt>
 			</prop>
 			<tablerow>2</tablerow>
-			<related attach="transform">Garen&apos;s Demacian Justice</related>
+			<related attach="transform"></related>
 		</card>
 		<card>
-			<name>Garen&apos;s Demacian Justice</name>
-			<text>Exile target creature.
-Creatures you control get +1/+1 and gain vigilance until end of turn.
----
-(Front): Garen, Might of Demacia</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/298_back.png" num="9b">IOI</set>
-			<prop>
-				<layout>transform</layout>
-				<side>back</side>
-				<type>Sorcery — Tactic</type>
-				<maintype>Sorcery</maintype>
-				<manacost>1WW</manacost>
-				<cmc>3</cmc>
-				<colors>W</colors>
-				<coloridentity>W</coloridentity>
-			</prop>
-			<tablerow>3</tablerow>
-			<related attach="transform">Garen, Might of Demacia</related>
-		</card>
-		<card>
-			<name>Sahn-Uzal, Warlord</name>
+			<name></name>
 			<text>---
-(Back): Mordekaiser, the Iron Revenant</text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/300_front.png" num="106a">IOI</set>
-			<prop>
-				<layout>transform</layout>
-				<side>front</side>
-				<type>Legendary Creature — Human Warrior</type>
-				<maintype>Creature</maintype>
-				<manacost>3BB</manacost>
-				<cmc>5</cmc>
-				<colors>B</colors>
-				<coloridentity>B</coloridentity>
-			</prop>
-			<tablerow>2</tablerow>
-			<related attach="transform">Mordekaiser, the Iron Revenant</related>
-		</card>
-		<card>
-			<name>Mordekaiser, the Iron Revenant</name>
-			<text>---
-(Front): Sahn-Uzal, Warlord</text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/300_back.png" num="106b">IOI</set>
+(Front): Rare White 4-Drop</text>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/296_back.png" num="19b">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -4943,10 +4899,54 @@ Creatures you control get +1/+1 and gain vigilance until end of turn.
 				<maintype></maintype>
 				<manacost></manacost>
 				<cmc>0</cmc>
-				<colors>B</colors>
-				<coloridentity>B</coloridentity>
+				<coloridentity>W</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related attach="transform">Rare White 4-Drop</related>
+		</card>
+		<card>
+			<name>Sahn-Uzal, Warlord</name>
+			<text>Menace, trample, ward {2}
+As an additional cost to cast this spell, sacrifice a creature.
+Sahn-Uzal escapes transformed.
+Escape—{4}{B}{B}, Exile six other cards from your graveyard. (You may cast this card from your graveyard for its escape cost.)
+---
+(Back): Mordekaiser, the Iron Revenant</text>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/298_front.png" num="106a">IOI</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>7/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Mordekaiser, the Iron Revenant</related>
+		</card>
+		<card>
+			<name>Mordekaiser, the Iron Revenant</name>
+			<text>Menace, trample, ward {3}
+When Mordekaiser enters, you get an emblem with &quot;Whenever a creature you control dies, return it to the battlefield unless any opponent pays 6 life.&quot;
+When Mordekaiser enters, sacrifice two other creatures.
+---
+(Front): Sahn-Uzal, Warlord</text>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/298_back.png" num="106b">IOI</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Avatar Noble</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>10/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
 			<related attach="transform">Sahn-Uzal, Warlord</related>
 		</card>
 		<card>
@@ -4956,7 +4956,7 @@ When Zed attacks, create a nonlegendary copy of him that&apos;s tapped and attac
 Tactical
 ---
 (Back): Zed&apos;s Living Shadow</text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/302_front.png" num="248a">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/300_front.png" num="247a">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -4976,7 +4976,7 @@ Tactical
 			<text>Create a token that&apos;s a copy of target creature, except it isn&apos;t legendary. It enters with additional counters on it equal to the same number and kinds of counters on the copied creature. It gains haste until end of turn. Sacrifice it at the beginning of the next end step.
 ---
 (Front): Zed, Master of Shadows</text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/302_back.png" num="248b">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/300_back.png" num="247b">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -4995,7 +4995,7 @@ Tactical
 			<text>Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
 ---
 (Back): Concussive Palm</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/304_front.png" num="27a">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/302_front.png" num="28a">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -5016,7 +5016,7 @@ Tactical
 Exile Concussive Palm, then put it onto the battlefield.
 ---
 (Front): Tail of the Dragon</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/304_back.png" num="27b">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/302_back.png" num="28b">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -5036,7 +5036,7 @@ Exile Concussive Palm, then put it onto the battlefield.
 Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
 ---
 (Back): Glean Secrets</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/306_front.png" num="45a">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/304_front.png" num="45a">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -5056,7 +5056,7 @@ Tactical (When this creature dies, exile it from your graveyard. You may cast it
 			<text>Draw a card.
 ---
 (Front): Black Rose Spy</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/306_back.png" num="45b">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/304_back.png" num="45b">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -5077,17 +5077,17 @@ Whenever Lee Sin attacks, if you&apos;ve cast a noncreature spell this turn, he 
 Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
 ---
 (Back): Lee Sin&apos;s Sonic Wave</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/308_front.png" num="216a">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/306_front.png" num="216a">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
 				<type>Legendary Creature — Human Monk</type>
 				<maintype>Creature</maintype>
-				<manacost>2GUR</manacost>
+				<manacost>3UR</manacost>
 				<cmc>5</cmc>
-				<colors>URG</colors>
-				<coloridentity>URG</coloridentity>
-				<pt>4/5</pt>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>4/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 			<related attach="transform">Lee Sin&apos;s Sonic Wave</related>
@@ -5098,7 +5098,7 @@ Tactical (When this creature dies, exile it from your graveyard. You may cast it
 Put a prowess counter on each of up to two target creatures.
 ---
 (Front): Lee Sin, the Blind Monk</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/308_back.png" num="216b">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/306_back.png" num="216b">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -5107,7 +5107,7 @@ Put a prowess counter on each of up to two target creatures.
 				<manacost>UR</manacost>
 				<cmc>2</cmc>
 				<colors>UR</colors>
-				<coloridentity>URG</coloridentity>
+				<coloridentity>UR</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
 			<related attach="transform">Lee Sin, the Blind Monk</related>
@@ -5119,16 +5119,16 @@ When Minah is put into exile, you may cast her Tactic. (You still pay its costs.
 Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
 ---
 (Back): Minah&apos;s Skyward Strikes</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/310_front.png" num="219a">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/308_front.png" num="52a">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
 				<type>Legendary Creature — Human Ninja</type>
 				<maintype>Creature</maintype>
-				<manacost>4WU</manacost>
+				<manacost>4UU</manacost>
 				<cmc>6</cmc>
-				<colors>WU</colors>
-				<coloridentity>WU</coloridentity>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
 				<pt>7/5</pt>
 			</prop>
 			<tablerow>2</tablerow>
@@ -5139,7 +5139,7 @@ Tactical (When this creature dies, exile it from your graveyard. You may cast it
 			<text>Return up to three target nonland permanents to their owner&apos;s hands. Draw a card for each permanent you control that was returned this way.
 ---
 (Front): Minah Swiftfoot</text>
-			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/310_back.png" num="219b">IOI</set>
+			<set rarity="uncommon" picurl="https://borfotron.github.io/sets/IOI-files/img/308_back.png" num="52b">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -5148,7 +5148,7 @@ Tactical (When this creature dies, exile it from your graveyard. You may cast it
 				<manacost>4UU</manacost>
 				<cmc>6</cmc>
 				<colors>U</colors>
-				<coloridentity>WU</coloridentity>
+				<coloridentity>U</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
 			<related attach="transform">Minah Swiftfoot</related>
@@ -5159,7 +5159,7 @@ Tactical (When this creature dies, exile it from your graveyard. You may cast it
 Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
 ---
 (Back): Shimon Wind</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/312_front.png" num="204a">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/310_front.png" num="203a">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -5179,7 +5179,7 @@ Tactical (When this creature dies, exile it from your graveyard. You may cast it
 			<text>Mill three cards, then you may return a permanent card from among them to your hand.
 ---
 (Front): Vastayan Disciple</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/312_back.png" num="204b">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/310_back.png" num="203b">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -5200,7 +5200,7 @@ This creature gets +2/+0 as long as you&apos;ve cast two or more spells this tur
 Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
 ---
 (Back): Preparation</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/314_front.png" num="43a">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/312_front.png" num="43a">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -5221,7 +5221,7 @@ Tactical (When this creature dies, exile it from your graveyard. You may cast it
 Draw a card.
 ---
 (Front): Wuju Disciple</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/314_back.png" num="43b">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/312_back.png" num="43b">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -5242,17 +5242,17 @@ Draw a card.
 Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
 ---
 (Back): Explosive Setup</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/316_front.png" num="135a">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/314_front.png" num="134a">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
 				<type>Creature — Human Soldier</type>
 				<maintype>Creature</maintype>
-				<manacost>3R</manacost>
-				<cmc>4</cmc>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
-				<pt>3/3</pt>
+				<pt>2/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 			<related attach="transform">Explosive Setup</related>
@@ -5262,7 +5262,7 @@ Tactical (When this creature dies, exile it from your graveyard. You may cast it
 			<text>Exile the top card of your library. You may play it this turn.
 ---
 (Front): Imperial Demolitionist</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/316_back.png" num="135b">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/314_back.png" num="134b">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -5282,7 +5282,7 @@ Tactical (When this creature dies, exile it from your graveyard. You may cast it
 At the beginning of your first main phase, you may pay {R}. If you do, transform Elise.
 ---
 (Back): Elise, the Spider Queen</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/318_front.png" num="90a">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/316_front.png" num="90a">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -5305,7 +5305,7 @@ Other Spiders you control get +1/+1.
 At the beginning of your first main phase, you may pay {B}. If you do, transform Elise.
 ---
 (Front): Lady Elise</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/318_back.png" num="90b">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/316_back.png" num="90b">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -5326,7 +5326,7 @@ At the beginning of your first main phase, you may pay {B}. If you do, transform
 Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
 ---
 (Back): Yasuo&apos;s Last Breath</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/320_front.png" num="44a">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/318_front.png" num="44a">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -5345,7 +5345,7 @@ Tactical (When this creature dies, exile it from your graveyard. You may cast it
 			<name>Yasuo&apos;s Last Breath</name>
 			<text>---
 (Front): Yasuo, the Unforgiven</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/320_back.png" num="44b">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/318_back.png" num="44b">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -5366,7 +5366,7 @@ Discard a card: Sett gains indestructible until end of turn. Tap him.
 Tactical
 ---
 (Back): Sett&apos;s Haymaker</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/322_front.png" num="233a">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/320_front.png" num="231a">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -5386,7 +5386,7 @@ Tactical
 			<text>Put a +1/+1 counter on target creature you control. Then it fights target creature an opponent controls.
 ---
 (Front): Sett, the Boss</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/322_back.png" num="233b">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/320_back.png" num="231b">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -5402,13 +5402,10 @@ Tactical
 		</card>
 		<card>
 			<name>LeBlanc, the Deceiver</name>
-			<text>Discard a card: LeBlanc gains hexproof until end of turn and becomes a copy of target creature until end of turn, except she has this ability and the following abilities. Activate only once per turn.
-Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
----
-(Back):</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/324_front.png" num="215a">IOI</set>
+			<text>{WU}, Exile target creature you control: Until end of turn, LeBlanc gains hexproof and becomes a copy of the exiled creature. Return the exiled creature to the battlefield under its owner&apos;s control at the beginning of the next end step. Activate only once per turn as a sorcery.</text>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/322.png" num="215">IOI</set>
 			<prop>
-				<layout>transform</layout>
+				<layout>normal</layout>
 				<side>front</side>
 				<type>Legendary Creature — Human Wizard</type>
 				<maintype>Creature</maintype>
@@ -5419,24 +5416,6 @@ Tactical (When this creature dies, exile it from your graveyard. You may cast it
 				<pt>2/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
-			<related attach="transform"></related>
-		</card>
-		<card>
-			<name></name>
-			<text>---
-(Front): LeBlanc, the Deceiver</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/324_back.png" num="215b">IOI</set>
-			<prop>
-				<layout>transform</layout>
-				<side>back</side>
-				<type></type>
-				<maintype></maintype>
-				<manacost></manacost>
-				<cmc>0</cmc>
-				<coloridentity>WU</coloridentity>
-			</prop>
-			<tablerow>1</tablerow>
-			<related attach="transform">LeBlanc, the Deceiver</related>
 		</card>
 		<card>
 			<name>The Darkin Fan</name>
@@ -5446,7 +5425,7 @@ Whenever equipped creature attacks, create a 2/1 white Dragon creature token wit
 Equip {2}
 ---
 (Back): Praa, the Breachwalker</text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/326_front.png" num="7a">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/323_front.png" num="8a">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -5465,7 +5444,7 @@ Equip {2}
 			<text>When this creature enters or transforms into Praa, if it isn&apos;t a token, create two tokens that are copies of it, except one enters with a flying counter and the other enters with a lifelink counter and they aren&apos;t legendary.
 ---
 (Front): The Darkin Fan</text>
-			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/326_back.png" num="7b">IOI</set>
+			<set rarity="mythic" picurl="https://borfotron.github.io/sets/IOI-files/img/323_back.png" num="8b">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -5487,7 +5466,7 @@ Whenever one or more cards leave your graveyard, put a +1/+1 counter on this cre
 Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
 ---
 (Back): First or Last</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/328_front.png" num="123a">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/325_front.png" num="123a">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -5509,7 +5488,7 @@ Tactical (When this creature dies, exile it from your graveyard. You may cast it
 • You may exile target creature card from your graveyard. If you do, draw a card.
 ---
 (Front): The Wings and the Wave</text>
-			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/328_back.png" num="123b">IOI</set>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/325_back.png" num="123b">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -5531,7 +5510,7 @@ This creature can&apos;t block.
 Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
 ---
 (Back): Vile Feast</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/330_front.png" num="96a">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/327_front.png" num="96a">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -5552,7 +5531,7 @@ Tactical (When this creature dies, exile it from your graveyard. You may cast it
 Create a 2/1 black Spider creature token with reach.
 ---
 (Front): Precious Pet</text>
-			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/330_back.png" num="96b">IOI</set>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/327_back.png" num="96b">IOI</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -5565,6 +5544,87 @@ Create a 2/1 black Spider creature token with reach.
 			</prop>
 			<tablerow>3</tablerow>
 			<related attach="transform">Precious Pet</related>
+		</card>
+		<card>
+			<name>Fallen Rider</name>
+			<text>Menace
+When you discard this card, you may pay {1}{R}. When you do, return it to the battlefield transformed.
+---
+(Back): Risen Rider</text>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/329_front.png" num="131a">IOI</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Creature — Zombie Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Risen Rider</related>
+		</card>
+		<card>
+			<name>Risen Rider</name>
+			<text>Menace, haste
+---
+(Front): Fallen Rider</text>
+			<set rarity="rare" picurl="https://borfotron.github.io/sets/IOI-files/img/329_back.png" num="131b">IOI</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Creature — Zombie Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>4/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Fallen Rider</related>
+		</card>
+		<card>
+			<name>Reckless Trifarian</name>
+			<text>Whenever this creature attacks, creatures you control get +1/+0 until end of turn.
+Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
+---
+(Back): Elixir of Wrath</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/331_front.png" num="140a">IOI</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>4R</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Elixir of Wrath</related>
+		</card>
+		<card>
+			<name>Elixir of Wrath</name>
+			<text>Creatures you control get +2/+0 until end of turn. Surveil 1.
+---
+(Front): Reckless Trifarian</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOI-files/img/331_back.png" num="140b">IOI</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Sorcery — Tactic</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+			<related attach="transform">Reckless Trifarian</related>
 		</card>
 	</cards>
 </cockatrice_carddatabase>
