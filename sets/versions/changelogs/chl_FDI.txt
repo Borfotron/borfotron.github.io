@@ -1,4 +1,670 @@
-﻿VERSION 2 CHANGELOG
+﻿VERSION 3 CHANGELOG
+====================
+
+Legion Surveyor added.
+Early Riser added.
+Wreckage Snooper added.
+Uneasy Expedition added.
+Hot Tamales added.
+Merfolk Reconstructor added.
+Deeproot Ambassadors added.
+New Divide added.
+Wandering Vampire added.
+Shiraza, the Blade added.
+Antifex's Taskmaster added.
+Succumb to Hunger added.
+Beckoner's Call added.
+Keeper of the Bloodstained added.
+Gruff Trainer added.
+Deeproot Sludge added.
+Inverted Edifice added.
+Taloci God 3 added.
+Taloci God 1 added.
+Taloci God 2 added.
+The First Northern Stampede added.
+Coalition Controversy added.
+Crusade of the Interior added.
+Common Merfolk Battle added.
+Trouble in Paradise added.
+COMMON FIXING LAND added.
+
+CW02 Small Creature removed.
+Dusk Legion Surveyor removed.
+CW06 Medium Creature removed.
+CB02 Small Creature removed.
+CB04 Small Creature removed.
+CB12 Noncreature removed.
+CR01 Small Creature removed.
+CR13 Noncreature removed.
+CG01 Small Creature removed.
+CG05 Medium Creature removed.
+CM02 Small Creature removed.
+CL04 Noncreature removed.
+UW01 Small Creature removed.
+UR07 Medium Creature removed.
+UM06 Medium Creature removed.
+UM19 Noncreature removed.
+UM20 Noncreature removed.
+RB02 Small Creature removed.
+RR02 Small Creature removed.
+RG01 Small Creature removed.
+RM10 Medium Creature removed.
+RA01 Noncreature removed.
+MU01 Small Creature removed.
+MB01 Large Creature removed.
+MG01 Large Creature removed.
+
+Dusk Envoy Glorifier
+pt: 2/2 => 2/1
+
+CW07 Medium Creature
+
+Migrating Pterodons
+type: Creature => Creature — Dinosaur
+rules_text: Flying
+When this creature enters, creatures you control get +1/+1 until end of turn.
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i] => Flying
+At the beginning of combat on your turn, you gain 1 life.
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i]
+
+Stalwart Ceratops
+rules_text: Vigilance
+[i]Enrage[/i] — Whenever this creature is dealt damage, tap target creature an opponent controls. You gain 2 life. => Vigilance
+[i]Enrage[/i] — Whenever this creature is dealt damage, tap target creature an opponent controls. You gain 2 life.
+{2}{W}, Discard this card: It deals 4 damage to target attacking or blocking creature.
+
+CW10 Noncreature
+
+CW11 Noncreature
+
+CW12 Noncreature
+
+CW13 Noncreature
+
+CW14 Noncreature
+
+Wind-Blessed Navigators
+rules_text: This creature can't be blocked.
+{1}{BR}, Exile this card from your graveyard: Create a Treasure token. => Flying
+{1}{BR}, Exile this card from your graveyard: Create a Treasure token.
+
+CU02 Small Creature
+
+CU03 Small Creature
+
+CU04 Medium Creature
+
+CU05 Medium Creature
+
+Titanic Tortuga
+
+CU07 MediumWall Creature
+
+Deepcurrent Watcher
+
+CU09 Noncreature
+
+Deep Harvest
+
+CU11 Noncreature
+
+CU12 Noncreature
+
+CU13 Noncreature
+
+CU14 Noncreature
+
+CB01 Small Creature
+
+CB05 Small Creature
+
+Brazen Coalition Defector
+
+Sanctum Paladin
+
+CB08 Medium Creature
+
+CB09 Noncreature
+
+CB10 Noncreature
+
+CB11 Noncreature
+
+CB13 Noncreature
+
+CB14 Noncreature
+
+CR03 Small Creature
+
+CR04 Small Creature
+
+CR05 Medium Creature
+
+Antifex's Vanguard
+
+CR07 Medium Creature
+
+Overgrown Barnacles
+
+CR09 Noncreature
+
+CR10 Noncreature
+
+CR11 Noncreature
+
+CR12 Noncreature
+
+CR14 Noncreature
+
+CG02 Small Creature
+
+Taloci Summoner
+
+Sun Empire Defector
+
+CG06 Medium Creature
+
+CG07 Medium Creature
+
+Ancient Octopus
+
+Engorged Eudiflora
+rules_text: Reach, trample
+This creature must be blocked if able.
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i] => Reach
+This creature must be blocked if able.
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i]
+pt: 6/6 => 5/7
+
+Nature Untamed
+
+CG11 Noncreature
+
+CG12 Protection Spell
+
+CG13 Noncreature
+
+CG14 Noncreature
+
+CM01 Small Creature
+cost: {3}{R}{W}{B} => {2R}{2W}{2B}
+
+CM03 Medium Creature
+cost: {3}{B}{G}{U} => {2B}{2G}{2U}
+
+CM04 Medium Creature
+cost: {3}{R}{G}{W} => {2R}{2G}{2W}
+
+CM05 Medium Creature
+cost: {3}{U}{B}{R} => {2U}{2B}{2R}
+
+CA01 Small Creature
+
+CA02 Medium Creature
+
+CA03 Medium Creature
+
+CA04 MediumWall Creature
+
+CA05 Noncreature
+
+Glittering Gateway
+
+Desiccated Ruins
+
+Stern Cemetery
+
+CL05 Noncreature
+
+CL06 Noncreature
+
+Bottomless Quarry
+
+CL08 Noncreature
+
+CL09 Noncreature
+
+Carnivorous Canopy
+
+Bygone Passageway
+
+CL12 Noncreature
+
+Bloodsoaked Port
+
+Sun-Soaked Cenote
+
+Rigorous Reef
+
+Aslant Fissure
+
+UW02 Small Creature
+
+UW03 Small Creature
+
+UW04 Small Creature
+
+UW05 Small Creature
+
+UW06 Small Creature
+
+UW07 Small Creature
+
+UW08 Medium Creature
+
+UW09 Medium Creature
+
+UW10 Large Creature
+
+UW11 Noncreature
+
+UW13 Noncreature
+
+UU01 Small Creature
+
+UU02 Small Creature
+
+UU03 Small Creature
+
+UU04 SmallWall Creature
+
+UU05 Medium Creature
+
+UU07 Medium Creature
+
+UU08 Medium Creature
+
+UU09 Noncreature
+
+UU10 Noncreature
+
+UU13 Noncreature
+
+UB01 Small Creature
+
+Grave Plunderers
+
+UB03 Small Creature
+
+UB04 Small Creature
+
+UB05 Medium Creature
+
+UB06 Medium Creature
+
+UB07 Medium Creature
+
+UB08 Medium Creature
+
+Dusk's Landing
+
+UB12 Noncreature
+
+UR01 Small Creature
+
+UR02 Small Creature
+
+UR03 Small Creature
+
+UR04 Small Creature
+
+Burning Sun Pyrodancers
+
+UR06 Medium Creature
+
+UR08 Medium Creature
+
+UR09 Medium Creature
+
+UR10 Noncreature
+
+UR11 Noncreature
+
+UR13 Noncreature
+
+Deep Idol
+
+UG02 Small Creature
+
+UG03 Small Creature
+
+UG04 Small Creature
+
+UG05 Medium Creature
+
+UG06 Medium Creature
+
+UG07 Medium Creature
+
+UG08 Medium Creature
+
+UG09 Medium Creature
+
+Wrap Around
+
+UG12 Noncreature
+
+UG13 Noncreature
+
+UM02 Small Creature
+
+UM03 Small Creature
+
+UM04 Small Creature
+
+UM05 Medium Creature
+
+UM07 Medium Creature
+type: Creature => Sorcery
+cost: {1}{U}{B} => {U}{B}
+rules_text:  => Reveal your hand to target opponent. They choose a card from it. You discard that card. When you do, if you discarded a card this way, search your library for a card with a different name, put it into your hand, then shuffle.
+
+UM08 Medium Creature
+
+UM10 Medium Creature
+
+Deepglitter Narwhal
+rules_text: This creature can't be blocked.
+When this creature enters or dies, create a tapped Treasure token. => This creature can't be blocked.
+When this creature enters or deals combat damage to a player, create a tapped Treasure token.
+
+UM12 Medium Creature
+
+UM13 Medium Creature
+
+UM14 Medium Creature
+
+UM15 Medium Creature
+
+Chitlati, Lightning Rider
+
+UM17 Large Creature
+
+UM18 Noncreature
+
+UM21 Noncreature
+
+UM22 Noncreature
+
+UM23 Noncreature
+
+UM24 Noncreature
+
+UM25 Noncreature
+
+UA01 Small Creature
+
+UA02 Small Creature
+
+UA03 Small Creature
+
+UA04 Large Creature
+
+UA05 Noncreature
+
+UL01 Noncreature
+
+UL02 Noncreature
+
+UL03 Noncreature
+
+Taloci Overpass
+
+UL05 Noncreature
+
+RW01 Small Creature
+
+RW02 Small Creature
+
+RW03 Medium Creature
+
+RW04 Medium Creature
+
+RW05 Noncreature
+
+RU01 Small Creature
+
+RU02 Small Creature
+
+RU03 Large Creature
+
+RU04 LargeWall Creature
+
+RU05 Noncreature
+
+RU06 Noncreature
+
+RB01 Small Creature
+
+RB03 Small Creature
+
+RB04 Small Creature
+
+RB06 Medium Creature
+
+RR01 Small Creature
+
+RR03 Small Creature
+
+RR04 Medium Creature
+
+RR05 Large Creature
+
+RG02 Medium Creature
+
+RG03 Large Creature
+
+RG05 Noncreature
+
+RG06 Noncreature
+
+Sara de Vittoria
+rules_text: When Sara enters, create a 1/1 white Vampire creature token with lifelink.
+Vampires you control have haste.
+{1}{B}, {T}: Search your library for a card, put it into your hand, then shuffle. Activate only if you've gained and lost life this turn. => When Sara enters, create a 1/1 white Vampire creature token with lifelink.
+Vampires you control have haste.
+[i]Vigor[/i] — {1}{B}, {T}: Search your library for a card, put it into your hand, then shuffle. Activate only if you've gained or lost life this turn.
+
+RM03 Small Creature
+
+Hakbal of the Secret Council
+
+RM05 Medium Creature
+
+RM06 Medium Creature
+
+Breeches and Malcolm Lee
+rules_text: Flying
+If a creature you control dealing combat damage to a player causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time. => Flying, menace
+If a creature you control dealing combat damage to a player causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.
+
+RM08 Medium Creature
+
+RM09 Medium Creature
+
+RM11 Medium Creature
+
+RM12 Medium Creature
+
+RM13 Medium Creature
+
+Quetzi, Threefold Avatar
+rules_text: Flying
+When Quetzi enters, choose one — 
+• She deals 3 damage to each opponent and 3 damage to each other creature.
+• You gain life equal to the greatest toughness among creatures you control.
+• Destroy target non-Dinosaur creature. => Flying
+When Quetzi enters or attacks, choose one — 
+• She deals 3 damage to each opponent and 3 damage to each other creature.
+• You gain life equal to the greatest toughness among creatures you control.
+• Destroy target non-Dinosaur creature.
+
+La Chutli, the Brimming Deep
+
+RM18 Noncreature
+
+RM19 Noncreature
+
+RM20 Noncreature
+
+RM23 Noncreature
+
+Bombastic Bombardier
+
+RM25 Noncreature
+
+Restless Sunset
+
+Restless Pond
+
+Restless Cathedral
+rules_text: This land enters tapped unless you control a Swamp or a Mountain.
+{T}: Add {W}.
+{3}{W}: Until end of turn, this land becomes a 3/4 black Vampire Demon creature with lifelink. It's still a land.
+Whenever this land attacks, if you've lost life this turn, return up to one target creature card with mana value 3 or less from your graveyard to the battlefield. => This land enters tapped unless you control a Swamp or a Mountain.
+{T}: Add {W}.
+{3}{W}: Until end of turn, this land becomes a 3/4 black Vampire Demon creature with lifelink. It's still a land.
+Whenever this land attacks, if you've gained or lost life this turn, return up to one target creature card with mana value 3 or less from your graveyard to the battlefield.
+
+Restless Temple
+
+RL05 Noncreature
+
+Restless Glacier
+
+MW01 Small Creature
+
+MW02 Noncreature
+
+MR01 Medium Creature
+
+MR02 Noncreature
+
+MM01 Small Creature
+
+MM02 Medium Creature
+
+Queen Miralda the Pious
+
+Tcha Lantli, Deep Herald
+rules_text: [+1]: Create a 0/0 blue Tentacle creature token. Put X +1/+1 counters on it, where X is half number of loyalty counters on Tcha Lantli, rounded up.
+[-3]: Destroy each nonland, non-Tentacle permanent with mana value 2 or less. Add {B}, {G}, or {U} for each permanent destroyed this way.
+[-8]: Search your library for any number of Kraken, Leviathan, Octopus, and/or Serpent cards, reveal them, put them on the battlefield, then shuffle. They gain hexproof until your next turn.
+​ => [+1]: Create a 0/0 blue Tentacle creature token. Put X +1/+1 counters on it, where X is half the number of loyalty counters on Tcha Lantli, rounded up.
+[-3]: Destroy each nonland, non-Tentacle permanent with mana value 2 or less. Add {B}, {G}, or {U} for each permanent destroyed this way.
+[-8]: Search your library for any number of Kraken, Leviathan, Octopus, and/or Serpent cards, reveal them, put them on the battlefield, then shuffle. They gain hexproof and indestructible until your next turn.
+​
+special_text: [+1]: Create a 0/0 blue Tentacle creature token. Put X +1/+1 counters on it, where X is half number of loyalty counters on Tcha Lantli, rounded up.
+[-3]: Destroy each nonland, non-Tentacle permanent with mana value 2 or less. Add {B}, {G}, or {U} for each permanent destroyed this way.
+[-8]: Search your library for any number of Kraken, Leviathan, Octopus, and/or Serpent cards, reveal them, put them on the battlefield, then shuffle. They gain hexproof until your next turn.
+​ => [+1]: Create a 0/0 blue Tentacle creature token. Put X +1/+1 counters on it, where X is half the number of loyalty counters on Tcha Lantli, rounded up.
+[-3]: Destroy each nonland, non-Tentacle permanent with mana value 2 or less. Add {B}, {G}, or {U} for each permanent destroyed this way.
+[-8]: Search your library for any number of Kraken, Leviathan, Octopus, and/or Serpent cards, reveal them, put them on the battlefield, then shuffle. They gain hexproof and indestructible until your next turn.
+​
+
+Governor Beckett Brass
+type: Creature => Legendary Creature — Human Pirate
+
+MM06 Large Creature
+
+MM07 Large Creature
+
+Colossal Deluge
+
+MM10 Noncreature
+
+MM11 Noncreature
+
+MA01 Noncreature
+
+MX01 Noncreature
+
+Merfolk Captain
+
+Hulyac, Brazen Herald
+
+Warden of the North Sea
+rules_text: Thaw 4 — {1}{U} [i](You may cast this spell for its thaw cost. If you do, it enters tapped with four stun counters.)[/i]
+When this creature enters, return target creature an opponent controls to its owner's hand. => Thaw 4 — {U} [i](You may cast this spell for its thaw cost. If you do, it enters tapped with four stun counters.)[/i]
+When this creature enters, return up to one other target nonland permanent an opponent controls to its owner's hand.
+
+Feast of Depths
+
+Gunpoint Diplomacy
+
+Jagged Cliffcrusher
+rules_text: Menace
+Whenever a creature or artifact you control dies, each opponent loses 2 life. You gain 2 life and surveil 1. This ability triggers only once each turn. => Menace
+Whenever another creature or artifact you control dies, each opponent loses 2 life and you gain 2 life.
+
+Motley Crew
+
+Rampaging Raptor
+rules_text: Haste
+When this creature enters, it deals 1 damage to target creature you control and 2 damage to target opponent. => Haste
+When this creature enters, it deals 1 damage to another target creature you control and 2 damage to target opponent.
+
+Unwavering Aegisaur
+
+Captain Brinely Rage
+rules_text: Menace
+Whenever one or more creatures you control deal combat damage to a player, discard a card, then draw a card. If you discarded a land card this way, create a Treasure token. => Menace
+Whenever one or more creatures you control deal combat damage to one or more battles, you may discard a card. If you do, draw two cards and create a tapped Treasure token.
+
+Corrupted Conquistador
+
+Corrupted Herald
+
+Parasaur Rider
+rules_text: [i]Enrage[/i] — Whenever this creature is dealt damage, create a 1/1 white Human creature token, then creatures you control gain haste until end of turn. => [i]Enrage[/i] — Whenever this creature is dealt damage, create a 1/1 white Vampire creature token with lifelink. Creatures you control gain haste until end of turn.
+
+Yemisch, Deep Beckoner
+
+Breaking of the Fast
+rules_text: [i](As a Skirmish enters, choose an opponent to protect it. You and others can attack it. When it's defeated, transform it.)[/i]
+When Break Fast enters, it deals 4 damage divided among one or two other targets. => [i](As a Skirmish enters, choose an opponent to protect it. You and others can attack it. Remove a defense counter on your upkeep. When it's defeated, transform it.)[/i]
+When Break Fast enters, it deals 4 damage divided among one or two other targets.
+
+Fall of the Deep Triune
+rules_text: [i](As a Skirmish enters, choose an opponent to protect it. You and others can attack it. When it's defeated, transform it.)[/i]
+When this Skirmish enters, shuffle up to three target creatures into their owner's libraries. For each creature you control shuffled this way, draw a card. => [i](As a Skirmish enters, choose an opponent to protect it. You and others can attack it. Remove a defense counter on your upkeep. When it's defeated, transform it.)[/i]
+When this Skirmish enters, shuffle up to three target creatures into their owner's libraries. For each creature you control shuffled this way, draw a card.
+
+RG07 Creature
+
+Clash of History
+rules_text: [i](As a Skirmish enters, choose an opponent to protect it. You and others can attack it. When it's defeated, transform it.)[/i]
+Flash
+When this Skirmish enters, it deals 5 damage to up to one target attacking or blocking creature. => [i](As a Skirmish enters, choose an opponent to protect it. You and others can attack it. Remove a defense counter on your upkeep. When it's defeated, transform it.)[/i]
+Flash
+When this Skirmish enters, it deals 5 damage to up to one target attacking or blocking creature.
+
+War of the Fourth Age
+rules_text: [i](As a Skirmish enters, choose an opponent to protect it. You and others can attack it. When it's defeated, transform it.)[/i]
+Whenever a creature you control attacks, put your choice of a trample, first strike, lifelink, or menace counter on it.
+Whenever a creature you control deals damage to a Battle, draw a card for each of its abilities from among flying, first strike, double strike, deathtouch, hexproof, haste, indestructible, lifelink, menace, reach, trample, and vigilance. => [i](As a Skirmish enters, choose an opponent to protect it. You and others can attack it. Remove a defense counter on your upkeep. When it's defeated, transform it.)[/i]
+Whenever a creature you control attacks, put your choice of a trample, first strike, lifelink, or menace counter on it.
+Whenever a creature you control deals combat damage to a battle, draw a card for each of its abilities from among flying, first strike, double strike, deathtouch, hexproof, haste, indestructible, lifelink, menace, reach, trample, and vigilance.
+
+Jade and Steel
+rules_text: [i](As a Skirmish enters, choose an opponent to protect it. You and others can attack it. When it's defeated, transform it.)[/i]
+When this Skirmish enters, create a 3/3 blue and green Merfolk creature token with vigilance. When you do, you may have it fight target creature an opponent controls. If you don't, put a +1/+1 counter on it. => [i](As a Skirmish enters, choose an opponent to protect it. You and others can attack it. Remove a defense counter on your upkeep. When it's defeated, transform it.)[/i]
+When this Skirmish enters, create a 3/3 blue and green Merfolk creature token with vigilance. When you do, you may have it fight target creature an opponent controls. If you don't, put a +1/+1 counter on it.
+
+Show Them No Quarter
+rules_text: [i](As a Skirmish enters, choose an opponent to protect it. You and others can attack it. When it's defeated, transform it.)[/i]
+When this Skirmish enters, all creatures get -2/-2 until end of turn. => [i](As a Skirmish enters, choose an opponent to protect it. You and others can attack it. Remove a defense counter on your upkeep. When it's defeated, transform it.)[/i]
+When this Skirmish enters, all creatures get -2/-2 until end of turn.
+
+Unlikely Parley
+rules_text: [i](As a Skirmish enters, choose an opponent to protect it. You and others can attack it. When it's defeated, transform it.)[/i]
+Flash
+When this Skirmish enters, choose target spell or other nonland permanent. Its owner may put it on top of their library. If they do, create a 2/1 black pirate creature token with menace. If they didn't put the card on top of their library, they put it on the bottom. => [i](As a Skirmish enters, choose an opponent to protect it. You and others can attack it. Remove a defense counter on your upkeep.[b][/b] When it's defeated, transform it.)[/i]
+Flash
+When this Skirmish enters, choose target spell or other nonland permanent. Its owner may put it on top of their library. If they do, create a 2/1 black pirate creature token with menace. If they didn't put the card on top of their library, they put it on the bottom.
+
+
+VERSION 2 CHANGELOG
 ====================
 
 Desiccated Ruins added.
