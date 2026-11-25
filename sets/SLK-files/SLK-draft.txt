@@ -1584,7 +1584,7 @@
 			"name": "Lost Couriers",
 			"rarity": "uncommon",
 			"mana_cost": "{1}{G}",
-			"type": "Instant",
+			"type": "Sorcery",
 			"collector_number": "173",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/SLK-files/img/158.png"
@@ -1613,7 +1613,7 @@
 		{
 			"name": "Vengeful Soul",
 			"rarity": "uncommon",
-			"mana_cost": "{X}{G}",
+			"mana_cost": "{X}{G}{G}",
 			"type": "Instant",
 			"collector_number": "194",
 			"image_uris": {

@@ -1,4 +1,436 @@
-﻿VERSION 34 CHANGELOG
+﻿VERSION 35 CHANGELOG
+====================
+
+
+
+Choir Clapper
+rules_text: Vigilance
+When Choir Clapper enters, creatures you control get +1/+1 and gain vigilance until end of turn.
+{1}{W}, Exile this card from your graveyard: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => Vigilance
+When Choir Clapper enters, creatures you control get +1/+1 and gain vigilance until end of turn.
+{1}{W}, Exile this card from your graveyard: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Choir Elder
+rules_text: Flying
+When this creature enters, create a 1/1 green Insect Peasant creature token.
+[i](Cast this creature's Song while it's on the battlefield. You may only cast one Song total per turn. )[/i] => Flying
+When this creature enters, create a 1/1 green Insect Peasant creature token.
+[i](Cast this creature's Song while it's on the battlefield. You may only cast one Song total per turn.)[/i]
+
+Choir Hornhead
+rules_text: Vigilance
+[i](Cast this creature's Song while it's on the battlefield. You may only cast one Song total per turn. )[/i] => Vigilance
+[i](Cast this creature's Song while it's on the battlefield. You may only cast one Song total per turn.)[/i]
+
+Dreg Husk
+rules_text: Flash
+{1}, Sacrifice this creature: Exile target artifact or enchantment.
+{1}, {T}, Sacrifice this creature: Draw a card. Activate only if a creature entered this turn, and only during your turn. => Flash
+{1}, Sacrifice this creature: Exile target artifact or enchantment.
+{1}, {T}, Sacrifice this creature: Draw a card. Activate only if a creature entered under your control this turn.
+
+Pharlid
+rules_text: When this creature enters, create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => When this creature enters, create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Pilby's Funeral
+rules_text: When this enchantment enters, create two 1/1 green Insect Peasant creature tokens.
+Whenever a creature you control dies, create a tapped Silk token. This ability triggers only once each turn. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => When this enchantment enters, create two 1/1 green Insect Peasant creature tokens.
+Whenever a creature you control dies, create a tapped Silk token. This ability triggers only once each turn. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Caretaker of Songclave
+rules_text: {T}, Sacrifice another creature or artifact: Surveil 2. You gain 2 life.
+[i]Pilgrimage[/i] — As long as you control six or more lands, once during each of your turns, you may cast a permanent spell with mana value 2 or less from your graveyard. => {T}, Sacrifice another creature or artifact: Surveil 1. You gain 2 life.
+[i]Pilgrimage[/i] — As long as you control six or more lands, once during each of your turns, you may cast a permanent spell with mana value 2 or less from your graveyard.
+
+Grand Mother Silk
+rules_text: Flying, ward {3}
+When Grand Mother Silk enters, create six Silk tokens. [i](They're artifacts with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i]
+Sacrifice a creature or artifact: When another target creature dies this turn, return it to the battlefield under your control and you draw a card. => Flying, ward {2}
+When Grand Mother Silk enters, create six tapped Silk tokens. [i](They're artifacts with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+Sacrifice another creature or artifact: When another target creature dies this turn, return it to the battlefield under your control and you draw a card. Activate only once per turn.
+
+Widow, Threading the Needle
+rules_text: Whenever you cast a Song spell, choose one —
+• Create a 1/1 green Insect Peasant creature token.
+• Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => Whenever you cast a Song spell, choose one —
+• Create a 1/1 green Insect Peasant creature token.
+• Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Ecstasy of the End
+rules_text: [i](You may only cast one Song total per turn.)[/i]
+Create three 1/1 white Insect creature tokens. When you do, put a +1/+1 counter on target creature you control.
+Flashback—Each opponent creates two 1/1 white Insect creature tokens. [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i] => [i](You may only cast one Song total per turn.)[/i]
+Create two 1/1 white Insect creature tokens. When you do, put a +1/+1 counter on target creature you control.
+Flashback—Each opponent creates two 1/1 white Insect creature tokens. [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i]
+
+Oath of the Whiteward
+rules_text: [i](You may only cast one Song total per turn.)[/i]
+Create two 2/2 white Insect artifact creature tokens. Then if you control five or more creatures, create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => [i](You may only cast one Song total per turn.)[/i]
+Create two 2/2 white Insect artifact creature tokens. Then if you control five or more creatures, create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Memory Crystal
+rules_text: [i](Tools enter with three charge counters on them.)[/i]
+Equipped creature gets +0/+2 and has vigilance.
+{1}: Remove a charge counter from this artifact: Create a token that's a copy of equipped creature, except it's 1/1. Activate only once each turn, and only as a sorcery.
+Equip {2} => [i](Tools enter with three charge counters on them.)[/i]
+Equipped creature gets +0/+2 and has ward {1}.
+{2}: Remove a charge counter from this artifact: Create a token that's a copy of equipped creature, except it's 1/1. Activate only once each turn, and only as a sorcery.
+Equip {2}
+
+Multibinder
+rules_text: If one or more tokens would be created under your control, those tokens plus an additional tapped Silk token are created instead. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i]
+{T}, Tap an untapped artifact you control: Surveil 2. => If one or more tokens would be created under your control, those tokens plus an additional tapped Silk token are created instead. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+{T}, Tap an untapped artifact you control: Surveil 2.
+
+School of Kai
+rules_text: When this artifact enters, create a 2/1 blue Fish creature token.
+Whenever one or more creatures you control deal combat damage to a player, you may tap an untapped creature you control. If you do, return this artifact to its owner's hand.
+{U}{U}, Discard this card: Counter target activated or triggered ability. => When this artifact enters, create a 2/1 blue Fish creature token.
+Whenever one or more creatures you control deal combat damage to a player, you may tap an untapped creature you control. If you do, return this artifact to its owner's hand.
+{2}{U}{U}, Discard this card: Surveil 2, then draw 2 cards.
+
+Cogwork Clapper
+rules_text: This creature enters with X +1/+1 counters on it.
+Whenever this creature deals combat damage, you may remove a counter from it and discard a card. If you do, create two tapped Silk tokens. [i](They're artifacts with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => This creature enters with X +1/+1 counters on it.
+Whenever this creature deals combat damage, you may remove a counter from it and discard a card. If you do, create two tapped Silk tokens. [i](They're artifacts with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Servitor Boran
+rules_text: Whenever this creature deals combat damage to a player, draw two cards, then discard a card.
+{3}{U}: Create a Coldshard token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Tap target creature and put a stun counter on it. Activate only as a sorcery.”)[/i] => When this creature enters, create a Coldshard token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Tap target creature and put a stun counter on it. Activate only as a sorcery.”)[/i]
+Whenever this creature deals combat damage to a player, draw two cards, then discard a card.
+
+Thread Raker
+rules_text: Flash
+When this creature enters, create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i]
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i] => Flash
+When this creature enters, create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i]
+
+Vault Scrollreader
+
+Lost to History
+rules_text: The owner of target creature or artifact puts it into their library second from the top or on the bottom. You create a Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => The owner of target creature or artifact puts it into their library second from the top or on the bottom. You create a Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Refute Heresy
+rules_text: Counter target spell.
+Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => Counter target spell.
+Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Tracked and Taken
+rules_text: Return target nonland permanent to its owner's hand. If it was attacking, create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => Return target nonland permanent to its owner's hand. If it was attacking, create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Scrounge, Relic Seeker
+rules_text: Whenever you cast a noncreature spell, create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i]
+As long as you control four or more artifacts, Scrounge has ward {2}.
+As long as you control eight or more artifacts, creatures you control can't be blocked. => Whenever you cast a noncreature spell, create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+As long as you control four or more artifacts, Scrounge has ward {2}.
+As long as you control eight or more artifacts, creatures you control can't be blocked.
+
+Stilkin Hunter
+rules_text: Flying, lifelink
+Whenever you draw your second card each turn, this creature deals 2 damage to target opponent. => Flying
+Whenever you draw your second card each turn, each opponent loses 2 life and you gain 2 life.
+
+Undersweep
+rules_text: When this creature enters or dies, you gain 2 life and mill two cards. When you do, exile up to one target card from a graveyard. => When this creature enters or dies, you gain 2 life, mill two cards, and exile up to one target card from a graveyard.
+
+Great Taste of Pharloom
+rules_text: At the beginning of your first main phase, choose one that hasn't been chosen. Then if all options have been chosen, you lose the game:
+• [i]Mossberry Stew[/i] — Add two mana of any one color.
+• [i]Vintage Nectar[/i] — Create two 2/2 white Insect Soldier creature tokens.
+• [i]Courier's Rasher[/i] — Put up to one creature card from your hand or graveyard onto the battlefield. It gains haste. Sacrifice it at the beginning of the next end step.
+• [i]Crustnut [/i]— Destroy target creature.
+• [i]Pickled Muckmaggot[/i] — Target opponent loses 3 life. => At the beginning of your first main phase, choose one that hasn't been chosen — 
+• [i]Mossberry Stew[/i] — Add two mana of any one color.
+• [i]Vintage Nectar[/i] — Create two 2/2 white Insect Soldier creature tokens.
+• [i]Courier's Rasher[/i] — Put up to one creature card from your graveyard onto the battlefield. It gains haste.
+• [i]Crustnut [/i]— Destroy target creature.
+• [i]Pickled Muckmaggot[/i] — You lose the game.
+
+Penance By Constriction
+rules_text: Exile target creature. If you cast this spell during your main phase, create a Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => Exile target creature. If you cast this spell during your main phase, create a Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Crull and Benjin, Retired
+rules_text: Whenever you attack, you lose 1 life and create a tapped 1/1 black Insect creature token with deathtouch. => Whenever Crull and Benjin attack, you lose 1 life and create a tapped 1/1 black Insect creature token with deathtouch.
+
+Loam, Cog in the Machine
+rules_text: {T}, Pay 1 life, Sacrifice Loam: Add {B}. When you spend this mana to cast a creature spell, it enters with an additional +1/+1 counter on it. => {T}, Pay 1 life, Sacrifice Loam: Add {B}. If you've sacrificed another nonland permanent this turn, add {B}{B} instead.
+
+Lace, Lost to the Void
+rules_text: First strike, deathtouch
+Whenever Lace deals combat damage to a player, you may put a +1/+1 counter on her. If you do, each player discards their hand, then draws that many cards minus one.
+{2}, {T}: Draw a card. Activate only if a creature you control entered this turn and you have 1 or fewer cards in hand. => First strike
+Whenever Lace deals combat damage to a player, you may put a +1/+1 counter on her. If you do, each player discards their hand, then draws that many cards minus one.
+{1}, {T}, Sacrifice Lace: You draw X cards and lose X life, where X is her power. Activate only if a creature entered under your control this turn and you have one or fewer cards in hand.
+pt: 1/1 => 3/3
+
+Diving Bell
+rules_text: When this Vehicle enters, discard up to two cards, then draw that many cards.
+Whenever this Vehicle attacks, return up to one target artifact or creature card from your graveyard to the battlefield. If it's a creature, it enters tapped and attacking. Sacrifice it at the beginning of the next end step.
+Crew 2 => When this Vehicle enters, discard up to two cards, then draw that many cards.
+Whenever this Vehicle attacks, return up to one target artifact or creature card from your graveyard to the battlefield. If it's a creature, it enters tapped and attacking. Exile it at the beginning of the next end step.
+Crew 2
+
+Claw Mirrors
+rules_text: [i](Tools enter with three charge counters on them.)[/i]
+Equipped creature gets +1/+0 and has menace.
+Whenever Equipped creature deals damage, you may remove a charge counter from this artifact. If you do, exile the top card of your library. You may play that card this turn.
+Equip {1} => [i](Tools enter with three charge counters on them.)[/i]
+Equipped creature gets +1/+0 and has menace.
+Whenever Equipped creature deals damage to a creature or player, you may remove a charge counter from this artifact. If you do, exile the top card of your library. You may play that card until the end of your next turn.
+Equip {1}
+
+Loddie the Ladybug
+rules_text: {T}: Loddie deals 1 damage to any target. Put a charge counter on target artifact you control.
+Remove three counters from among artifacts you control: Create a Treasure token. => {T}: Loddie deals 1 damage to target opponent. Put a charge counter on target artifact you control.
+Remove three counters from among artifacts you control: Create a Treasure token.
+
+Barnak
+rules_text: Defender, reach, deathtouch
+Ward—Sacrifice a creature with flying or pay {2}. => Defender, reach, deathtouch
+Ward—Sacrifice a creature with flying or pay {1}.
+
+Cloverstag
+
+Last Claw
+rules_text: Vigilance
+{2}{G}{G}: Return this card from your graveyard to the battlefield tapped with a finality counter. Activate only if you control a creature with power 5 or greater. => Vigilance
+Runback {2}{G}{G} — You control a creature with power 5 or greater. [i](If you meet the condition, you may cast a copy of this from your graveyard by exiling it and paying its runback cost.)[/i]
+
+Moss Druid
+rules_text: [i]Landfall[/i] —Whenever a land you control enters, you gain 1 life and surveil 1.
+[i]Pilgrimage[/i] — As long as you control six or more lands, creatures you control have “Whenever this creature is dealt damage, create a tapped Silk token.” [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => [i]Landfall[/i] —Whenever a land you control enters, you gain 1 life and surveil 1.
+[i]Pilgrimage[/i] — As long as you control six or more lands, creatures you control have “Whenever this creature is dealt damage, create a tapped Silk token.” [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Lost Couriers
+type: Instant => Sorcery
+
+Vengeful Soul
+cost: {X}{G} => {X}{G}{G}
+rules_text: Mill X cards, then put a number of +1/+1 counters on target creature equal to twice the number of permanent cards milled this way. => Mill X cards, then put a number of +1/+1 counters on target creature equal to half the number of cards in your graveyard.
+
+Cogwork Heart
+rules_text: {T}: Draw a card, then discard a card. You may reveal an artifact card from your hand. If you do, put a charge counter on this artifact.
+{2}, {T}: Remove three charge counters from this artifact and sacrifice it: Create Second Sentinel, a legendary 5/5 white and blue Construct artifact creature token with first strike. Activate only as a sorcery. => {T}: Draw a card, then discard a card. If you discarded an artifact card this way, put a charge counter on this artifact.
+{2}, {T}: Remove three charge counters from this artifact and sacrifice it: Create Second Sentinel, a legendary 5/5 white and blue Construct artifact creature token with first strike. Activate only as a sorcery.
+
+Synchronized Flight
+rules_text: When this enchantment enters, create two 2/3 red Insect Beast creature tokens with flying.
+Creatures you control have menace and haste. => When this enchantment enters, create two 2/3 red Insect Beast creature tokens with flying.
+Creatures you control have haste.
+
+Ballador, Last Conductor
+
+Fourth Chorus
+rules_text: Whenever Fourth Chorus attacks, create a Silk token. Then, it deals X damage divided among any number of targets, where X is the number of other artifacts you control. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => Whenever Fourth Chorus attacks, create a Silk token. Then, it deals X damage divided among any number of targets, where X is the number of other artifacts you control. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Tormented Trobbio
+pt: 3/3 => 3/2
+
+Twelfth Architect
+rules_text: Whenever another artifact you control enters, put a +1/+1 counter on up to one other target creature you control.
+{4}: Create a tapped Silk token. Activate only as a sorcery. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => Whenever another artifact you control enters, put a +1/+1 counter on up to one other target creature you control.
+{4}: Create a tapped Silk token. Activate only as a sorcery. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Whiteward Mortician
+rules_text: {T}, Sacrifice another non-Silk artifact or creature: You gain 1 life and create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => {T}, Sacrifice another non-Silk artifact or creature: You gain 1 life and create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Blasted Steps
+rules_text: This land enters tapped.
+{T}: Add {R} or {W}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => This land enters tapped.
+{T}: Add {R} or {W}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Bone Bottom
+rules_text: This land enters tapped.
+{T}: Add {G} or {W}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => This land enters tapped.
+{T}: Add {G} or {W}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Choral Chambers
+rules_text: This land enters tapped.
+{T}: Add {W} or {U}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => This land enters tapped.
+{T}: Add {W} or {U}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Deep Docks
+rules_text: This land enters tapped.
+{T}: Add {U} or {R}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => This land enters tapped.
+{T}: Add {U} or {R}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Far Fields
+rules_text: This land enters tapped.
+{T}: Add {R} or {G}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => This land enters tapped.
+{T}: Add {R} or {G}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Greymoor
+rules_text: This land enters tapped.
+{T}: Add {U} or {B}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => This land enters tapped.
+{T}: Add {U} or {B}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Moss Grotto
+rules_text: This land enters tapped.
+{T}: Add {G} or {U}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => This land enters tapped.
+{T}: Add {G} or {U}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Putrified Ducts
+rules_text: This land enters tapped.
+{T}: Add {B} or {G}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => This land enters tapped.
+{T}: Add {B} or {G}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Underworks
+rules_text: This land enters tapped.
+{T}: Add {W} or {B}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => This land enters tapped.
+{T}: Add {W} or {B}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Wormways
+rules_text: This land enters tapped.
+{T}: Add {B} or {R}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => This land enters tapped.
+{T}: Add {B} or {R}.
+{3}, {T}, Sacrifice this land: Create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Grand Confrontation
+rules_text: Exile target creature or artifact. Its controller creates a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => Exile target creature or artifact. Its controller creates a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Crest of the Wanderer
+rules_text: Crest — Reveal six cards that share at least one color. [i](If this card is your chosen crest outside the game, you may activate the ability as a sorcery. If you do, replace your next draw with this card.)[/i]
+When Crest of the Wanderer enters, choose a color. It becomes the chosen color.
+{T}: Target creature you control of the chosen color gains first strike and “Whenever this creature deals combat damage to a player, draw a card.” until end of turn. Activate only as a sorcery. => Crest — Behold six cards that share at least one color. [i](If this card is your chosen Crest outside the game, you may activate the ability as a sorcery. If you do, replace your next draw with this card.)[/i]
+When Crest of the Wanderer enters, choose a color. It becomes the chosen color.
+{T}: Target creature you control of the chosen color gains first strike and “Whenever this creature deals combat damage to a player, draw a card.” until end of turn. Activate only as a sorcery.
+
+Crest of the Hunter
+rules_text: Crest — Tap three untapped historic permanents you control. [i](If this card is your chosen crest outside the game, you may activate the ability as a sorcery. If you do, replace your next draw with this card.)[/i]
+{1}, {T}: The next historic spell you cast this turn may be cast as though it had flash. If it's a creature, it enters with an additional +1/+1 counter. If it's an artifact, it enters with an additional charge counter. => Crest — Tap three untapped historic permanents you control. [i](If this card is your chosen Crest outside the game, you may activate the ability as a sorcery. If you do, replace your next draw with this card.)[/i]
+Whenever another nontoken historic permanent you control enters, tap up to one target creature.
+{1}{WU}, {T}: Exile another target historic permanent, then return it to the battlefield under its owner's control. Activate only as a sorcery.
+
+Crest of the Architect
+rules_text: Crest — Behold three Equipment cards. [i](If this card is your chosen crest outside the game, you may activate the ability as a sorcery. If you do, replace your next draw with this card.)[/i]
+Whenever an Equipment you control enters, you may pay {2}. If you do, create a 2/2 white Insect Soldier creature token, then you may attach that Equipment to it.
+{1}, {T}: Put a charge counter on target artifact. => Crest — Behold three Equipment cards. [i](If this card is your chosen Crest outside the game, you may activate the ability as a sorcery. If you do, replace your next draw with this card.)[/i]
+Whenever an Equipment you control enters, you may pay {2}. If you do, create a 2/2 white Insect Soldier creature token, then you may attach that Equipment to it.
+{1}, {T}: Put a charge counter on target artifact.
+
+Crest of the Witch
+rules_text: Crest — Tap two untapped creatures you control, pay 3 life. [i](If this card is your chosen crest outside the game, you may activate the ability as a sorcery. If you do, replace your next draw with this card.)[/i]
+Whenever you gain life, return target creature card from your graveyard to your hand. This ability triggers only once each turn.
+{BG}, {T}: Target creature you control gains lifelink until end of turn. => Crest — Tap two untapped creatures you control, pay 3 life. [i](If this card is your chosen Crest outside the game, you may activate the ability as a sorcery. If you do, replace your next draw with this card.)[/i]
+Whenever you gain life, return target creature card from your graveyard to your hand. This ability triggers only once each turn.
+{BG}, {T}: Target creature you control gains “when this creature dies, you gain 1 life” until end of turn.
+
+Crest of the Reaper
+rules_text: Crest — Behold four noncreature, nonland cards. [i](If this card is your chosen crest outside the game, you may activate the ability as a sorcery. If you do, replace your next draw with this card.)[/i]
+Whenever you cast a noncreature spell, create a tapped Silk token.
+{T}, Pay 1 life: Create a 1/1 green Insect Plant creature token. => Crest — Behold five noncreature, nonland cards. [i](If this card is your chosen Crest outside the game, you may activate the ability as a sorcery. If you do, replace your next draw with this card.)[/i]
+When Crest of the Reaper enters, create two tapped Silk tokens. [i](They're artifacts with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+{1}, {T}, Pay 2 life: Create a 2/2 white Insect Soldier creature token.
+
+Crest of the Beast
+rules_text: Crest — Tap untapped creatures you control with total power 5 or greater. [i](If this card is your chosen crest outside the game, you may activate the ability as a sorcery. If you do, replace your next draw with this card.)[/i]
+At the beginning of combat on your turn, target creature you control gets +2/+0 and gains trample and haste until end of turn.
+{RG}{RG}, {T}: Target creature must block this turn if able. => Crest — Tap untapped creatures you control with total power 5 or greater. [i](If this card is your chosen Crest outside the game, you may activate the ability as a sorcery. If you do, replace your next draw with this card.)[/i]
+When Crest of the Beast enters, create a 5/3 red Insect creature token with menace.
+{RG}{RG}, {T}: Target creature gets +2/+0 and gains trample and haste until end of turn.
+
+Crest of the Shaman
+rules_text: Crest — Behold four multicolored cards. [i](If this card is your chosen crest outside the game, you may activate the ability as a sorcery. If you do, replace your next draw with this card.)[/i]
+Whenever you cast a spell, you may draw a card for each of that spell's colors.
+{3}, {T}: Draw a card, then discard a card. If you discarded a multicolored card this way, this artifact deals 3 damage to any target. => Crest — Behold four multicolored cards. [i](If this card is your chosen Crest outside the game, you may activate the ability as a sorcery. If you do, replace your next draw with this card.)[/i]
+Whenever you cast a spell, you may draw a card for each of that spell's colors.
+{3}, {T}: Discard a card. If you discarded a multicolored card this way, Crest of the Shaman deals 3 damage to any target.
+
+Pimpillo
+rules_text: When this Equipment enters, destroy up to one target creature or artifact. Its controller creates a Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i]
+Equipped creature gets +1/+1 and has “Whenever this creature attacks, it deals 1 damage to target opponent.”
+Equip {3} => When this Equipment enters, destroy up to one target creature or artifact. Its controller creates a Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+Equipped creature gets +1/+1 and has “Whenever this creature attacks, it deals 1 damage to target opponent.”
+Equip {3}
+
+Shear Force
+rules_text: Target player discards two cards.
+If a creature died this turn, create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i] => Target player discards two cards.
+If a creature died this turn, create a tapped Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Silk
+rules_text: {1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn. => {1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature you control entered this turn.
+
+Ancient Heart
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I — Create two 1/1 green Insect Plant creature tokens.
+II — Up to four target creatures you control each explore. [i](Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back on top or into your graveyard.)[/i] 
+III — Exile this Saga, then return it to the battlefield transformed under your control. => [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I, II — Create two 1/1 green Insect Plant creature tokens.
+III — Up to two target creatures you control each explore. [i](Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back on top or into your graveyard.)[/i] 
+IV — Exile this Saga, then return it to the battlefield transformed under your control.
+special_text: [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I — Create two 1/1 green Insect Plant creature tokens.
+II — Up to four target creatures you control each explore. [i](Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back on top or into your graveyard.)[/i] 
+III — Exile this Saga, then return it to the battlefield transformed under your control. => [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I, II — Create two 1/1 green Insect Plant creature tokens.
+III — Up to two target creatures you control each explore. [i](Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back on top or into your graveyard.)[/i] 
+IV — Exile this Saga, then return it to the battlefield transformed under your control.
+
+Hardened Legacy
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+Flash
+I — Gain control of target noncreature spell. You may choose new targets for it.
+II — You may have target creature you control becomes an artifact and lose all other card types. If you do, draw a card.
+III — Exile this Saga, then return it to the battlefield transformed under your control. => [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+Flash
+I — Create a token that's a copy of target permanent.
+II — You may have target creature you control becomes an artifact and lose all other card types. If you do, draw two cards.
+III — Exile this Saga, then return it to the battlefield transformed under your control.
+special_text: [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+Flash
+I — Gain control of target noncreature spell. You may choose new targets for it.
+II — You may have target creature you control becomes an artifact and lose all other card types. If you do, draw a card.
+III — Exile this Saga, then return it to the battlefield transformed under your control. => [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+Flash
+I — Create a token that's a copy of target permanent.
+II — You may have target creature you control becomes an artifact and lose all other card types. If you do, draw two cards.
+III — Exile this Saga, then return it to the battlefield transformed under your control.
+
+First of the First
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I — Create a 1/2 white Spider token with reach.
+II, III — Put two +1/+1 counters on target creature you control. Create a Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i]
+IV — Exile this Saga, then return it to the battlefield transformed under your control. => [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I — Create a 1/2 white Spider token with reach.
+II, III — Put two +1/+1 counters on target creature you control. Create a Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+IV — Exile this Saga, then return it to the battlefield transformed under your control.
+special_text: [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I — Create a 1/2 white Spider token with reach.
+II, III — Put two +1/+1 counters on target creature you control. Create a Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this artifact: Draw a card. Activate only if a creature you control entered this turn.”)[/i]
+IV — Exile this Saga, then return it to the battlefield transformed under your control. => [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I — Create a 1/2 white Spider token with reach.
+II, III — Put two +1/+1 counters on target creature you control. Create a Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+IV — Exile this Saga, then return it to the battlefield transformed under your control.
+
+Red Memory
+
+Citadel of Song
+
+Eva, Wasted Weaverspawn
+
+
+VERSION 34 CHANGELOG
 ====================
 
 
