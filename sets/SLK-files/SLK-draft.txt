@@ -683,7 +683,7 @@
 		{
 			"name": "Zylotol, Plasmium Alchemist",
 			"rarity": "rare",
-			"mana_cost": "{3}{U}",
+			"mana_cost": "{2}{U}{U}",
 			"type": "Legendary Creature — Insect Scientist",
 			"collector_number": "80",
 			"image_uris": {

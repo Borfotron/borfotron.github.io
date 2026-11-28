@@ -1,4 +1,366 @@
-﻿VERSION 35 CHANGELOG
+﻿VERSION 36 CHANGELOG
+====================
+
+
+
+Pilgrim Preacher
+rules_text: Lifelink
+[i](Cast this creature's Song while it's on the battlefield. You may only cast one Song total per turn. )[/i] => Pilgrimage — As long as you control six or more lands, this creature gets +1/+1 and has lifelink.
+[i](Cast this creature's Song while it's on the battlefield. You may only cast one Song total per turn. )[/i]
+pt: 2/2 => 2/3
+
+Caretaker of Songclave
+rules_text: {T}, Sacrifice another creature or artifact: Surveil 1. You gain 2 life.
+[i]Pilgrimage[/i] — As long as you control six or more lands, once during each of your turns, you may cast a permanent spell with mana value 2 or less from your graveyard. => Sacrifice another creature or artifact: Surveil 1.
+[i]Pilgrimage[/i] — As long as you control six or more lands, once during each of your turns, you may cast a permanent spell with mana value 2 or less from your graveyard.
+
+Lace, Daughter of Silk
+rules_text: First strike
+Whenever Lace deals combat damage, put a +1/+1 counter on her.
+{1}, {T}, Sacrifice Lace: Draw a card. Activate only if a creature you control entered this turn. => First strike
+Whenever Lace deals combat damage to a creature or player, put a +1/+1 counter on her.
+{1}, {T}, Sacrifice Lace: Draw a card. Activate only if a creature entered under your control this turn.
+
+Choir Minister
+pt: 4/3 => 3/3
+
+Karak Gor
+rules_text: Vigilance
+When this creature attacks or blocks, put two +1/+1 counters on target artifact you control. If it's not a creature, it becomes a 0/0 Construct artifact creature. => Vigilance
+Whenever this creature attacks or blocks, put two +1/+1 counters on target artifact you control. If it's not a creature, it becomes a 0/0 Construct artifact creature.
+
+Vault Scrollreader
+rules_text: Whenever you surveil, this creature gets +1/+1 until end of turn.
+[i](Cast this creature's Song while it's on the battlefield. You may only cast one Song total per turn. )[/i] => Whenever you surveil, this creature gets +1/+1 until end of turn.
+[i](Cast this creature's Song while it's on the battlefield. You may only cast one Song total per turn.)[/i]
+
+The Last Pinstress
+rules_text: When The Last Pinstress enters, you may pay {1} up to 3 times. When you do, choose up to that many —
+• Put a flying counter on Pinstress.
+• Create a Pin token. [i](It's an Equipment with “Equipped creature gets +2/+0” And Equip {2}.)[/i]
+• Draw a card. Put a stun counter on up to one target tapped creature. => When The Last Pinstress enters, you may pay {1} up to three times. When you do, choose up to that many —
+• Put a flying counter on Pinstress.
+• Create a Pin token. [i](It's an Equipment with “Equipped creature gets +2/+0” And Equip {2}.)[/i]
+• Draw a card. Put a stun counter on up to one target tapped creature.
+
+Zylotol, Plasmium Alchemist
+cost: {3}{U} => {2}{U}{U}
+rules_text: When Zylotol dies, return him to the battlefield with two +1/+1 counters. He loses all abilities.
+{T}, Sacrifice an artifact or land: Draw two cards, then discard a card. Put a +1/+1 counter on Zylotol. => When Zylotol dies, if he had no +1/+1 counters on him, draw two cards, then return him to the battlefield tapped with two +1/+1 counters on him.
+
+Silkfly Chorus
+rules_text: [i](You may only cast one Song total per turn.)[/i]
+Create two 1/1 Insect Construct artifact creature tokens with flying.
+Draw a card, then discard a card. => [i](You may only cast one Song total per turn.)[/i]
+Create two 1/1 colorless Insect Construct artifact creature tokens with flying.
+Draw a card, then discard a card.
+
+Curveclaw
+rules_text: [i](Tools enter with three charge counters on them.)[/i]
+Equipped creature gets +1/+0 and has first strike during your turn.
+Remove a charge counter from this Equipment: Target creature can't block this turn. Activate only once each turn.
+Equip {R} => [i](Tools enter with three charge counters on them.)[/i]
+Equipped creature gets +1/+0.
+Equipped creature has first strike during your turn.
+Remove a charge counter from this Equipment: Target creature can't block this turn. Activate only once each turn.
+Equip {R}
+
+Burning Bugs
+rules_text: Whenever this creature attacks, you may discard a card or sacrifice an artifact or creature. If you do, choose one —
+• Draw a card.
+• Create a tapped Treasure token.
+• It deals 1 damage to any target. => Whenever this creature attacks, you may discard a card or sacrifice an artifact or creature. If you do, choose one —
+• Draw a card.
+• Create a tapped Treasure token.
+• This creature deals 1 damage to any target.
+
+Covetous Pilgrim
+rules_text: Reach
+When this creature enters, create a Treasure token.
+Whenever an artifact enters under your control, this creature deals 2 damage to target opponent. => Reach
+When this creature enters, create a Treasure token.
+Whenever an artifact you control enters, this creature deals 2 damage to target opponent.
+
+Flintbeetle
+rules_text: Haste
+Whenever another nontoken creature with mana value 2 or less enters under your control, put a +1/+1 counter on this creature.
+When this creature dies, it deals damage equal to its power to target player. => Haste
+Whenever another nontoken creature with mana value 2 or less you control enters, put a +1/+1 counter on this creature.
+When this creature dies, it deals damage equal to its power to target player.
+
+Lavalarga
+rules_text: Reach
+At the beginning of your first main phase, put two +1/+1 counters on this creature. Then if it has three or more counters on it, remove all counters from it and it deals that much damage to target opponent. => Reach
+At the beginning of your upkeep, put a +1/+1 counter on this creature. Then if it has two or more counters on it, remove all counters from it and it deals that much damage to target opponent.
+pt: 2/2 => 2/3
+
+Mottled Skarr
+rules_text: This creature has first strike as long as its attacking.
+Whenever this creature attacks, if it's modified, exile the top card of your library. You may play that card this turn. [i](Equipment, Auras you control, and counters are modifications.)[/i] => This creature has first strike during your turn.
+Whenever this creature attacks, if it's modified, exile the top card of your library. You may play that card this turn. [i](Equipment, Auras you control, and counters are modifications.)[/i]
+
+Skarr Scout
+rules_text: At the beginning of combat on your turn, if you control three or more creatures, this creature gains double strike and haste until end of turn.
+{T}: Add {R}. Spend this mana only to cast an Equipment spell or activate an equip ability. => At the beginning of combat on your turn, if you control three or more creatures, this creature gains double strike and haste until end of turn.
+{T}: Add {R}. Spend this mana only to cast an Equipment spell or activate an ability of an Equipment.
+
+Target Practice
+rules_text: Choose two —
+• You may discard a card. If you do, draw two cards.
+• Target practice deals 3 damage to any target.
+• Change the target of another target spell or ability with a single target. => Choose two — 
+• Target practice deals 3 damage to any target.
+• Up to two target creatures can't block this turn.
+• Change the target of another target spell or ability with a single target.
+
+The First Seamstress
+rules_text: When The First Seamstress enters, you may pay {1} up to three times. When you do, choose up to that many —
+• Destroy target artifact.
+• Put two +1/+1 counters on up to one other target creature.
+• You may discard an artifact card or sacrifice an artifact. If you do, draw two cards. => When The First Seamstress enters, you may pay {1} up to three times. When you do, choose up to that many —
+• Destroy target artifact.
+• Put two +1/+1 counters on up to one other target creature.
+• You may discard a card or sacrifice an artifact. If you do, draw two cards.
+
+Magnetite Dice
+rules_text: [i](Tools enter with three charge counters on them.)[/i]
+Flash
+When this Equipment enters, attach it to target creature you control. It gains indestructible until end of turn.
+At the beginning of your upkeep, you may remove a charge counter from this Equipment. If you do, roll a d6. Put a +1/+1 counter on equipped creature, and an additional +1/+1 counter on it if you rolled a 6.
+Equip {3} => [i](Tools enter with three charge counters on them.)[/i]
+Flash
+When this Equipment enters, attach it to target creature you control. It gains indestructible until end of turn.
+At the beginning of your upkeep, you may remove a charge counter from this Equipment. If you do, put a +1/+1 counter on equipped creature.
+Equip {2}
+
+Crawling Craggler
+rules_text: Reach, ward {2}
+[i]Verdant[/i] — This creature enters with X +1/+1 counters, where X is the number of colors among permanents you control. => Reach, ward {2}
+[i]Verdant[/i] — This creature enters with X +1/+1 counters on it, where X is the number of colors among permanents you control. [i](It doesn't count itself.)[/i]
+
+Hardbone Elder
+rules_text: Reach
+Whenever one or more creatures and/or artifacts you control die, or one or more creatures and/or artifact cards are put into your graveyard from anywhere other than the battlefield, put a +1/+1 counter on this creature. => Reach
+Whenever one or more creatures and/or artifact cards are put into your graveyard from anywhere, put a +1/+1 counter on this creature.
+
+Horned Pilgrim
+rules_text: Whenever you cast a Song spell, untap this creature. It gains vigilance until end of turn.
+{T}: Add one mana of any color. => [i]Pilgrimage[/i] — {T}: Add one mana of any color. If you control six or more lands, add three mana in any combination of colors instead.
+
+Overgrown Pilgrim
+rules_text: Vigilance
+[i](Cast this creature's Song while it's on the battlefield. You may only cast one Song per turn. )[/i] => [i]Pilgrimage[/i] — As long as you control six or more lands, this creature has vigilance.
+[i](Cast this creature's Song while it's on the battlefield. You may only cast one Song per turn. )[/i]
+
+Pale Hunt
+rules_text: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle. When you search your library this way, put two +1/+1 counters on target creature you control. => Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.
+Put two +1/+1 counters on up to one target creature you control.
+
+Vog, Hunter Flea
+rules_text: Vigilance
+Whenever another creature enters under your control, add one mana of any color.
+[i](Cast this creature's Song while it's on the battlefield. You may only cast one Song total per turn. )[/i] => Vigilance
+Whenever another creature you control enters, add one mana of any color.
+[i](Cast this creature's Song while it's on the battlefield. You may only cast one Song total per turn. )[/i]
+
+Longclaw
+rules_text: When this Equipment enters, attach it to target creature you control. That creature fights target creature you don't control.
+Equipped creature gets +0/+1 and has reach.
+Equip {2} => When this Equipment enters, attach it to target creature you control. That creature fights up to one target creature you don't control.
+Equipped creature gets +0/+1 and has reach.
+Equip {2}
+
+Trail's End
+rules_text: [i](You may only cast one Song total per turn.)[/i]
+Draw cards equal to the greatest power among creatures you control. When you do, exile target artifact or enchantment.
+Flashback—Tap any number of untapped creatures you control with total power 8 or greater. [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i] => [i](You may only cast one Song total per turn.)[/i]
+Draw cards equal to the greatest power among creatures you control. When you do, exile up to one target artifact or enchantment.
+Flashback—Tap any number of untapped creatures you control with total power 8 or greater. [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i]
+
+Father of the Flame
+rules_text: Whenever you cast a creature spell, put a +1/+1 counter on this creature.
+{T}, Remove X counters from Father and sacrifice it: It deals X damage to target opponent. Search your library for an Equipment card with mana value X or less, reveal it, put it onto the battlefield attached to target creature you control, then shuffle. Activate only as a sorcery. => Whenever you cast a creature spell, put a +1/+1 counter on Father.
+{T}, Remove X counters from Father: It deals X damage to target opponent. Search your library for an Equipment card with mana value X or less, reveal it, put it onto the battlefield attached to another target creature you control, then shuffle. Activate only as a sorcery.
+
+Fourth Chorus
+rules_text: Whenever Fourth Chorus attacks, create a Silk token. Then, it deals X damage divided among any number of targets, where X is the number of other artifacts you control. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i] => Whenever Fourth Chorus attacks, create a Silk token. Then, Fourth Chorus deals X damage divided among any number of targets, where X is the number of other artifacts you control. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+
+Groal the Great
+rules_text: Ward—Pay 2 life.
+Groal gets +X/+0, where X is the number of creature cards in your graveyard. If X is 5 or more, Groal has flying.
+Ward abilities of permanents you control trigger an additional time. => Ward—Pay 2 life.
+Groal gets +X/+0, where X is the number of creature cards in your graveyard. If X is 5 or greater, Groal has flying.
+Ward abilities of permanents you control trigger an additional time.
+
+Mossberry Hunt
+rules_text: [i]Verdant[/i] — Search your library for X basic land cards, where X is the number of colors among permanents you control. Put half of them, rounded up, onto the battlefield, and put the rest into your hand. Then shuffle. => [i]Verdant[/i] — Search your library for up to X basic land cards, where X is the number of colors among permanents you control. Reveal them, then put half of them, rounded up, onto the battlefield, and put the rest into your hand. Then shuffle.
+
+Choir Maestro
+rules_text: Flying
+Whenever this creature attacks, create three 1/1 Insect Construct artifact creature tokens with flying that are tapped and attacking. Sacrifice those tokens at the beginning of the next end step. => Flying
+Whenever this creature attacks, create three 1/1 colorless Insect Construct artifact creature tokens with flying that are tapped and attacking. Sacrifice those tokens at the beginning of the next end step.
+
+Verdanirs
+rules_text: When this creature enters, if you cast it, create a token that's a copy of it.
+[i]Verdant[/i] — This creature's power is equal to the number of colors among permanents you control. => Vigilance
+[i]Verdant[/i] — This creature's power and toughness are each equal to the number of colors among permanents you control.
+pt: */1 => */*
+
+Plasmified Zango
+rules_text: Zango's power is equal to the number of card types among cards in all graveyards, and its toughness is equal to that number plus 1.
+Whenever Zango is dealt damage, you may sacrifice another creature or artifact. If you do, it deals that much damage to any other target. => Zango's power is equal to the number of card types among cards in all graveyards, and its toughness is equal to that number plus 1.
+Whenever Zango is dealt damage, you may sacrifice another creature or artifact. If you do, Zango deals that much damage to any other target.
+
+Twisted End
+rules_text: Up to one target creature you control becomes a colorless Plant in addition to its other types and has base power and toughness 1/1. It gains indestructible until end of turn. Then, destroy all creatures. => Up to one target creature you control becomes a colorless Plant in addition to its other types and has base power and toughness 1/1. [i](This effect lasts indefinitely.)[/i] It gains indestructible until end of turn. Then, destroy all creatures.
+
+Needolin
+rules_text: [i](Tools enter with three charge counters on them.)[/i]
+Equipped creature gets +2/+1 and has first strike during your turn.
+Remove a charge counter from this Equipment: The next Song spell you cast this turn costs {2} less to cast.
+Equip {3} => [i](Tools enter with three charge counters on them.)[/i]
+Equipped creature gets +2/+1 and has first strike.
+Remove a charge counter from this Equipment: The next Song spell you cast this turn costs {2} less to cast.
+Equip {3}
+
+Watcher at the Edge
+rules_text: Vigilance
+{T}, Mill a card: Add one mana of any color.
+{X}: Put X +1/+1 counters on this artifact. If it's not a creature, it becomes a 0/0 Insect Soldier in addition to its other types. Activate only if there are three or more creature cards in your graveyard, and only once. => Vigilance
+{T}, Mill a card: Target player adds one mana of any color.
+{X}: Put X +1/+1 counters on this artifact. If it's not a creature, it becomes a 0/0 Insect Soldier in addition to its other types. Activate only if there are three or more creature cards in your graveyard, and only once.
+
+Weavenest Atla
+rules_text: {T}: Add {C}.
+{4}, {T}: Proliferate. [i](Choose any number of permanents and/or players, then give each another counter of each kind already there.)[/i] => {T}: Add {C}.
+{2}, {T}: For each type of counter on target permanent, put another counter of that type on it.
+
+Crest of the Shaman
+rules_text: Crest — Behold four multicolored cards. [i](If this card is your chosen Crest outside the game, you may activate the ability as a sorcery. If you do, replace your next draw with this card.)[/i]
+Whenever you cast a spell, you may draw a card for each of that spell's colors.
+{3}, {T}: Discard a card. If you discarded a multicolored card this way, Crest of the Shaman deals 3 damage to any target. => Crest — Behold four multicolored cards. [i](If this card is your chosen Crest outside the game, you may activate the ability as a sorcery. If you do, replace your next draw with this card.)[/i]
+When Crest of the Shaman enters, draw a card for each multicolored card in your graveyard.
+{3}, {T}, Discard a card: If the discarded card is multicolored, Crest of the Shaman deals 3 damage to any target.
+
+The Snail Shamans
+rules_text: Ward—{1}, Pay 2 life.
+Permanent cards in your graveyard have Dream. [i](They can be played from your graveyard by discarding a card in addition to their other costs. Dream only once per turn.)[/i]
+Spells you cast from your graveyard cost {2} less to cast. => Ward—{1}, Pay 2 life.
+Permanent cards in your graveyard have Dream. [i](They can be played from your graveyard by discarding a card in addition to paying their other costs. Dream only once per turn.)[/i]
+Spells you cast from your graveyard cost {2} less to cast.
+
+Wreath of Purity
+rules_text: [i](Tools enter with three charge counters on them.)[/i]
+Creatures you control get +1/+1 and have ward {2} as long as this Equipment has a charge counter on it. At the beginning of your upkeep, remove a charge counter from this Equipment.
+Equipped creature gets +3/+3 and has vigilance.
+Equip {1}{G} => [i](Tools enter with three charge counters on them.)[/i]
+Creatures you control other than equipped creature get +1/+1 and have ward {2} as long as this Equipment has a charge counter on it. At the beginning of your upkeep, remove a charge counter from this Equipment.
+Equipped creature gets +3/+3 and has vigilance.
+Equip {1}{G}
+
+Pilgrim Bellbearer
+rules_text: Flying
+[i]Pilgrimage[/i] — When this creature enters, surveil 2. Then if you control six or more lands, you gain 3 life. => Flying
+[i]Pilgrimage[/i] — When this creature enters, surveil 1. If you control six or more lands, draw a card instead.
+
+Ancient Heart
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I, II — Create two 1/1 green Insect Plant creature tokens.
+III — Up to two target creatures you control each explore. [i](Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back on top or into your graveyard.)[/i] 
+IV — Exile this Saga, then return it to the battlefield transformed under your control. => [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I, II — Create two 1/1 green Insect Plant creature tokens.
+III — Up to two target creatures you control each explore.
+IV — Exile this Saga, then return it to the battlefield transformed under your control.
+special_text: [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I, II — Create two 1/1 green Insect Plant creature tokens.
+III — Up to two target creatures you control each explore. [i](Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back on top or into your graveyard.)[/i] 
+IV — Exile this Saga, then return it to the battlefield transformed under your control. => [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I, II — Create two 1/1 green Insect Plant creature tokens.
+III — Up to two target creatures you control each explore.
+IV — Exile this Saga, then return it to the battlefield transformed under your control.
+
+Hardened Legacy
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+Flash
+I — Create a token that's a copy of target permanent.
+II — You may have target creature you control becomes an artifact and lose all other card types. If you do, draw two cards.
+III — Exile this Saga, then return it to the battlefield transformed under your control. => [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+Flash
+I — Gain control of target creature with mana value 4 or less.
+II — You may have target creature you control becomes an artifact and lose all other card types. If you do, draw two cards.
+III — Exile this Saga, then return it to the battlefield transformed under your control.
+special_text: [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+Flash
+I — Create a token that's a copy of target permanent.
+II — You may have target creature you control becomes an artifact and lose all other card types. If you do, draw two cards.
+III — Exile this Saga, then return it to the battlefield transformed under your control. => [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+Flash
+I — Gain control of target creature with mana value 4 or less.
+II — You may have target creature you control becomes an artifact and lose all other card types. If you do, draw two cards.
+III — Exile this Saga, then return it to the battlefield transformed under your control.
+
+First of the First
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I — Create a 1/2 white Spider token with reach.
+II, III — Put two +1/+1 counters on target creature you control. Create a Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+IV — Exile this Saga, then return it to the battlefield transformed under your control. => [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I — Create a 1/2 white Spider creature token with reach.
+II, III — Put two +1/+1 counters on target creature you control. Create a Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+IV — Exile this Saga, then return it to the battlefield transformed under your control.
+special_text: [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I — Create a 1/2 white Spider token with reach.
+II, III — Put two +1/+1 counters on target creature you control. Create a Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+IV — Exile this Saga, then return it to the battlefield transformed under your control. => [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I — Create a 1/2 white Spider creature token with reach.
+II, III — Put two +1/+1 counters on target creature you control. Create a Silk token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw a card. Activate only if a creature entered under your control this turn.”)[/i]
+IV — Exile this Saga, then return it to the battlefield transformed under your control.
+
+Red Memory
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I — Search your library and/or graveyard for an artifact card with mana value 4 or less, put it onto the battlefield, then shuffle.
+II — You get an emblem with “Artifacts you control have ‘{3}, {T}: This artifact deals 1 damage to any target.'”
+III — Exile this Saga, then return it to the battlefield transformed under your control. => [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I — Return target artifact card from your graveyard to the battlefield.
+II — This Saga deals X damage to any target, where X is the number of artifacts you control.
+III — Exile this Saga, then return it to the battlefield transformed under your control.
+special_text: [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I — Search your library and/or graveyard for an artifact card with mana value 4 or less, put it onto the battlefield, then shuffle.
+II — You get an emblem with “Artifacts you control have ‘{3}, {T}: This artifact deals 1 damage to any target.'”
+III — Exile this Saga, then return it to the battlefield transformed under your control. => [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I — Return target artifact card from your graveyard to the battlefield.
+II — This Saga deals X damage to any target, where X is the number of artifacts you control.
+III — Exile this Saga, then return it to the battlefield transformed under your control.
+
+Fading Voice
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I — You gain an emblem with “Creatures you control get +1/+1.”
+II — Target creature you control deals damage equal to twice its power to target creature you don't control.
+III — Exile this Saga, then return it to the battlefield transformed under your control. => [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I — Target creature you control deals damage equal to twice its power to target creature you don't control.
+II — You get an emblem with “Non-Noble creatures you control get +1/+1.”
+III — Exile this Saga, then return it to the battlefield transformed under your control.
+special_text: [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I — You gain an emblem with “Creatures you control get +1/+1.”
+II — Target creature you control deals damage equal to twice its power to target creature you don't control.
+III — Exile this Saga, then return it to the battlefield transformed under your control. => [i](As this Saga enters and after your draw step, add a lore counter.)[/i]
+I — Target creature you control deals damage equal to twice its power to target creature you don't control.
+II — You get an emblem with “Non-Noble creatures you control get +1/+1.”
+III — Exile this Saga, then return it to the battlefield transformed under your control.
+
+Green Prince of Verdania
+rules_text: [i]Verdant[/i] — When Green Prince enters, you draw X cards, where X is the number of colors among permanents you control.
+When Green Prince dies, return him from your graveyard to the battlefield transformed. => [i]Verdant[/i] — When Green Prince enters, you draw X cards, where X is the number of colors among permanents you control.
+When Green Prince dies, return him to the battlefield transformed.
+
+Citadel of Song
+rules_text: This land enters tapped.
+{T}: Add {W}, {U}, or {B}.
+Craft with artifact {5}{B}{B} [i]({5}{B}{B}, Exile this artifact, Exile an artifact you control or an artifact card from your graveyard: Return this card transformed under its owner's control. Craft only as a sorcery.)[/i] => This land enters tapped.
+{T}: Add {W}, {U}, or {B}.
+Craft with artifact {5}{B}{B} [i]({5}{B}{B}, Exile this land, Exile an artifact you control or an artifact card from your graveyard: Return this card transformed under its owner's control. Craft only as a sorcery.)[/i]
+
+
+VERSION 35 CHANGELOG
 ====================
 
 
