@@ -1,4 +1,452 @@
-﻿VERSION 2 CHANGELOG
+﻿VERSION 3 CHANGELOG
+====================
+
+Show Stopper added.
+Strength in Forgetting added.
+Greenglade Elder added.
+Crimson Curator added.
+Great Hammers added.
+Reckoner Training added.
+Portal Pioneer added.
+Shadows of the Past added.
+Rugged Recruiter added.
+Master Bingwen, the Sieve added.
+Beguiling Cobra added.
+Enraged Firespitter added.
+
+CG10 Noncreature removed.
+CG11 Noncreature removed.
+Emerald Awakener removed.
+CA01 Small Creature removed.
+CA02 MediumWall Creature removed.
+CA03 Large Creature removed.
+CA04 Noncreature removed.
+CA05 Noncreature removed.
+CA06 Noncreature removed.
+CA07 Noncreature removed.
+CA08 Noncreature removed.
+CL01 Noncreature removed.
+CL02 Noncreature removed.
+CL03 Noncreature removed.
+CL05 Noncreature removed.
+CL06 Noncreature removed.
+CL07 Noncreature removed.
+CL08 Noncreature removed.
+CL12 Noncreature removed.
+CL13 Noncreature removed.
+CL15 Noncreature removed.
+CL16 Noncreature removed.
+CL18 Noncreature removed.
+UW02 Small Creature removed.
+UW03 Small Creature removed.
+UW04 Small Creature removed.
+UW05 Small Creature removed.
+UW06 Small Creature removed.
+UW07 Small Creature removed.
+UW09 Medium Creature removed.
+UW10 Medium Creature removed.
+UW11 Medium Creature removed.
+UW12 Medium Creature removed.
+UW13 Noncreature removed.
+Honor removed.
+afsdgadsfgearg removed.
+UW16 Noncreature removed.
+UW17 Noncreature removed.
+UU01 Small Creature removed.
+UU02 Small Creature removed.
+UU05 Large Creature removed.
+UU07 Noncreature removed.
+UU08 Noncreature removed.
+UU09 Noncreature removed.
+UU11 Noncreature removed.
+UU12 Noncreature removed.
+UU13 Noncreature removed.
+UU14 Noncreature removed.
+UU15 Noncreature removed.
+UU16 Noncreature removed.
+UB01 Small Creature removed.
+UB03 Small Creature removed.
+UB04 Small Creature removed.
+UB05 Small Creature removed.
+UB08 Medium Creature removed.
+UB09 Medium Creature removed.
+UB10 Medium Creature removed.
+UB11 Medium Creature removed.
+UB12 Noncreature removed.
+UB13 Noncreature removed.
+UB14 Noncreature removed.
+UB15 Noncreature removed.
+UB16 Noncreature removed.
+UR01 Small Creature removed.
+UR06 Medium Creature removed.
+UR07 Medium Creature removed.
+UR09 Noncreature removed.
+UR10 Noncreature removed.
+UR12 Noncreature removed.
+UR13 Noncreature removed.
+UR14 Noncreature removed.
+UR15 Noncreature removed.
+UR16 Noncreature removed.
+UG01 Small Creature removed.
+UG02 Small Creature removed.
+UG03 Small Creature removed.
+UG04 Small Creature removed.
+UG05 Small Creature removed.
+UG06 Medium Creature removed.
+UG08 Medium Creature removed.
+UG09 Large Creature removed.
+UG10 Large Creature removed.
+UG11 Noncreature removed.
+UG12 Noncreature removed.
+UG13 Noncreature removed.
+UG14 Noncreature removed.
+UG15 Noncreature removed.
+UG16 Noncreature removed.
+UM02 Small Creature removed.
+UM05 Small Creature removed.
+UM07 Small Creature removed.
+UM10 Small Creature removed.
+UM12 Medium Creature removed.
+UM16 Medium Creature removed.
+UM18 Large Creature removed.
+UM19 Large Creature removed.
+UM20 Large Creature removed.
+UA01 SmallWall Creature removed.
+UA02 Large Creature removed.
+UA03 Noncreature removed.
+UA04 Noncreature removed.
+UA05 Noncreature removed.
+UL01 Noncreature removed.
+UL02 Noncreature removed.
+UL03 Noncreature removed.
+Rare White 1-Drop removed.
+RW03 Small Creature removed.
+RW04 Small Creature removed.
+RW08 Medium Creature removed.
+RW09 Medium Creature removed.
+RW11 Noncreature removed.
+RW12 Noncreature removed.
+RU01 Small Creature removed.
+Rare 3-Drop removed.
+RU03 Medium Creature removed.
+RU04 MediumWall Creature removed.
+RU05 Large Creature removed.
+RU06 Large Creature removed.
+RU08 Noncreature removed.
+RU09 Noncreature removed.
+RU10 Noncreature removed.
+RB01 Small Creature removed.
+RB04 Medium Creature removed.
+RB05 Medium Creature removed.
+RB06 Medium Creature removed.
+RB07 Medium Creature removed.
+RB08 Large Creature removed.
+RB09 Large Creature removed.
+RB10 Noncreature removed.
+RB11 Noncreature removed.
+RR03 Small Creature removed.
+RR04 SmallWall Creature removed.
+RR05 Medium Creature removed.
+RR06 Medium Creature removed.
+RR11 Noncreature removed.
+RR12 Noncreature removed.
+RG02 Medium Creature removed.
+RG04 MediumWall Creature removed.
+RG05 Large Creature removed.
+RG06 Noncreature removed.
+RG07 Noncreature removed.
+RG08 Noncreature removed.
+RG09 Noncreature removed.
+RM01 Small Creature removed.
+RM02 Small Creature removed.
+RM03 Small Creature removed.
+RM13 MediumWall Creature removed.
+RA01 Noncreature removed.
+RA02 Noncreature removed.
+RA03 Noncreature removed.
+RA04 Noncreature removed.
+RA05 Noncreature removed.
+RA06 Noncreature removed.
+RL01 Noncreature removed.
+RL02 Noncreature removed.
+RL03 Noncreature removed.
+RL04 Noncreature removed.
+RL05 Noncreature removed.
+RL06 Noncreature removed.
+RL07 Noncreature removed.
+RL08 Noncreature removed.
+RX01 Medium Creature removed.
+MU01 Medium Creature removed.
+MU02 Medium Creature removed.
+MB01 Small Creature removed.
+MR01 Large Creature removed.
+MR02 Noncreature removed.
+MG01 Medium Creature removed.
+MG02 LargeWall Creature removed.
+MM01 SmallWall Creature removed.
+MM02 Medium Creature removed.
+MM03 Medium Creature removed.
+MM04 Medium Creature removed.
+MM09 Large Creature removed.
+MA01 Noncreature removed.
+MA02 Noncreature removed.
+MX01 Large Creature removed.
+RR08 removed.
+Rare White 4-Drop removed.
+Yasuo, the Unforgiven removed.
+
+Legion Veteran
+rules_text: Formation [i](Whenever you cast your second spell each turn, you may activate one of this creature's abilities without paying its costs.)[/i]
+{2}{W}: This creature gains first strike until end of turn. Surveil 1. Activate only as a sorcery. => {W}, Exile this card from your graveyard: Recruit. [i](Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.)[/i]
+
+Rally the Legion
+cost: {1}{RW} => {RW}
+rules_text: Create a 2/2 red Soldier creature token.
+Flashback {3}{RW} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i] => Create a 1/1 white Human Soldier creature token.
+Flashback {1}{RW} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i]
+
+Claws of the Dragon
+rules_text: Prowess, prowess [i](Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn twice.)[/i] => When this creature enters, return target instant card, sorcery card, or card with Tactical from your graveyard to your hand.
+pt: 4/4 => 3/3
+
+Navori Conspirator
+rules_text: {2}{B}, Exile this card from your graveyard: Put a +1/+1 counter and a menace counter on target creature you control. => Sneak {3}{B} [i](You may cast this spell for {3}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+When this creature enters, if the sneak cost was paid, put a +1/+1 counter and a flying counter on up to one target creature.
+
+House Spider
+rules_text: When this creature enters, surveil 3. [i](Look at the top three cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)[/i] => When this creature enters, mill three cards. When you do, if there are seven or more cards in your graveyard, put a menace counter on target creature you control.
+
+Incisive Tactician
+rules_text: When this creature enters, each player discards a card. If you discarded a card this way, draw a card. => When this creature enters, each opponent discards a card. Recruit. [i](Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.)[/i]
+pt: 3/2 => 2/2
+
+Armored Tuskrider
+type: Creature — Elephant => Creature — Elephant Soldier
+rules_text: Menace
+Whenever this creature enters or attacks, you may sacrifice another creature or discard a card. If you do, draw a card and put a +1/+1 counter on this creature.
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i] => Menace
+Whenever this creature enters or attacks, surveil 2.
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i]
+pt: 4/4 => 4/6
+
+LeBlanc's Guile
+type: Sorcery => Instant
+cost: {1}{B} => {B}
+rules_text: Surveil 1, then you lose 1 life and draw a card.
+Flashback {3}{B} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i] => Surveil 1, then recruit. [i](Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.)[/i]
+Flashback {2}{B} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i]
+
+Crowd Favorite
+
+Navori Bladescout
+type: Creature — Yordle Ninja Rogue => Creature — Yordle Ninja Scout
+cost: {4}{G} => {1}{G}
+rules_text: Sneak {3}{G} [i](You may cast this spell for {3}{G} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+Trample
+This creature enters with an additional +1/+1 counter on it for each kind of counter among permanents you control. => This creature can't be blocked as long as it hasn't dealt damage.
+Whenever this creature deals combat damage to a player, the top card of your library enters the spirit realm. [i](Look at it, then exile it face down. You may pay {7} once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)[/i]
+pt: 4/4 => 2/1
+
+Greenglade Lookout
+rules_text: When this creature enters, the top card of your library enters the spirit realm. [i](Look at it, then exile it face down. You may pay {7} once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)[/i] => When this creature enters, the top card of your library enters the spirit realm. [i](Look at it, then exile it face down. You may pay {7} once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)[/i]
+{T}: Add {G}.
+
+Bout Security
+rules_text: Whenever this creature or another creature you control with power 4 or greater enters, target creature gets +1/+0 and gains trample until end of turn. => When this creature enters, if you control a creature with power 4 or greater, draw a card.
+{1}, Sacrifice this creature: Destroy target artifact or enchantment.
+
+Greenglade Duo
+cost: {1}{G} => {4}{G}
+rules_text: The first time this creature attacks, it can't be blocked until end of turn.
+{6}: Create a 1/1 white Ninja creature token with “This creature can't be blocked as long as it hasn't dealt damage.” When you do, put a +1/+1 counter on target Ninja you control. => Sneak {3}{G} [i](You may cast this spell for {3}{G} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+Whenever this creature deals combat damage to a player, create a 1/1 white Ninja creature token with “This creature can't be blocked as long as it hasn't dealt damage.”
+pt: 2/1 => 4/4
+
+Kindly Tavernkeeper
+cost: {2}{G} => {1}{G}{G}
+rules_text: When this creature enters, put a +1/+1 counter on up to one other target creature you control. You gain 3 life. => When this creature enters, you gain 5 life.
+pt: 2/2 => 3/4
+
+Pit Professional
+rules_text: Trample
+Whenever this creature enters, create a Treasure token. => Trample
+When this creature enters, create a Treasure token.
+
+Guardian Tree
+rules_text: Trample
+Ward—Discard two land cards or pay {3}.
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i] => Trample
+Ward—Discard two land cards or pay {2}.
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i]
+
+Forest
+
+Island
+
+Mountain
+
+Plains
+
+Swamp
+
+Wastes
+
+Kinkou Student
+
+Ionian Hookmaster
+
+Solitary Monk
+
+Sai'nen Thousand-Tailed
+
+Shadow Assassin
+
+Legion Saboteur
+
+Hapless Aristocrat
+
+Arachnoid Host
+
+Arena Battlecaster
+
+Trifarian Hopeful
+
+Iron Ballista
+rules_text: Trample
+When this Vehicle enters, it deals 3 damage to any target.
+Crew 3 [i](Tap any number of creatures you control with total power 3 or more: This Vehicle becomes an artifact creature until end of turn.)[/i] => Trample
+When this Vehicle enters, it deals 3 damage to any target.
+Crew 2 [i](Tap any number of creatures you control with total power 2 or more: This Vehicle becomes an artifact creature until end of turn.)[/i]
+
+Legion Marauder
+
+Horns of the Dragon
+
+Swain's Vision
+
+Scaled Snapper
+
+Greenglade Caretaker
+
+Eye of the Dragon
+
+Cloud Drinker
+
+Kinkou Wayfinder
+
+Shadow Apprentice
+cost: {2}{WB} => {1}{W}{B}
+rules_text: Lifelink
+This creature can't be blocked as long as it hasn't dealt damage.
+Whenever this creature deals combat damage to a player, you may sacrifice another creature or exile three cards from your graveyard. If you do, draw a card. => Lifelink
+This creature can't be blocked as long as it hasn't dealt damage.
+Whenever this creature attacks, you may sacrifice another creature or exile three cards from your graveyard. If you do, draw a card.
+
+Windsinger
+
+Legion General
+rules_text: Menace
+Other Soldiers you control have menace.
+Whenever you cast a Soldier spell, create 2/2 red Soldier creature token. => Menace
+Other Soldiers you control get +1/+1.
+Whenever you cast a Soldier spell, recruit, [i](To recruit, draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.)[/i]
+
+Scales of the Dragon
+
+Silent Shadowseer
+
+Thorn of the Rose
+
+Navori Highwaymen
+
+All-Seeing Oracle
+
+Bard's Intervention
+
+Dancing Droplet
+
+Death Mark
+
+Trifarian Assessor
+
+Sion, Undead Juggernaut
+
+Grand Reckoning
+rules_text: Grand Reckoning deals 2 damage to each creature. If you control a creature with power 4 or greater, it deals 3 damage to each creature instead. => Grand Reckoning deals 2 damage to each creature. If you control a creature with power 4 or greater, it deals 4 damage to each creature instead.
+
+Riven, the Exile
+
+Ivern, the Green Father
+
+Draven, Glorious Executioner
+
+Akali, Rogue Assassin
+
+Lissandra, the Last Iceborn
+
+AHRI
+
+Khada Jhin, the Virtuoso
+
+Irelia, the Defiant Blade
+
+Bard, the Wandering Caretaker
+
+Usan, Kinkou Heir
+
+Invasion of Ionia
+
+Yasuo, the Unforgiven
+
+Darius, Hand of Noxus
+
+Shen, the Eye of Twilight
+
+Annie, Burning Child
+
+Sahn-Uzal, Warlord
+
+Zed, Master of Shadows
+
+Tail of the Dragon
+
+Black Rose Spy
+
+Lee Sin, the Blind Monk
+
+Minah Swiftfoot
+
+Vastayan Disciple
+
+Wuju Disciple
+
+Imperial Demolitionist
+
+Lady Elise
+
+Sett, the Boss
+
+LeBlanc, the Deceiver
+rules_text: {WU}, Exile target creature you control: Until end of turn, LeBlanc gains hexproof and becomes a copy of the exiled creature. Return the exiled creature to the battlefield under its owner's control at the beginning of the next end step. Activate only once per turn as a sorcery. => {W}{UB}: Exile target creature you control. Until end of turn, LeBlanc gains hexproof and becomes a copy of that creature. Return the exiled card to the battlefield under its owner's control at the beginning of the next end step.
+
+The Darkin Fan
+
+The Wings and the Wave
+rules_text: Flying
+Whenever one or more cards leave your graveyard, put a +1/+1 counter on this creature.
+Tactical [i](When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)[/i] => Flying
+Whenever one or more cards leave your graveyard, put a +1/+1 counter on this creature. This ability triggers only once each turn.
+Tactical [i](When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)[/i]
+pt: 1/3 => 1/2
+
+Precious Pet
+
+Fallen Rider
+
+Reckless Trifarian
+
+
+VERSION 2 CHANGELOG
 ====================
 
 Brutal Skirmish added.

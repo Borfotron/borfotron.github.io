@@ -5,7 +5,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "29",
+			"collector_number": "17",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/0.png"
 			}
@@ -15,7 +15,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{G/W}",
 			"type": "Creature — Yordle Ninja",
-			"collector_number": "261",
+			"collector_number": "137",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/1.png"
 			}
@@ -25,7 +25,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Human Soldier Advisor",
-			"collector_number": "16",
+			"collector_number": "12",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/2.png"
 			}
@@ -33,9 +33,9 @@
 		{
 			"name": "Rally the Legion",
 			"rarity": "common",
-			"mana_cost": "{1}{R/W}",
+			"mana_cost": "{R/W}",
 			"type": "Sorcery",
-			"collector_number": "255",
+			"collector_number": "132",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/3.png"
 			}
@@ -45,7 +45,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{W}",
 			"type": "Creature — Cat",
-			"collector_number": "13",
+			"collector_number": "9",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/4.png"
 			}
@@ -55,7 +55,7 @@
 			"rarity": "common",
 			"mana_cost": "{W/U}",
 			"type": "Creature — Otter Bird",
-			"collector_number": "262",
+			"collector_number": "138",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/5.png"
 			}
@@ -65,7 +65,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{W}",
 			"type": "Creature — Human Warrior",
-			"collector_number": "7",
+			"collector_number": "4",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/6.png"
 			}
@@ -75,7 +75,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{W}",
 			"type": "Creature — Human Ninja",
-			"collector_number": "14",
+			"collector_number": "10",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/7.png"
 			}
@@ -85,7 +85,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Bird",
-			"collector_number": "5",
+			"collector_number": "2",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/8.png"
 			}
@@ -95,7 +95,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{W}{W}",
 			"type": "Legendary Creature — Dragon",
-			"collector_number": "9",
+			"collector_number": "6",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/9.png"
 			}
@@ -105,7 +105,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Instant",
-			"collector_number": "26",
+			"collector_number": "14",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/10.png"
 			}
@@ -115,7 +115,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{W}",
 			"type": "Enchantment",
-			"collector_number": "17",
+			"collector_number": "13",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/11.png"
 			}
@@ -125,7 +125,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{W}",
 			"type": "Instant",
-			"collector_number": "27",
+			"collector_number": "15",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/12.png"
 			}
@@ -135,7 +135,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{U/B}",
 			"type": "Creature — Bird",
-			"collector_number": "249",
+			"collector_number": "125",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/13.png"
 			}
@@ -145,7 +145,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Yordle Ninja",
-			"collector_number": "48",
+			"collector_number": "23",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/14.png"
 			}
@@ -155,7 +155,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{U}",
 			"type": "Creature — Fish Sorcerer",
-			"collector_number": "58",
+			"collector_number": "30",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/15.png"
 			}
@@ -165,7 +165,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{G/U}",
 			"type": "Creature — Spirit",
-			"collector_number": "260",
+			"collector_number": "136",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/16.png"
 			}
@@ -175,7 +175,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{U/R}",
 			"type": "Creature — Human Monk",
-			"collector_number": "250",
+			"collector_number": "126",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/17.png"
 			}
@@ -185,7 +185,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{U}",
 			"type": "Creature — Bird",
-			"collector_number": "59",
+			"collector_number": "31",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/18.png"
 			}
@@ -195,7 +195,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{U}{U}",
 			"type": "Sorcery",
-			"collector_number": "49",
+			"collector_number": "24",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/19.png"
 			}
@@ -205,7 +205,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{U}",
 			"type": "Instant",
-			"collector_number": "82",
+			"collector_number": "34",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/20.png"
 			}
@@ -215,7 +215,7 @@
 			"rarity": "common",
 			"mana_cost": "{U}",
 			"type": "Instant",
-			"collector_number": "53",
+			"collector_number": "28",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/21.png"
 			}
@@ -225,7 +225,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{U}",
 			"type": "Instant",
-			"collector_number": "47",
+			"collector_number": "22",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/22.png"
 			}
@@ -235,7 +235,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{U}",
 			"type": "Creature — Lizard Wizard",
-			"collector_number": "51",
+			"collector_number": "26",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/23.png"
 			}
@@ -245,7 +245,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{U}",
 			"type": "Instant",
-			"collector_number": "81",
+			"collector_number": "33",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/24.png"
 			}
@@ -255,7 +255,7 @@
 			"rarity": "common",
 			"mana_cost": "{5}{U}",
 			"type": "Creature — Fish Spirit",
-			"collector_number": "56",
+			"collector_number": "29",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/25.png"
 			}
@@ -265,7 +265,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{B}",
 			"type": "Creature — Human Ninja Rogue",
-			"collector_number": "94",
+			"collector_number": "46",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/26.png"
 			}
@@ -275,7 +275,7 @@
 			"rarity": "common",
 			"mana_cost": "{5}{B/G}",
 			"type": "Creature — Human Basilisk Soldier",
-			"collector_number": "248",
+			"collector_number": "124",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/27.png"
 			}
@@ -285,7 +285,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{B}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "92",
+			"collector_number": "45",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/28.png"
 			}
@@ -295,7 +295,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{W/B}",
 			"type": "Creature — Shade Ninja Assassin",
-			"collector_number": "258",
+			"collector_number": "134",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/29.png"
 			}
@@ -305,7 +305,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{B}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "108",
+			"collector_number": "52",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/30.png"
 			}
@@ -315,7 +315,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{B}",
 			"type": "Creature — Spider",
-			"collector_number": "88",
+			"collector_number": "41",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/31.png"
 			}
@@ -325,7 +325,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{B}",
 			"type": "Creature — Human Soldier Rogue",
-			"collector_number": "89",
+			"collector_number": "42",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/32.png"
 			}
@@ -334,8 +334,8 @@
 			"name": "Armored Tuskrider",
 			"rarity": "common",
 			"mana_cost": "{5}{B}",
-			"type": "Creature — Elephant",
-			"collector_number": "84",
+			"type": "Creature — Elephant Soldier",
+			"collector_number": "36",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/33.png"
 			}
@@ -345,7 +345,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{B}",
 			"type": "Instant",
-			"collector_number": "95",
+			"collector_number": "47",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/34.png"
 			}
@@ -355,7 +355,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{B}",
 			"type": "Instant",
-			"collector_number": "109",
+			"collector_number": "53",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/35.png"
 			}
@@ -363,9 +363,9 @@
 		{
 			"name": "LeBlanc's Guile",
 			"rarity": "common",
-			"mana_cost": "{1}{B}",
-			"type": "Sorcery",
-			"collector_number": "91",
+			"mana_cost": "{B}",
+			"type": "Instant",
+			"collector_number": "44",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/36.png"
 			}
@@ -375,7 +375,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{B}",
 			"type": "Instant",
-			"collector_number": "86",
+			"collector_number": "38",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/37.png"
 			}
@@ -385,7 +385,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{B}",
 			"type": "Sorcery",
-			"collector_number": "107",
+			"collector_number": "51",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/38.png"
 			}
@@ -395,7 +395,7 @@
 			"rarity": "common",
 			"mana_cost": "{R}",
 			"type": "Creature — Human Mercenary",
-			"collector_number": "129",
+			"collector_number": "60",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/39.png"
 			}
@@ -405,7 +405,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Human Artificer",
-			"collector_number": "149",
+			"collector_number": "72",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/40.png"
 			}
@@ -415,7 +415,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{U}",
 			"type": "Enchantment — Aura",
-			"collector_number": "50",
+			"collector_number": "25",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/41.png"
 			}
@@ -425,7 +425,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Spider",
-			"collector_number": "148",
+			"collector_number": "71",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/42.png"
 			}
@@ -435,7 +435,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Human Spider Wizard",
-			"collector_number": "150",
+			"collector_number": "73",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/43.png"
 			}
@@ -445,7 +445,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{R}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "128",
+			"collector_number": "59",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/44.png"
 			}
@@ -455,7 +455,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{R}{R}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "154",
+			"collector_number": "77",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/45.png"
 			}
@@ -465,7 +465,7 @@
 			"rarity": "common",
 			"mana_cost": "{R}",
 			"type": "Instant",
-			"collector_number": "127",
+			"collector_number": "58",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/46.png"
 			}
@@ -475,7 +475,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{B/R}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "252",
+			"collector_number": "129",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/47.png"
 			}
@@ -485,7 +485,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Instant",
-			"collector_number": "126",
+			"collector_number": "57",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/48.png"
 			}
@@ -495,7 +495,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Instant",
-			"collector_number": "137",
+			"collector_number": "69",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/49.png"
 			}
@@ -505,17 +505,17 @@
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Instant",
-			"collector_number": "130",
+			"collector_number": "62",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/50.png"
 			}
 		},
 		{
-			"name": "Greenglade Duo",
+			"name": "Navori Bladescout",
 			"rarity": "common",
 			"mana_cost": "{1}{G}",
-			"type": "Creature — Human Yordle Ninja",
-			"collector_number": "170",
+			"type": "Creature — Yordle Ninja Scout",
+			"collector_number": "86",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/51.png"
 			}
@@ -525,7 +525,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{G}",
 			"type": "Creature — Yordle Scout",
-			"collector_number": "171",
+			"collector_number": "82",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/52.png"
 			}
@@ -535,7 +535,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Human Ninja Monk",
-			"collector_number": "11",
+			"collector_number": "7",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/53.png"
 			}
@@ -545,27 +545,27 @@
 			"rarity": "common",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Human Mercenary",
-			"collector_number": "165",
+			"collector_number": "78",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/54.png"
 			}
 		},
 		{
-			"name": "Navori Bladescout",
+			"name": "Greenglade Duo",
 			"rarity": "common",
 			"mana_cost": "{4}{G}",
-			"type": "Creature — Yordle Ninja Rogue",
-			"collector_number": "177",
+			"type": "Creature — Human Yordle Ninja",
+			"collector_number": "80",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/55.png"
 			}
 		},
 		{
 			"name": "Kindly Tavernkeeper",
-			"rarity": "common",
-			"mana_cost": "{2}{G}",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{G}",
 			"type": "Creature — Human Peasant",
-			"collector_number": "174",
+			"collector_number": "85",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/56.png"
 			}
@@ -575,7 +575,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{R/G}",
 			"type": "Creature — Human Warrior",
-			"collector_number": "254",
+			"collector_number": "131",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/57.png"
 			}
@@ -585,27 +585,27 @@
 			"rarity": "common",
 			"mana_cost": "{4}{G}{G}",
 			"type": "Creature — Treefolk Spirit",
-			"collector_number": "172",
+			"collector_number": "83",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/58.png"
 			}
 		},
 		{
-			"name": "CG10 Noncreature",
+			"name": "Show Stopper",
 			"rarity": "common",
 			"mana_cost": "{G}",
 			"type": "Instant",
-			"collector_number": "166",
+			"collector_number": "90",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/59.png"
 			}
 		},
 		{
-			"name": "CG11 Noncreature",
+			"name": "Strength in Forgetting",
 			"rarity": "common",
-			"mana_cost": "{1}{G}",
-			"type": "",
-			"collector_number": "167",
+			"mana_cost": "{3}{G}",
+			"type": "Enchantment — Aura",
+			"collector_number": "92",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/60.png"
 			}
@@ -615,7 +615,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{G}",
 			"type": "Instant",
-			"collector_number": "168",
+			"collector_number": "79",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/61.png"
 			}
@@ -625,129 +625,19 @@
 			"rarity": "common",
 			"mana_cost": "{2}{G}",
 			"type": "Instant",
-			"collector_number": "187",
+			"collector_number": "91",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/62.png"
 			}
 		},
 		{
-			"name": "Emerald Awakener",
+			"name": "Greenglade Elder",
 			"rarity": "common",
 			"mana_cost": "{2}{G}",
-			"type": "Instant",
-			"collector_number": "169",
+			"type": "Creature — Human Ninja",
+			"collector_number": "81",
 			"image_uris": {
 				"en": "https://borfotron.github.io/sets/IOI-files/img/63.png"
-			}
-		},
-		{
-			"name": "CA01 Small Creature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Artifact Creature",
-			"collector_number": "263",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/64.png"
-			}
-		},
-		{
-			"name": "CA02 MediumWall Creature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Artifact Creature",
-			"collector_number": "264",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/65.png"
-			}
-		},
-		{
-			"name": "CA03 Large Creature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Artifact Creature",
-			"collector_number": "265",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/66.png"
-			}
-		},
-		{
-			"name": "CA04 Noncreature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Artifact",
-			"collector_number": "266",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/67.png"
-			}
-		},
-		{
-			"name": "CA05 Noncreature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Artifact",
-			"collector_number": "267",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/68.png"
-			}
-		},
-		{
-			"name": "CA06 Noncreature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Artifact",
-			"collector_number": "268",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/69.png"
-			}
-		},
-		{
-			"name": "CA07 Noncreature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Artifact",
-			"collector_number": "269",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/70.png"
-			}
-		},
-		{
-			"name": "CA08 Noncreature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Artifact",
-			"collector_number": "270",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/71.png"
-			}
-		},
-		{
-			"name": "CL01 Noncreature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "284",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/72.png"
-			}
-		},
-		{
-			"name": "CL02 Noncreature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "285",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/73.png"
-			}
-		},
-		{
-			"name": "CL03 Noncreature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "286",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/74.png"
 			}
 		},
 		{
@@ -755,49 +645,9 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "312",
+			"collector_number": "144",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/75.png"
-			}
-		},
-		{
-			"name": "CL05 Noncreature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "287",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/76.png"
-			}
-		},
-		{
-			"name": "CL06 Noncreature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "288",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/77.png"
-			}
-		},
-		{
-			"name": "CL07 Noncreature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "289",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/78.png"
-			}
-		},
-		{
-			"name": "CL08 Noncreature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "290",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/79.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/64.png"
 			}
 		},
 		{
@@ -805,9 +655,9 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "309",
+			"collector_number": "141",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/80.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/65.png"
 			}
 		},
 		{
@@ -815,9 +665,9 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "311",
+			"collector_number": "143",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/81.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/66.png"
 			}
 		},
 		{
@@ -825,29 +675,9 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "308",
+			"collector_number": "140",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/82.png"
-			}
-		},
-		{
-			"name": "CL12 Noncreature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "291",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/83.png"
-			}
-		},
-		{
-			"name": "CL13 Noncreature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "292",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/84.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/67.png"
 			}
 		},
 		{
@@ -855,29 +685,9 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "310",
+			"collector_number": "142",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/85.png"
-			}
-		},
-		{
-			"name": "CL15 Noncreature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "293",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/86.png"
-			}
-		},
-		{
-			"name": "CL16 Noncreature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "294",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/87.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/68.png"
 			}
 		},
 		{
@@ -885,19 +695,9 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "307",
+			"collector_number": "139",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/88.png"
-			}
-		},
-		{
-			"name": "CL18 Noncreature",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "295",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/89.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/69.png"
 			}
 		},
 		{
@@ -905,189 +705,19 @@
 			"rarity": "uncommon",
 			"mana_cost": "{W}",
 			"type": "Creature — Human Ninja",
-			"collector_number": "15",
+			"collector_number": "11",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/90.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/70.png"
 			}
 		},
 		{
-			"name": "UW02 Small Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{1}{W}",
-			"type": "Creature",
-			"collector_number": "30",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/91.png"
-			}
-		},
-		{
-			"name": "UW03 Small Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{1}{W}",
-			"type": "Creature",
-			"collector_number": "31",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/92.png"
-			}
-		},
-		{
-			"name": "UW04 Small Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{1}{W}",
-			"type": "Creature",
-			"collector_number": "32",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/93.png"
-			}
-		},
-		{
-			"name": "UW05 Small Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{1}{W}",
-			"type": "Creature",
-			"collector_number": "33",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/94.png"
-			}
-		},
-		{
-			"name": "UW06 Small Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{W}",
-			"type": "Creature",
-			"collector_number": "34",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/95.png"
-			}
-		},
-		{
-			"name": "UW07 Small Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{6}{W}",
-			"type": "Creature",
-			"collector_number": "35",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/96.png"
-			}
-		},
-		{
-			"name": "Shadow Apprentice",
+			"name": "Crimson Curator",
 			"rarity": "common",
 			"mana_cost": "{2}{W/B}",
-			"type": "Creature — Human Ninja Assassin",
-			"collector_number": "256",
+			"type": "Creature — Human Warlock",
+			"collector_number": "127",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/97.png"
-			}
-		},
-		{
-			"name": "UW09 Medium Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{2}{W}",
-			"type": "Creature",
-			"collector_number": "36",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/98.png"
-			}
-		},
-		{
-			"name": "UW10 Medium Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{W}",
-			"type": "Creature",
-			"collector_number": "37",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/99.png"
-			}
-		},
-		{
-			"name": "UW11 Medium Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{W}",
-			"type": "Creature",
-			"collector_number": "38",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/100.png"
-			}
-		},
-		{
-			"name": "UW12 Medium Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{4}{W}",
-			"type": "Creature",
-			"collector_number": "39",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/101.png"
-			}
-		},
-		{
-			"name": "UW13 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{W}",
-			"type": "Sorcery",
-			"collector_number": "40",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/102.png"
-			}
-		},
-		{
-			"name": "Honor",
-			"rarity": "uncommon",
-			"mana_cost": "{W}",
-			"type": "Sorcery",
-			"collector_number": "10",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/103.png"
-			}
-		},
-		{
-			"name": "afsdgadsfgearg",
-			"rarity": "uncommon",
-			"mana_cost": "{W}",
-			"type": "",
-			"collector_number": "3",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/104.png"
-			}
-		},
-		{
-			"name": "UW16 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{2}{W}",
-			"type": "",
-			"collector_number": "41",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/105.png"
-			}
-		},
-		{
-			"name": "UW17 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{2}{W}",
-			"type": "",
-			"collector_number": "42",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/106.png"
-			}
-		},
-		{
-			"name": "UU01 Small Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{1}{U}",
-			"type": "Creature",
-			"collector_number": "69",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/107.png"
-			}
-		},
-		{
-			"name": "UU02 Small Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{1}{U}",
-			"type": "Creature",
-			"collector_number": "70",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/108.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/71.png"
 			}
 		},
 		{
@@ -1095,9 +725,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{U/R}",
 			"type": "Creature — Human Peasant",
-			"collector_number": "251",
+			"collector_number": "128",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/109.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/72.png"
 			}
 		},
 		{
@@ -1105,19 +735,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{U}",
 			"type": "Creature — Human Ninja Monk",
-			"collector_number": "68",
+			"collector_number": "32",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/110.png"
-			}
-		},
-		{
-			"name": "UU05 Large Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{4}{U}",
-			"type": "Creature",
-			"collector_number": "71",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/111.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/73.png"
 			}
 		},
 		{
@@ -1125,39 +745,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{4}{W}{U}",
 			"type": "Legendary Creature — Fox Spirit",
-			"collector_number": "229",
+			"collector_number": "113",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/112.png"
-			}
-		},
-		{
-			"name": "UU07 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{U}",
-			"type": "",
-			"collector_number": "72",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/113.png"
-			}
-		},
-		{
-			"name": "UU08 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{U}",
-			"type": "",
-			"collector_number": "73",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/114.png"
-			}
-		},
-		{
-			"name": "UU09 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{1}{U}",
-			"type": "",
-			"collector_number": "74",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/115.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/74.png"
 			}
 		},
 		{
@@ -1165,79 +755,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{U/B}",
 			"type": "Creature — Human Assassin",
-			"collector_number": "257",
+			"collector_number": "133",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/116.png"
-			}
-		},
-		{
-			"name": "UU11 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{U}",
-			"type": "",
-			"collector_number": "75",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/117.png"
-			}
-		},
-		{
-			"name": "UU12 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{U}",
-			"type": "",
-			"collector_number": "76",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/118.png"
-			}
-		},
-		{
-			"name": "UU13 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{U}",
-			"type": "",
-			"collector_number": "77",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/119.png"
-			}
-		},
-		{
-			"name": "UU14 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{U}",
-			"type": "",
-			"collector_number": "78",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/120.png"
-			}
-		},
-		{
-			"name": "UU15 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{4}{U}",
-			"type": "",
-			"collector_number": "79",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/121.png"
-			}
-		},
-		{
-			"name": "UU16 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{6}{U}",
-			"type": "",
-			"collector_number": "80",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/122.png"
-			}
-		},
-		{
-			"name": "UB01 Small Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{B}",
-			"type": "Creature",
-			"collector_number": "110",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/123.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/75.png"
 			}
 		},
 		{
@@ -1245,39 +765,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{B/R}",
 			"type": "Creature — Human Soldier Assassin",
-			"collector_number": "253",
+			"collector_number": "130",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/124.png"
-			}
-		},
-		{
-			"name": "UB03 Small Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{2}{B}",
-			"type": "Creature",
-			"collector_number": "111",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/125.png"
-			}
-		},
-		{
-			"name": "UB04 Small Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{B}",
-			"type": "Creature",
-			"collector_number": "112",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/126.png"
-			}
-		},
-		{
-			"name": "UB05 Small Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{B}",
-			"type": "Creature",
-			"collector_number": "113",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/127.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/76.png"
 			}
 		},
 		{
@@ -1285,9 +775,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{B}",
 			"type": "Creature — Human Noble",
-			"collector_number": "87",
+			"collector_number": "40",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/128.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/77.png"
 			}
 		},
 		{
@@ -1295,109 +785,29 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{B}",
 			"type": "Creature — Spider",
-			"collector_number": "83",
+			"collector_number": "35",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/129.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/78.png"
 			}
 		},
 		{
-			"name": "UB08 Medium Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{2}{B}",
-			"type": "Creature",
-			"collector_number": "114",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/130.png"
-			}
-		},
-		{
-			"name": "UB09 Medium Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{2}{B}",
-			"type": "Creature",
-			"collector_number": "115",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/131.png"
-			}
-		},
-		{
-			"name": "UB10 Medium Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{B}",
-			"type": "Creature",
-			"collector_number": "116",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/132.png"
-			}
-		},
-		{
-			"name": "UB11 Medium Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{5}{B}",
-			"type": "Creature",
-			"collector_number": "117",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/133.png"
-			}
-		},
-		{
-			"name": "UB12 Noncreature",
+			"name": "Great Hammers",
 			"rarity": "uncommon",
 			"mana_cost": "{1}{B}",
-			"type": "",
-			"collector_number": "118",
+			"type": "Artifact — Equipment",
+			"collector_number": "39",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/134.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/79.png"
 			}
 		},
 		{
-			"name": "UB13 Noncreature",
+			"name": "Reckoner Training",
 			"rarity": "uncommon",
-			"mana_cost": "{2}{B}",
-			"type": "",
-			"collector_number": "119",
+			"mana_cost": "{2}{W}{B}",
+			"type": "Enchantment",
+			"collector_number": "111",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/135.png"
-			}
-		},
-		{
-			"name": "UB14 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{B}",
-			"type": "",
-			"collector_number": "120",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/136.png"
-			}
-		},
-		{
-			"name": "UB15 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{4}{B}",
-			"type": "",
-			"collector_number": "121",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/137.png"
-			}
-		},
-		{
-			"name": "UB16 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{4}{B}",
-			"type": "",
-			"collector_number": "122",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/138.png"
-			}
-		},
-		{
-			"name": "UR01 Small Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{R}",
-			"type": "Creature",
-			"collector_number": "155",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/139.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/80.png"
 			}
 		},
 		{
@@ -1405,9 +815,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "125",
+			"collector_number": "56",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/140.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/81.png"
 			}
 		},
 		{
@@ -1415,9 +825,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "153",
+			"collector_number": "76",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/141.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/82.png"
 			}
 		},
 		{
@@ -1425,9 +835,9 @@
 			"rarity": "common",
 			"mana_cost": "{2}{R}",
 			"type": "Artifact — Vehicle",
-			"collector_number": "135",
+			"collector_number": "67",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/142.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/83.png"
 			}
 		},
 		{
@@ -1435,29 +845,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "136",
+			"collector_number": "68",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/143.png"
-			}
-		},
-		{
-			"name": "UR06 Medium Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{R}",
-			"type": "Creature",
-			"collector_number": "156",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/144.png"
-			}
-		},
-		{
-			"name": "UR07 Medium Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{R}",
-			"type": "Creature",
-			"collector_number": "157",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/145.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/84.png"
 			}
 		},
 		{
@@ -1465,29 +855,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{5}{R}",
 			"type": "Creature — Elemental Monk",
-			"collector_number": "133",
+			"collector_number": "65",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/146.png"
-			}
-		},
-		{
-			"name": "UR09 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{R}",
-			"type": "",
-			"collector_number": "158",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/147.png"
-			}
-		},
-		{
-			"name": "UR10 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{R}",
-			"type": "",
-			"collector_number": "159",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/148.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/85.png"
 			}
 		},
 		{
@@ -1495,119 +865,19 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{R}",
 			"type": "Instant",
-			"collector_number": "151",
+			"collector_number": "74",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/149.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/86.png"
 			}
 		},
 		{
-			"name": "UR12 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{1}{R}",
-			"type": "",
-			"collector_number": "160",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/150.png"
-			}
-		},
-		{
-			"name": "UR13 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{2}{R}",
-			"type": "",
-			"collector_number": "161",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/151.png"
-			}
-		},
-		{
-			"name": "UR14 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{2}{R}",
-			"type": "",
-			"collector_number": "162",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/152.png"
-			}
-		},
-		{
-			"name": "UR15 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{R}",
-			"type": "",
-			"collector_number": "163",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/153.png"
-			}
-		},
-		{
-			"name": "UR16 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{5}{R}",
-			"type": "",
-			"collector_number": "164",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/154.png"
-			}
-		},
-		{
-			"name": "UG01 Small Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{G}",
-			"type": "Creature",
-			"collector_number": "188",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/155.png"
-			}
-		},
-		{
-			"name": "UG02 Small Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{1}{G}",
-			"type": "Creature",
-			"collector_number": "189",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/156.png"
-			}
-		},
-		{
-			"name": "UG03 Small Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{1}{G}",
-			"type": "Creature",
-			"collector_number": "190",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/157.png"
-			}
-		},
-		{
-			"name": "UG04 Small Creature",
-			"rarity": "uncommon",
+			"name": "Portal Pioneer",
+			"rarity": "common",
 			"mana_cost": "{2}{G}",
-			"type": "Creature",
-			"collector_number": "191",
+			"type": "Creature — Yordle Scout",
+			"collector_number": "87",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/158.png"
-			}
-		},
-		{
-			"name": "UG05 Small Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{4}{G}",
-			"type": "Creature",
-			"collector_number": "192",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/159.png"
-			}
-		},
-		{
-			"name": "UG06 Medium Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{G}",
-			"type": "Creature",
-			"collector_number": "193",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/160.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/87.png"
 			}
 		},
 		{
@@ -1615,99 +885,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Turtle Lizard",
-			"collector_number": "186",
+			"collector_number": "89",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/161.png"
-			}
-		},
-		{
-			"name": "UG08 Medium Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{G}",
-			"type": "Creature",
-			"collector_number": "194",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/162.png"
-			}
-		},
-		{
-			"name": "UG09 Large Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{6}{G}",
-			"type": "Creature",
-			"collector_number": "195",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/163.png"
-			}
-		},
-		{
-			"name": "UG10 Large Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{8}{G}",
-			"type": "Creature",
-			"collector_number": "196",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/164.png"
-			}
-		},
-		{
-			"name": "UG11 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{G}",
-			"type": "",
-			"collector_number": "197",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/165.png"
-			}
-		},
-		{
-			"name": "UG12 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{G}",
-			"type": "",
-			"collector_number": "198",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/166.png"
-			}
-		},
-		{
-			"name": "UG13 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{1}{G}",
-			"type": "",
-			"collector_number": "199",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/167.png"
-			}
-		},
-		{
-			"name": "UG14 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{1}{G}",
-			"type": "",
-			"collector_number": "200",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/168.png"
-			}
-		},
-		{
-			"name": "UG15 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{G}",
-			"type": "",
-			"collector_number": "201",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/169.png"
-			}
-		},
-		{
-			"name": "UG16 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "{4}{G}",
-			"type": "",
-			"collector_number": "202",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/170.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/88.png"
 			}
 		},
 		{
@@ -1715,19 +895,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{G}{U}",
 			"type": "Creature — Human Ninja",
-			"collector_number": "211",
+			"collector_number": "101",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/171.png"
-			}
-		},
-		{
-			"name": "UM02 Small Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{R}{G}",
-			"type": "Legendary Creature",
-			"collector_number": "235",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/172.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/89.png"
 			}
 		},
 		{
@@ -1735,9 +905,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{R}{W}",
 			"type": "Creature — Human Monk",
-			"collector_number": "210",
+			"collector_number": "100",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/173.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/90.png"
 			}
 		},
 		{
@@ -1745,19 +915,19 @@
 			"rarity": "uncommon",
 			"mana_cost": "{U}{R}",
 			"type": "Creature — Whale Bird",
-			"collector_number": "207",
+			"collector_number": "97",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/174.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/91.png"
 			}
 		},
 		{
-			"name": "UM05 Small Creature",
+			"name": "Shadows of the Past",
 			"rarity": "uncommon",
-			"mana_cost": "{W}{B}",
-			"type": "Creature",
-			"collector_number": "236",
+			"mana_cost": "{1}{B}",
+			"type": "Sorcery",
+			"collector_number": "50",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/175.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/92.png"
 			}
 		},
 		{
@@ -1765,19 +935,19 @@
 			"rarity": "uncommon",
 			"mana_cost": "{G}{W}",
 			"type": "Creature — Human Ninja",
-			"collector_number": "214",
+			"collector_number": "104",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/176.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/93.png"
 			}
 		},
 		{
-			"name": "UM07 Small Creature",
+			"name": "Shadow Apprentice",
 			"rarity": "uncommon",
 			"mana_cost": "{1}{W}{B}",
-			"type": "Creature",
-			"collector_number": "237",
+			"type": "Creature — Human Ninja Assassin",
+			"collector_number": "116",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/177.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/94.png"
 			}
 		},
 		{
@@ -1785,9 +955,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{W}{U}",
 			"type": "Creature — Bird Bard",
-			"collector_number": "245",
+			"collector_number": "121",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/178.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/95.png"
 			}
 		},
 		{
@@ -1795,19 +965,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{B}{R}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "217",
+			"collector_number": "107",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/179.png"
-			}
-		},
-		{
-			"name": "UM10 Small Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{G}{W}",
-			"type": "Creature",
-			"collector_number": "238",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/180.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/96.png"
 			}
 		},
 		{
@@ -1815,19 +975,19 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{U}{R}",
 			"type": "Creature — Human Monk",
-			"collector_number": "230",
+			"collector_number": "114",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/181.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/97.png"
 			}
 		},
 		{
-			"name": "UM12 Medium Creature",
+			"name": "Rugged Recruiter",
 			"rarity": "uncommon",
 			"mana_cost": "{B}{R}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "239",
+			"collector_number": "112",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/182.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/98.png"
 			}
 		},
 		{
@@ -1835,9 +995,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{B}{G}",
 			"type": "Creature — Human Assassin",
-			"collector_number": "233",
+			"collector_number": "118",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/183.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/99.png"
 			}
 		},
 		{
@@ -1845,19 +1005,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{U}{B}",
 			"type": "Creature — Minotaur Rogue",
-			"collector_number": "234",
+			"collector_number": "119",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/184.png"
-			}
-		},
-		{
-			"name": "UM16 Medium Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{R}{W}",
-			"type": "Creature",
-			"collector_number": "240",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/185.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/100.png"
 			}
 		},
 		{
@@ -1865,149 +1015,19 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{B}{G}",
 			"type": "Creature — Human Ninja Rogue",
-			"collector_number": "224",
+			"collector_number": "110",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/186.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/101.png"
 			}
 		},
 		{
-			"name": "UM18 Large Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{U}{B}",
-			"type": "Creature",
-			"collector_number": "241",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/187.png"
-			}
-		},
-		{
-			"name": "UM19 Large Creature",
+			"name": "Master Bingwen, the Sieve",
 			"rarity": "uncommon",
 			"mana_cost": "{4}{R}{G}",
-			"type": "Creature",
-			"collector_number": "242",
+			"type": "Legendary Creature — Bird Warrior",
+			"collector_number": "109",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/188.png"
-			}
-		},
-		{
-			"name": "UM20 Large Creature",
-			"rarity": "uncommon",
-			"mana_cost": "{5}{G}{U}",
-			"type": "Creature",
-			"collector_number": "243",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/189.png"
-			}
-		},
-		{
-			"name": "UA01 SmallWall Creature",
-			"rarity": "uncommon",
-			"mana_cost": "",
-			"type": "Artifact Creature",
-			"collector_number": "279",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/190.png"
-			}
-		},
-		{
-			"name": "UA02 Large Creature",
-			"rarity": "uncommon",
-			"mana_cost": "",
-			"type": "Artifact Creature",
-			"collector_number": "280",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/191.png"
-			}
-		},
-		{
-			"name": "UA03 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "",
-			"type": "Artifact",
-			"collector_number": "281",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/192.png"
-			}
-		},
-		{
-			"name": "UA04 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "",
-			"type": "Artifact",
-			"collector_number": "282",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/193.png"
-			}
-		},
-		{
-			"name": "UA05 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "",
-			"type": "Artifact",
-			"collector_number": "283",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/194.png"
-			}
-		},
-		{
-			"name": "UL01 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "304",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/195.png"
-			}
-		},
-		{
-			"name": "UL02 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "305",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/196.png"
-			}
-		},
-		{
-			"name": "UL03 Noncreature",
-			"rarity": "uncommon",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "306",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/197.png"
-			}
-		},
-		{
-			"name": "Rare White 1-Drop",
-			"rarity": "rare",
-			"mana_cost": "{W}",
-			"type": "Creature",
-			"collector_number": "18",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/198.png"
-			}
-		},
-		{
-			"name": "RW03 Small Creature",
-			"rarity": "rare",
-			"mana_cost": "{3}{W}",
-			"type": "Creature",
-			"collector_number": "20",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/199.png"
-			}
-		},
-		{
-			"name": "RW04 Small Creature",
-			"rarity": "rare",
-			"mana_cost": "{4}{W}",
-			"type": "Creature",
-			"collector_number": "21",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/200.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/102.png"
 			}
 		},
 		{
@@ -2015,29 +1035,9 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Human Ninja Sorcerer",
-			"collector_number": "4",
+			"collector_number": "1",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/201.png"
-			}
-		},
-		{
-			"name": "RW08 Medium Creature",
-			"rarity": "rare",
-			"mana_cost": "{4}{W}",
-			"type": "Creature",
-			"collector_number": "22",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/202.png"
-			}
-		},
-		{
-			"name": "RW09 Medium Creature",
-			"rarity": "rare",
-			"mana_cost": "{5}{W}",
-			"type": "Creature",
-			"collector_number": "23",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/203.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/103.png"
 			}
 		},
 		{
@@ -2045,89 +1045,19 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "6",
+			"collector_number": "3",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/204.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/104.png"
 			}
 		},
 		{
-			"name": "RW11 Noncreature",
+			"name": "Beguiling Cobra",
 			"rarity": "rare",
-			"mana_cost": "{3}{W}",
-			"type": "",
-			"collector_number": "24",
+			"mana_cost": "{5}{U}{U}",
+			"type": "Creature — Snake",
+			"collector_number": "19",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/205.png"
-			}
-		},
-		{
-			"name": "RW12 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "{4}{W}",
-			"type": "",
-			"collector_number": "25",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/206.png"
-			}
-		},
-		{
-			"name": "RU01 Small Creature",
-			"rarity": "rare",
-			"mana_cost": "{1}{U}",
-			"type": "Creature",
-			"collector_number": "60",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/207.png"
-			}
-		},
-		{
-			"name": "Rare 3-Drop",
-			"rarity": "rare",
-			"mana_cost": "{2}{U}",
-			"type": "Creature",
-			"collector_number": "57",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/208.png"
-			}
-		},
-		{
-			"name": "RU03 Medium Creature",
-			"rarity": "rare",
-			"mana_cost": "{5}{U}",
-			"type": "Creature",
-			"collector_number": "61",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/209.png"
-			}
-		},
-		{
-			"name": "RU04 MediumWall Creature",
-			"rarity": "rare",
-			"mana_cost": "{2}{U}",
-			"type": "Creature",
-			"collector_number": "62",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/210.png"
-			}
-		},
-		{
-			"name": "RU05 Large Creature",
-			"rarity": "rare",
-			"mana_cost": "{5}{U}",
-			"type": "Creature",
-			"collector_number": "63",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/211.png"
-			}
-		},
-		{
-			"name": "RU06 Large Creature",
-			"rarity": "rare",
-			"mana_cost": "{5}{U}",
-			"type": "Creature",
-			"collector_number": "64",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/212.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/105.png"
 			}
 		},
 		{
@@ -2135,129 +1065,9 @@
 			"rarity": "rare",
 			"mana_cost": "{U}",
 			"type": "Creature — Elemental",
-			"collector_number": "46",
+			"collector_number": "21",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/213.png"
-			}
-		},
-		{
-			"name": "RU08 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "{3}{U}",
-			"type": "",
-			"collector_number": "65",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/214.png"
-			}
-		},
-		{
-			"name": "RU09 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "{3}{U}",
-			"type": "",
-			"collector_number": "66",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/215.png"
-			}
-		},
-		{
-			"name": "RU10 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "{3}{U}",
-			"type": "",
-			"collector_number": "67",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/216.png"
-			}
-		},
-		{
-			"name": "RB01 Small Creature",
-			"rarity": "rare",
-			"mana_cost": "{3}{B}",
-			"type": "Creature",
-			"collector_number": "97",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/217.png"
-			}
-		},
-		{
-			"name": "RB04 Medium Creature",
-			"rarity": "rare",
-			"mana_cost": "{3}{B}",
-			"type": "Creature",
-			"collector_number": "98",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/218.png"
-			}
-		},
-		{
-			"name": "RB05 Medium Creature",
-			"rarity": "rare",
-			"mana_cost": "{4}{B}",
-			"type": "Creature",
-			"collector_number": "99",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/219.png"
-			}
-		},
-		{
-			"name": "RB06 Medium Creature",
-			"rarity": "rare",
-			"mana_cost": "{5}{B}",
-			"type": "Creature",
-			"collector_number": "100",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/220.png"
-			}
-		},
-		{
-			"name": "RB07 Medium Creature",
-			"rarity": "rare",
-			"mana_cost": "{7}{B}",
-			"type": "Creature",
-			"collector_number": "101",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/221.png"
-			}
-		},
-		{
-			"name": "RB08 Large Creature",
-			"rarity": "rare",
-			"mana_cost": "{4}{B}",
-			"type": "Creature",
-			"collector_number": "102",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/222.png"
-			}
-		},
-		{
-			"name": "RB09 Large Creature",
-			"rarity": "rare",
-			"mana_cost": "{4}{B}",
-			"type": "Creature",
-			"collector_number": "103",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/223.png"
-			}
-		},
-		{
-			"name": "RB10 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "{2}{B}",
-			"type": "",
-			"collector_number": "104",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/224.png"
-			}
-		},
-		{
-			"name": "RB11 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "{3}{B}",
-			"type": "",
-			"collector_number": "105",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/225.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/106.png"
 			}
 		},
 		{
@@ -2265,49 +1075,9 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{B}",
 			"type": "Sorcery",
-			"collector_number": "85",
+			"collector_number": "37",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/226.png"
-			}
-		},
-		{
-			"name": "RR03 Small Creature",
-			"rarity": "rare",
-			"mana_cost": "{2}{R}",
-			"type": "Creature",
-			"collector_number": "141",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/227.png"
-			}
-		},
-		{
-			"name": "RR04 SmallWall Creature",
-			"rarity": "rare",
-			"mana_cost": "{2}{R}",
-			"type": "Creature",
-			"collector_number": "142",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/228.png"
-			}
-		},
-		{
-			"name": "RR05 Medium Creature",
-			"rarity": "rare",
-			"mana_cost": "{2}{R}",
-			"type": "Creature",
-			"collector_number": "143",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/229.png"
-			}
-		},
-		{
-			"name": "RR06 Medium Creature",
-			"rarity": "rare",
-			"mana_cost": "{2}{R}",
-			"type": "Creature",
-			"collector_number": "144",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/230.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/107.png"
 			}
 		},
 		{
@@ -2315,9 +1085,9 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{R}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "152",
+			"collector_number": "75",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/231.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/108.png"
 			}
 		},
 		{
@@ -2325,9 +1095,9 @@
 			"rarity": "rare",
 			"mana_cost": "{5}{B/R}{B/R}",
 			"type": "Legendary Creature — Zombie Soldier",
-			"collector_number": "259",
+			"collector_number": "135",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/232.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/109.png"
 			}
 		},
 		{
@@ -2335,29 +1105,9 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{R}{R}",
 			"type": "Instant",
-			"collector_number": "132",
+			"collector_number": "64",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/233.png"
-			}
-		},
-		{
-			"name": "RR11 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "{3}{R}",
-			"type": "",
-			"collector_number": "146",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/234.png"
-			}
-		},
-		{
-			"name": "RR12 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "{5}{R}",
-			"type": "",
-			"collector_number": "147",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/235.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/110.png"
 			}
 		},
 		{
@@ -2365,19 +1115,9 @@
 			"rarity": "rare",
 			"mana_cost": "{G}{G}",
 			"type": "Legendary Creature — Human Warrior",
-			"collector_number": "185",
+			"collector_number": "88",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/236.png"
-			}
-		},
-		{
-			"name": "RG02 Medium Creature",
-			"rarity": "rare",
-			"mana_cost": "{3}{G}",
-			"type": "Creature",
-			"collector_number": "178",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/237.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/111.png"
 			}
 		},
 		{
@@ -2385,99 +1125,9 @@
 			"rarity": "rare",
 			"mana_cost": "{4}{G}",
 			"type": "Legendary Creature — Treefolk Spirit",
-			"collector_number": "173",
+			"collector_number": "84",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/238.png"
-			}
-		},
-		{
-			"name": "RG04 MediumWall Creature",
-			"rarity": "rare",
-			"mana_cost": "{6}{G}",
-			"type": "Creature",
-			"collector_number": "179",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/239.png"
-			}
-		},
-		{
-			"name": "RG05 Large Creature",
-			"rarity": "rare",
-			"mana_cost": "{4}{G}",
-			"type": "Creature",
-			"collector_number": "180",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/240.png"
-			}
-		},
-		{
-			"name": "RG06 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "{1}{G}",
-			"type": "",
-			"collector_number": "181",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/241.png"
-			}
-		},
-		{
-			"name": "RG07 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "{3}{G}",
-			"type": "",
-			"collector_number": "182",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/242.png"
-			}
-		},
-		{
-			"name": "RG08 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "{3}{G}",
-			"type": "",
-			"collector_number": "183",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/243.png"
-			}
-		},
-		{
-			"name": "RG09 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "{5}{G}",
-			"type": "",
-			"collector_number": "184",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/244.png"
-			}
-		},
-		{
-			"name": "RM01 Small Creature",
-			"rarity": "rare",
-			"mana_cost": "{G}{U}",
-			"type": "Creature",
-			"collector_number": "225",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/245.png"
-			}
-		},
-		{
-			"name": "RM02 Small Creature",
-			"rarity": "rare",
-			"mana_cost": "{U}{B}",
-			"type": "Creature",
-			"collector_number": "226",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/246.png"
-			}
-		},
-		{
-			"name": "RM03 Small Creature",
-			"rarity": "rare",
-			"mana_cost": "{1}{G}{W}",
-			"type": "Creature",
-			"collector_number": "227",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/247.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/112.png"
 			}
 		},
 		{
@@ -2485,9 +1135,9 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{B}{R}",
 			"type": "Legendary Creature — Human Soldier",
-			"collector_number": "209",
+			"collector_number": "99",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/248.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/113.png"
 			}
 		},
 		{
@@ -2495,9 +1145,9 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{R}{W}",
 			"type": "Legendary Creature — Human Ninja Assassin",
-			"collector_number": "205",
+			"collector_number": "95",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/249.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/114.png"
 			}
 		},
 		{
@@ -2505,9 +1155,9 @@
 			"rarity": "rare",
 			"mana_cost": "{W}{U}{B}",
 			"type": "Legendary Creature — Elemental Sorcerer",
-			"collector_number": "218",
+			"collector_number": "108",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/250.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/115.png"
 			}
 		},
 		{
@@ -2515,9 +1165,9 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{G}{U}{R}",
 			"type": "Creature",
-			"collector_number": "204",
+			"collector_number": "94",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/251.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/116.png"
 			}
 		},
 		{
@@ -2525,169 +1175,9 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{U}{B}{R}",
 			"type": "Legendary Creature — Human Assassin",
-			"collector_number": "213",
+			"collector_number": "103",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/252.png"
-			}
-		},
-		{
-			"name": "RM13 MediumWall Creature",
-			"rarity": "rare",
-			"mana_cost": "{2}{B}{G}",
-			"type": "Creature",
-			"collector_number": "228",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/253.png"
-			}
-		},
-		{
-			"name": "RA01 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "",
-			"type": "Artifact",
-			"collector_number": "273",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/254.png"
-			}
-		},
-		{
-			"name": "RA02 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "",
-			"type": "Artifact",
-			"collector_number": "274",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/255.png"
-			}
-		},
-		{
-			"name": "RA03 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "",
-			"type": "Artifact",
-			"collector_number": "275",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/256.png"
-			}
-		},
-		{
-			"name": "RA04 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "",
-			"type": "Artifact",
-			"collector_number": "276",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/257.png"
-			}
-		},
-		{
-			"name": "RA05 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "",
-			"type": "Artifact",
-			"collector_number": "277",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/258.png"
-			}
-		},
-		{
-			"name": "RA06 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "",
-			"type": "Artifact",
-			"collector_number": "278",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/259.png"
-			}
-		},
-		{
-			"name": "RL01 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "296",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/260.png"
-			}
-		},
-		{
-			"name": "RL02 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "297",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/261.png"
-			}
-		},
-		{
-			"name": "RL03 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "298",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/262.png"
-			}
-		},
-		{
-			"name": "RL04 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "299",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/263.png"
-			}
-		},
-		{
-			"name": "RL05 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "300",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/264.png"
-			}
-		},
-		{
-			"name": "RL06 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "301",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/265.png"
-			}
-		},
-		{
-			"name": "RL07 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "302",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/266.png"
-			}
-		},
-		{
-			"name": "RL08 Noncreature",
-			"rarity": "rare",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "303",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/267.png"
-			}
-		},
-		{
-			"name": "RX01 Medium Creature",
-			"rarity": "rare",
-			"mana_cost": "",
-			"type": "Creature",
-			"collector_number": "2",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/268.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/117.png"
 			}
 		},
 		{
@@ -2695,119 +1185,19 @@
 			"rarity": "mythic",
 			"mana_cost": "{1}{W}",
 			"type": "Legendary Creature — Human Warrior",
-			"collector_number": "12",
+			"collector_number": "8",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/269.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/118.png"
 			}
 		},
 		{
-			"name": "MU01 Medium Creature",
+			"name": "Enraged Firespitter",
 			"rarity": "mythic",
-			"mana_cost": "{2}{U}",
-			"type": "Creature",
-			"collector_number": "54",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Creature — Dragon",
+			"collector_number": "61",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/270.png"
-			}
-		},
-		{
-			"name": "MU02 Medium Creature",
-			"rarity": "mythic",
-			"mana_cost": "{5}{U}",
-			"type": "Creature",
-			"collector_number": "55",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/271.png"
-			}
-		},
-		{
-			"name": "MB01 Small Creature",
-			"rarity": "mythic",
-			"mana_cost": "{1}{B}",
-			"type": "Creature",
-			"collector_number": "93",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/272.png"
-			}
-		},
-		{
-			"name": "MR01 Large Creature",
-			"rarity": "mythic",
-			"mana_cost": "{5}{R}",
-			"type": "Creature",
-			"collector_number": "138",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/273.png"
-			}
-		},
-		{
-			"name": "MR02 Noncreature",
-			"rarity": "mythic",
-			"mana_cost": "{3}{R}",
-			"type": "",
-			"collector_number": "139",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/274.png"
-			}
-		},
-		{
-			"name": "MG01 Medium Creature",
-			"rarity": "mythic",
-			"mana_cost": "{2}{G}",
-			"type": "Creature",
-			"collector_number": "175",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/275.png"
-			}
-		},
-		{
-			"name": "MG02 LargeWall Creature",
-			"rarity": "mythic",
-			"mana_cost": "{7}{G}",
-			"type": "Creature",
-			"collector_number": "176",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/276.png"
-			}
-		},
-		{
-			"name": "MM01 SmallWall Creature",
-			"rarity": "mythic",
-			"mana_cost": "{1}{U}{R}",
-			"type": "Creature",
-			"collector_number": "219",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/277.png"
-			}
-		},
-		{
-			"name": "MM02 Medium Creature",
-			"rarity": "mythic",
-			"mana_cost": "{1}{R}{G}",
-			"type": "Creature",
-			"collector_number": "220",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/278.png"
-			}
-		},
-		{
-			"name": "MM03 Medium Creature",
-			"rarity": "mythic",
-			"mana_cost": "{1}{R}{W}",
-			"type": "Creature",
-			"collector_number": "221",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/279.png"
-			}
-		},
-		{
-			"name": "MM04 Medium Creature",
-			"rarity": "mythic",
-			"mana_cost": "{1}{U}{B}",
-			"type": "Creature",
-			"collector_number": "222",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/280.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/119.png"
 			}
 		},
 		{
@@ -2815,9 +1205,9 @@
 			"rarity": "mythic",
 			"mana_cost": "{2}{G}{W}",
 			"type": "Legendary Planeswalker — Bard",
-			"collector_number": "206",
+			"collector_number": "96",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/281.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/120.png"
 			}
 		},
 		{
@@ -2825,9 +1215,9 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{W}{B}",
 			"type": "Legendary Creature — Human Ninja",
-			"collector_number": "244",
+			"collector_number": "120",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/282.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/121.png"
 			}
 		},
 		{
@@ -2835,9 +1225,9 @@
 			"rarity": "mythic",
 			"mana_cost": "{W}{U}{B}{R}{G}",
 			"type": "Enchantment — Saga",
-			"collector_number": "212",
+			"collector_number": "102",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/283.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/122.png"
 			}
 		},
 		{
@@ -2845,59 +1235,9 @@
 			"rarity": "mythic",
 			"mana_cost": "{2}{G}{W}{U}",
 			"type": "Legendary Creature — Human Warrior",
-			"collector_number": "246",
+			"collector_number": "122",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/284.png"
-			}
-		},
-		{
-			"name": "MM09 Large Creature",
-			"rarity": "mythic",
-			"mana_cost": "{6}{W}{U}",
-			"type": "Creature",
-			"collector_number": "223",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/285.png"
-			}
-		},
-		{
-			"name": "MA01 Noncreature",
-			"rarity": "mythic",
-			"mana_cost": "",
-			"type": "Artifact",
-			"collector_number": "271",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/286.png"
-			}
-		},
-		{
-			"name": "MA02 Noncreature",
-			"rarity": "mythic",
-			"mana_cost": "",
-			"type": "Artifact",
-			"collector_number": "272",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/287.png"
-			}
-		},
-		{
-			"name": "MX01 Large Creature",
-			"rarity": "mythic",
-			"mana_cost": "",
-			"type": "Creature",
-			"collector_number": "1",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/288.png"
-			}
-		},
-		{
-			"name": "RR08",
-			"rarity": "rare",
-			"mana_cost": "{3}{R}{R}",
-			"type": "Creature",
-			"collector_number": "145",
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/289.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/123.png"
 			}
 		},
 		{
@@ -2905,16 +1245,16 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{R}{W}{B}",
 			"type": "Legendary Creature — Human Soldier",
-			"collector_number": "208",
+			"collector_number": "98",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/290_back.png"
+					"en": "https://borfotron.github.io/sets/IOI-files/img/124_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/290_front.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/124_front.png"
 			}
 		},
 		{
@@ -2922,16 +1262,16 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{G}{W}{U}",
 			"type": "Legendary Creature — Human Ninja",
-			"collector_number": "232",
+			"collector_number": "117",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/292_back.png"
+					"en": "https://borfotron.github.io/sets/IOI-files/img/126_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/292_front.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/126_front.png"
 			}
 		},
 		{
@@ -2939,33 +1279,16 @@
 			"rarity": "rare",
 			"mana_cost": "{R}",
 			"type": "Legendary Creature — Human Sorcerer",
-			"collector_number": "124",
+			"collector_number": "55",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/294_back.png"
+					"en": "https://borfotron.github.io/sets/IOI-files/img/128_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/294_front.png"
-			}
-		},
-		{
-			"name": "Rare White 4-Drop",
-			"rarity": "rare",
-			"mana_cost": "{3}{W}",
-			"type": "Creature",
-			"collector_number": "19",
-			"back": {
-				"name": "",
-				"type": "",
-				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/296_back.png"
-				}
-			},
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/296_front.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/128_front.png"
 			}
 		},
 		{
@@ -2973,16 +1296,16 @@
 			"rarity": "mythic",
 			"mana_cost": "{2}{B}{B}",
 			"type": "Legendary Creature — Human Warrior",
-			"collector_number": "106",
+			"collector_number": "49",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/298_back.png"
+					"en": "https://borfotron.github.io/sets/IOI-files/img/130_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/298_front.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/130_front.png"
 			}
 		},
 		{
@@ -2990,16 +1313,16 @@
 			"rarity": "mythic",
 			"mana_cost": "{R}{W}{B}",
 			"type": "Legendary Creature — Human Assassin",
-			"collector_number": "247",
+			"collector_number": "123",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/300_back.png"
+					"en": "https://borfotron.github.io/sets/IOI-files/img/132_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/300_front.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/132_front.png"
 			}
 		},
 		{
@@ -3007,16 +1330,16 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Human Ninja",
-			"collector_number": "28",
+			"collector_number": "16",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/302_back.png"
+					"en": "https://borfotron.github.io/sets/IOI-files/img/134_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/302_front.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/134_front.png"
 			}
 		},
 		{
@@ -3024,16 +1347,16 @@
 			"rarity": "common",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Human Rogue",
-			"collector_number": "45",
+			"collector_number": "20",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/304_back.png"
+					"en": "https://borfotron.github.io/sets/IOI-files/img/136_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/304_front.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/136_front.png"
 			}
 		},
 		{
@@ -3041,16 +1364,16 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{U}{R}",
 			"type": "Legendary Creature — Human Monk",
-			"collector_number": "216",
+			"collector_number": "106",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/306_back.png"
+					"en": "https://borfotron.github.io/sets/IOI-files/img/138_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/306_front.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/138_front.png"
 			}
 		},
 		{
@@ -3058,16 +1381,16 @@
 			"rarity": "uncommon",
 			"mana_cost": "{4}{U}{U}",
 			"type": "Legendary Creature — Human Ninja",
-			"collector_number": "52",
+			"collector_number": "27",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/308_back.png"
+					"en": "https://borfotron.github.io/sets/IOI-files/img/140_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/308_front.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/140_front.png"
 			}
 		},
 		{
@@ -3075,16 +1398,16 @@
 			"rarity": "common",
 			"mana_cost": "{G}",
 			"type": "Creature — Ape Ninja",
-			"collector_number": "203",
+			"collector_number": "93",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/310_back.png"
+					"en": "https://borfotron.github.io/sets/IOI-files/img/142_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/310_front.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/142_front.png"
 			}
 		},
 		{
@@ -3092,16 +1415,16 @@
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Rat Ninja Artificer",
-			"collector_number": "43",
+			"collector_number": "18",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/312_back.png"
+					"en": "https://borfotron.github.io/sets/IOI-files/img/144_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/312_front.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/144_front.png"
 			}
 		},
 		{
@@ -3109,16 +1432,16 @@
 			"rarity": "common",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "134",
+			"collector_number": "66",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/314_back.png"
+					"en": "https://borfotron.github.io/sets/IOI-files/img/146_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/314_front.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/146_front.png"
 			}
 		},
 		{
@@ -3126,33 +1449,16 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{B}",
 			"type": "Legendary Creature — Human Spider Noble",
-			"collector_number": "90",
+			"collector_number": "43",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/316_back.png"
+					"en": "https://borfotron.github.io/sets/IOI-files/img/148_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/316_front.png"
-			}
-		},
-		{
-			"name": "Yasuo, the Unforgiven",
-			"rarity": "rare",
-			"mana_cost": "{2}{W}",
-			"type": "Legendary Creature — Human Warrior",
-			"collector_number": "44",
-			"back": {
-				"name": "",
-				"type": "",
-				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/318_back.png"
-				}
-			},
-			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/318_front.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/148_front.png"
 			}
 		},
 		{
@@ -3160,16 +1466,16 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{R}{G}",
 			"type": "Legendary Creature — Human Wolverine Warrior",
-			"collector_number": "231",
+			"collector_number": "115",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/320_back.png"
+					"en": "https://borfotron.github.io/sets/IOI-files/img/150_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/320_front.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/150_front.png"
 			}
 		},
 		{
@@ -3177,9 +1483,9 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{W}{U}",
 			"type": "Legendary Creature — Human Wizard",
-			"collector_number": "215",
+			"collector_number": "105",
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/322.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/152.png"
 			}
 		},
 		{
@@ -3187,16 +1493,16 @@
 			"rarity": "mythic",
 			"mana_cost": "{1}{W}",
 			"type": "Legendary Artifact — Equipment",
-			"collector_number": "8",
+			"collector_number": "5",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/323_back.png"
+					"en": "https://borfotron.github.io/sets/IOI-files/img/153_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/323_front.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/153_front.png"
 			}
 		},
 		{
@@ -3204,16 +1510,16 @@
 			"rarity": "common",
 			"mana_cost": "{2}{B}",
 			"type": "Creature — Bird Frog Sorcerer",
-			"collector_number": "123",
+			"collector_number": "54",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/325_back.png"
+					"en": "https://borfotron.github.io/sets/IOI-files/img/155_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/325_front.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/155_front.png"
 			}
 		},
 		{
@@ -3221,16 +1527,16 @@
 			"rarity": "rare",
 			"mana_cost": "{B}",
 			"type": "Creature — Spider",
-			"collector_number": "96",
+			"collector_number": "48",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/327_back.png"
+					"en": "https://borfotron.github.io/sets/IOI-files/img/157_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/327_front.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/157_front.png"
 			}
 		},
 		{
@@ -3238,16 +1544,16 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Zombie Soldier",
-			"collector_number": "131",
+			"collector_number": "63",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/329_back.png"
+					"en": "https://borfotron.github.io/sets/IOI-files/img/159_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/329_front.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/159_front.png"
 			}
 		},
 		{
@@ -3255,123 +1561,50 @@
 			"rarity": "common",
 			"mana_cost": "{4}{R}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "140",
+			"collector_number": "70",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://borfotron.github.io/sets/IOI-files/img/331_back.png"
+					"en": "https://borfotron.github.io/sets/IOI-files/img/161_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://borfotron.github.io/sets/IOI-files/img/331_front.png"
+				"en": "https://borfotron.github.io/sets/IOI-files/img/161_front.png"
 			}
 		},
 	]
 
 [rare(1)]
-	2 Rare White 1-Drop
-	2 RW03 Small Creature
-	2 RW04 Small Creature
 	2 All-Seeing Oracle
-	2 RW08 Medium Creature
-	2 RW09 Medium Creature
 	2 Bard's Intervention
-	2 RW11 Noncreature
-	2 RW12 Noncreature
-	2 RU01 Small Creature
-	2 Rare 3-Drop
-	2 RU03 Medium Creature
-	2 RU04 MediumWall Creature
-	2 RU05 Large Creature
-	2 RU06 Large Creature
+	2 Beguiling Cobra
 	2 Dancing Droplet
-	2 RU08 Noncreature
-	2 RU09 Noncreature
-	2 RU10 Noncreature
-	2 RB01 Small Creature
-	2 RB04 Medium Creature
-	2 RB05 Medium Creature
-	2 RB06 Medium Creature
-	2 RB07 Medium Creature
-	2 RB08 Large Creature
-	2 RB09 Large Creature
-	2 RB10 Noncreature
-	2 RB11 Noncreature
 	2 Death Mark
-	2 RR03 Small Creature
-	2 RR04 SmallWall Creature
-	2 RR05 Medium Creature
-	2 RR06 Medium Creature
 	2 Trifarian Assessor
 	2 Sion, Undead Juggernaut
 	2 Grand Reckoning
-	2 RR11 Noncreature
-	2 RR12 Noncreature
 	2 Riven, the Exile
-	2 RG02 Medium Creature
 	2 Ivern, the Green Father
-	2 RG04 MediumWall Creature
-	2 RG05 Large Creature
-	2 RG06 Noncreature
-	2 RG07 Noncreature
-	2 RG08 Noncreature
-	2 RG09 Noncreature
-	2 RM01 Small Creature
-	2 RM02 Small Creature
-	2 RM03 Small Creature
 	2 Draven, Glorious Executioner
 	2 Akali, Rogue Assassin
 	2 Lissandra, the Last Iceborn
 	2 AHRI
 	2 Khada Jhin, the Virtuoso
-	2 RM13 MediumWall Creature
-	2 RA01 Noncreature
-	2 RA02 Noncreature
-	2 RA03 Noncreature
-	2 RA04 Noncreature
-	2 RA05 Noncreature
-	2 RA06 Noncreature
-	2 RL01 Noncreature
-	2 RL02 Noncreature
-	2 RL03 Noncreature
-	2 RL04 Noncreature
-	2 RL05 Noncreature
-	2 RL06 Noncreature
-	2 RL07 Noncreature
-	2 RL08 Noncreature
-	2 RX01 Medium Creature
 	1 Irelia, the Defiant Blade
-	1 MU01 Medium Creature
-	1 MU02 Medium Creature
-	1 MB01 Small Creature
-	1 MR01 Large Creature
-	1 MR02 Noncreature
-	1 MG01 Medium Creature
-	1 MG02 LargeWall Creature
-	1 MM01 SmallWall Creature
-	1 MM02 Medium Creature
-	1 MM03 Medium Creature
-	1 MM04 Medium Creature
+	1 Enraged Firespitter
 	1 Bard, the Wandering Caretaker
 	2 Usan, Kinkou Heir
 	1 Invasion of Ionia
 	1 Yasuo, the Unforgiven
-	1 MM09 Large Creature
-	1 MA01 Noncreature
-	1 MA02 Noncreature
-	1 MX01 Large Creature
-	2 RR08
 	2 Darius, Hand of Noxus
 	2 Shen, the Eye of Twilight
 	2 Annie, Burning Child
-	2 Rare White 4-Drop
 	1 Sahn-Uzal, Warlord
 	1 Zed, Master of Shadows
 	2 Tail of the Dragon
 	2 Lee Sin, the Blind Monk
 	2 Lady Elise
-	2 Yasuo, the Unforgiven
 	2 Sett, the Boss
 	2 LeBlanc, the Deceiver
 	1 The Darkin Fan
@@ -3380,112 +1613,37 @@
 [uncommon(3)]
 	4 Shadow Fiend
 	4 Spell Slinger
+	4 Kindly Tavernkeeper
 	4 Kinkou Student
-	4 UW02 Small Creature
-	4 UW03 Small Creature
-	4 UW04 Small Creature
-	4 UW05 Small Creature
-	4 UW06 Small Creature
-	4 UW07 Small Creature
-	4 UW09 Medium Creature
-	4 UW10 Medium Creature
-	4 UW11 Medium Creature
-	4 UW12 Medium Creature
-	4 UW13 Noncreature
-	4 Honor
-	4 afsdgadsfgearg
-	4 UW16 Noncreature
-	4 UW17 Noncreature
-	4 UU01 Small Creature
-	4 UU02 Small Creature
 	4 Ionian Hookmaster
 	4 Solitary Monk
-	4 UU05 Large Creature
 	4 Sai'nen Thousand-Tailed
-	4 UU07 Noncreature
-	4 UU08 Noncreature
-	4 UU09 Noncreature
 	4 Shadow Assassin
-	4 UU11 Noncreature
-	4 UU12 Noncreature
-	4 UU13 Noncreature
-	4 UU14 Noncreature
-	4 UU15 Noncreature
-	4 UU16 Noncreature
-	4 UB01 Small Creature
 	4 Legion Saboteur
-	4 UB03 Small Creature
-	4 UB04 Small Creature
-	4 UB05 Small Creature
 	4 Hapless Aristocrat
 	4 Arachnoid Host
-	4 UB08 Medium Creature
-	4 UB09 Medium Creature
-	4 UB10 Medium Creature
-	4 UB11 Medium Creature
-	4 UB12 Noncreature
-	4 UB13 Noncreature
-	4 UB14 Noncreature
-	4 UB15 Noncreature
-	4 UB16 Noncreature
-	4 UR01 Small Creature
+	4 Great Hammers
+	4 Reckoner Training
 	4 Arena Battlecaster
 	4 Trifarian Hopeful
 	4 Legion Marauder
-	4 UR06 Medium Creature
-	4 UR07 Medium Creature
 	4 Horns of the Dragon
-	4 UR09 Noncreature
-	4 UR10 Noncreature
 	4 Swain's Vision
-	4 UR12 Noncreature
-	4 UR13 Noncreature
-	4 UR14 Noncreature
-	4 UR15 Noncreature
-	4 UR16 Noncreature
-	4 UG01 Small Creature
-	4 UG02 Small Creature
-	4 UG03 Small Creature
-	4 UG04 Small Creature
-	4 UG05 Small Creature
-	4 UG06 Medium Creature
 	4 Scaled Snapper
-	4 UG08 Medium Creature
-	4 UG09 Large Creature
-	4 UG10 Large Creature
-	4 UG11 Noncreature
-	4 UG12 Noncreature
-	4 UG13 Noncreature
-	4 UG14 Noncreature
-	4 UG15 Noncreature
-	4 UG16 Noncreature
 	4 Greenglade Caretaker
-	4 UM02 Small Creature
 	4 Eye of the Dragon
 	4 Cloud Drinker
-	4 UM05 Small Creature
+	4 Shadows of the Past
 	4 Kinkou Wayfinder
-	4 UM07 Small Creature
+	4 Shadow Apprentice
 	4 Windsinger
 	4 Legion General
-	4 UM10 Small Creature
 	4 Scales of the Dragon
-	4 UM12 Medium Creature
+	4 Rugged Recruiter
 	4 Silent Shadowseer
 	4 Thorn of the Rose
-	4 UM16 Medium Creature
 	4 Navori Highwaymen
-	4 UM18 Large Creature
-	4 UM19 Large Creature
-	4 UM20 Large Creature
-	4 UA01 SmallWall Creature
-	4 UA02 Large Creature
-	4 UA03 Noncreature
-	4 UA04 Noncreature
-	4 UA05 Noncreature
-	4 UL01 Noncreature
-	4 UL02 Noncreature
-	4 UL03 Noncreature
+	4 Master Bingwen, the Sieve
 	4 Minah Swiftfoot
 [common(6)]
 	8 Twin Disciplines
@@ -3537,47 +1695,27 @@
 	8 Blazing Crescendo
 	8 Legionary Charge
 	8 Facebreaker
-	8 Greenglade Duo
+	8 Navori Bladescout
 	8 Greenglade Lookout
 	8 Inspiring Mentor
 	8 Bout Security
-	8 Navori Bladescout
-	8 Kindly Tavernkeeper
+	8 Greenglade Duo
 	8 Pit Professional
 	8 Guardian Tree
-	8 CG10 Noncreature
-	8 CG11 Noncreature
+	8 Show Stopper
+	8 Strength in Forgetting
 	8 Deadly Dance
 	8 Spirit Tree's Guidance
-	8 Emerald Awakener
-	8 CA01 Small Creature
-	8 CA02 MediumWall Creature
-	8 CA03 Large Creature
-	8 CA04 Noncreature
-	8 CA05 Noncreature
-	8 CA06 Noncreature
-	8 CA07 Noncreature
-	8 CA08 Noncreature
-	8 CL01 Noncreature
-	8 CL02 Noncreature
-	8 CL03 Noncreature
+	8 Greenglade Elder
 	8 Forest
-	8 CL05 Noncreature
-	8 CL06 Noncreature
-	8 CL07 Noncreature
-	8 CL08 Noncreature
 	8 Island
 	8 Mountain
 	8 Plains
-	8 CL12 Noncreature
-	8 CL13 Noncreature
 	8 Swamp
-	8 CL15 Noncreature
-	8 CL16 Noncreature
 	8 Wastes
-	8 CL18 Noncreature
-	8 Shadow Apprentice
+	8 Crimson Curator
 	8 Iron Ballista
+	8 Portal Pioneer
 	8 Black Rose Spy
 	8 Vastayan Disciple
 	8 Wuju Disciple
@@ -3634,47 +1772,27 @@
 	8 Blazing Crescendo
 	8 Legionary Charge
 	8 Facebreaker
-	8 Greenglade Duo
+	8 Navori Bladescout
 	8 Greenglade Lookout
 	8 Inspiring Mentor
 	8 Bout Security
-	8 Navori Bladescout
-	8 Kindly Tavernkeeper
+	8 Greenglade Duo
 	8 Pit Professional
 	8 Guardian Tree
-	8 CG10 Noncreature
-	8 CG11 Noncreature
+	8 Show Stopper
+	8 Strength in Forgetting
 	8 Deadly Dance
 	8 Spirit Tree's Guidance
-	8 Emerald Awakener
-	8 CA01 Small Creature
-	8 CA02 MediumWall Creature
-	8 CA03 Large Creature
-	8 CA04 Noncreature
-	8 CA05 Noncreature
-	8 CA06 Noncreature
-	8 CA07 Noncreature
-	8 CA08 Noncreature
-	8 CL01 Noncreature
-	8 CL02 Noncreature
-	8 CL03 Noncreature
+	8 Greenglade Elder
 	8 Forest
-	8 CL05 Noncreature
-	8 CL06 Noncreature
-	8 CL07 Noncreature
-	8 CL08 Noncreature
 	8 Island
 	8 Mountain
 	8 Plains
-	8 CL12 Noncreature
-	8 CL13 Noncreature
 	8 Swamp
-	8 CL15 Noncreature
-	8 CL16 Noncreature
 	8 Wastes
-	8 CL18 Noncreature
-	8 Shadow Apprentice
+	8 Crimson Curator
 	8 Iron Ballista
+	8 Portal Pioneer
 	8 Black Rose Spy
 	8 Vastayan Disciple
 	8 Wuju Disciple
@@ -3733,249 +1851,82 @@
 	12 Blazing Crescendo
 	12 Legionary Charge
 	12 Facebreaker
-	12 Greenglade Duo
+	12 Navori Bladescout
 	12 Greenglade Lookout
 	12 Inspiring Mentor
 	12 Bout Security
-	12 Navori Bladescout
-	12 Kindly Tavernkeeper
+	12 Greenglade Duo
+	6 Kindly Tavernkeeper
 	12 Pit Professional
 	12 Guardian Tree
-	12 CG10 Noncreature
-	12 CG11 Noncreature
+	12 Show Stopper
+	12 Strength in Forgetting
 	12 Deadly Dance
 	12 Spirit Tree's Guidance
-	12 Emerald Awakener
-	12 CA01 Small Creature
-	12 CA02 MediumWall Creature
-	12 CA03 Large Creature
-	12 CA04 Noncreature
-	12 CA05 Noncreature
-	12 CA06 Noncreature
-	12 CA07 Noncreature
-	12 CA08 Noncreature
-	12 CL01 Noncreature
-	12 CL02 Noncreature
-	12 CL03 Noncreature
+	12 Greenglade Elder
 	12 Forest
-	12 CL05 Noncreature
-	12 CL06 Noncreature
-	12 CL07 Noncreature
-	12 CL08 Noncreature
 	12 Island
 	12 Mountain
 	12 Plains
-	12 CL12 Noncreature
-	12 CL13 Noncreature
 	12 Swamp
-	12 CL15 Noncreature
-	12 CL16 Noncreature
 	12 Wastes
-	12 CL18 Noncreature
 	6 Kinkou Student
-	6 UW02 Small Creature
-	6 UW03 Small Creature
-	6 UW04 Small Creature
-	6 UW05 Small Creature
-	6 UW06 Small Creature
-	6 UW07 Small Creature
-	12 Shadow Apprentice
-	6 UW09 Medium Creature
-	6 UW10 Medium Creature
-	6 UW11 Medium Creature
-	6 UW12 Medium Creature
-	6 UW13 Noncreature
-	6 Honor
-	6 afsdgadsfgearg
-	6 UW16 Noncreature
-	6 UW17 Noncreature
-	6 UU01 Small Creature
-	6 UU02 Small Creature
+	12 Crimson Curator
 	6 Ionian Hookmaster
 	6 Solitary Monk
-	6 UU05 Large Creature
 	6 Sai'nen Thousand-Tailed
-	6 UU07 Noncreature
-	6 UU08 Noncreature
-	6 UU09 Noncreature
 	6 Shadow Assassin
-	6 UU11 Noncreature
-	6 UU12 Noncreature
-	6 UU13 Noncreature
-	6 UU14 Noncreature
-	6 UU15 Noncreature
-	6 UU16 Noncreature
-	6 UB01 Small Creature
 	6 Legion Saboteur
-	6 UB03 Small Creature
-	6 UB04 Small Creature
-	6 UB05 Small Creature
 	6 Hapless Aristocrat
 	6 Arachnoid Host
-	6 UB08 Medium Creature
-	6 UB09 Medium Creature
-	6 UB10 Medium Creature
-	6 UB11 Medium Creature
-	6 UB12 Noncreature
-	6 UB13 Noncreature
-	6 UB14 Noncreature
-	6 UB15 Noncreature
-	6 UB16 Noncreature
-	6 UR01 Small Creature
+	6 Great Hammers
+	6 Reckoner Training
 	6 Arena Battlecaster
 	6 Trifarian Hopeful
 	12 Iron Ballista
 	6 Legion Marauder
-	6 UR06 Medium Creature
-	6 UR07 Medium Creature
 	6 Horns of the Dragon
-	6 UR09 Noncreature
-	6 UR10 Noncreature
 	6 Swain's Vision
-	6 UR12 Noncreature
-	6 UR13 Noncreature
-	6 UR14 Noncreature
-	6 UR15 Noncreature
-	6 UR16 Noncreature
-	6 UG01 Small Creature
-	6 UG02 Small Creature
-	6 UG03 Small Creature
-	6 UG04 Small Creature
-	6 UG05 Small Creature
-	6 UG06 Medium Creature
+	12 Portal Pioneer
 	6 Scaled Snapper
-	6 UG08 Medium Creature
-	6 UG09 Large Creature
-	6 UG10 Large Creature
-	6 UG11 Noncreature
-	6 UG12 Noncreature
-	6 UG13 Noncreature
-	6 UG14 Noncreature
-	6 UG15 Noncreature
-	6 UG16 Noncreature
 	6 Greenglade Caretaker
-	6 UM02 Small Creature
 	6 Eye of the Dragon
 	6 Cloud Drinker
-	6 UM05 Small Creature
+	6 Shadows of the Past
 	6 Kinkou Wayfinder
-	6 UM07 Small Creature
+	6 Shadow Apprentice
 	6 Windsinger
 	6 Legion General
-	6 UM10 Small Creature
 	6 Scales of the Dragon
-	6 UM12 Medium Creature
+	6 Rugged Recruiter
 	6 Silent Shadowseer
 	6 Thorn of the Rose
-	6 UM16 Medium Creature
 	6 Navori Highwaymen
-	6 UM18 Large Creature
-	6 UM19 Large Creature
-	6 UM20 Large Creature
-	6 UA01 SmallWall Creature
-	6 UA02 Large Creature
-	6 UA03 Noncreature
-	6 UA04 Noncreature
-	6 UA05 Noncreature
-	6 UL01 Noncreature
-	6 UL02 Noncreature
-	6 UL03 Noncreature
-	2 Rare White 1-Drop
-	2 RW03 Small Creature
-	2 RW04 Small Creature
+	6 Master Bingwen, the Sieve
 	2 All-Seeing Oracle
-	2 RW08 Medium Creature
-	2 RW09 Medium Creature
 	2 Bard's Intervention
-	2 RW11 Noncreature
-	2 RW12 Noncreature
-	2 RU01 Small Creature
-	2 Rare 3-Drop
-	2 RU03 Medium Creature
-	2 RU04 MediumWall Creature
-	2 RU05 Large Creature
-	2 RU06 Large Creature
+	2 Beguiling Cobra
 	2 Dancing Droplet
-	2 RU08 Noncreature
-	2 RU09 Noncreature
-	2 RU10 Noncreature
-	2 RB01 Small Creature
-	2 RB04 Medium Creature
-	2 RB05 Medium Creature
-	2 RB06 Medium Creature
-	2 RB07 Medium Creature
-	2 RB08 Large Creature
-	2 RB09 Large Creature
-	2 RB10 Noncreature
-	2 RB11 Noncreature
 	2 Death Mark
-	2 RR03 Small Creature
-	2 RR04 SmallWall Creature
-	2 RR05 Medium Creature
-	2 RR06 Medium Creature
 	2 Trifarian Assessor
 	2 Sion, Undead Juggernaut
 	2 Grand Reckoning
-	2 RR11 Noncreature
-	2 RR12 Noncreature
 	2 Riven, the Exile
-	2 RG02 Medium Creature
 	2 Ivern, the Green Father
-	2 RG04 MediumWall Creature
-	2 RG05 Large Creature
-	2 RG06 Noncreature
-	2 RG07 Noncreature
-	2 RG08 Noncreature
-	2 RG09 Noncreature
-	2 RM01 Small Creature
-	2 RM02 Small Creature
-	2 RM03 Small Creature
 	2 Draven, Glorious Executioner
 	2 Akali, Rogue Assassin
 	2 Lissandra, the Last Iceborn
 	2 AHRI
 	2 Khada Jhin, the Virtuoso
-	2 RM13 MediumWall Creature
-	2 RA01 Noncreature
-	2 RA02 Noncreature
-	2 RA03 Noncreature
-	2 RA04 Noncreature
-	2 RA05 Noncreature
-	2 RA06 Noncreature
-	2 RL01 Noncreature
-	2 RL02 Noncreature
-	2 RL03 Noncreature
-	2 RL04 Noncreature
-	2 RL05 Noncreature
-	2 RL06 Noncreature
-	2 RL07 Noncreature
-	2 RL08 Noncreature
-	2 RX01 Medium Creature
 	1 Irelia, the Defiant Blade
-	1 MU01 Medium Creature
-	1 MU02 Medium Creature
-	1 MB01 Small Creature
-	1 MR01 Large Creature
-	1 MR02 Noncreature
-	1 MG01 Medium Creature
-	1 MG02 LargeWall Creature
-	1 MM01 SmallWall Creature
-	1 MM02 Medium Creature
-	1 MM03 Medium Creature
-	1 MM04 Medium Creature
+	1 Enraged Firespitter
 	1 Bard, the Wandering Caretaker
 	2 Usan, Kinkou Heir
 	1 Invasion of Ionia
 	1 Yasuo, the Unforgiven
-	1 MM09 Large Creature
-	1 MA01 Noncreature
-	1 MA02 Noncreature
-	1 MX01 Large Creature
-	2 RR08
 	2 Darius, Hand of Noxus
 	2 Shen, the Eye of Twilight
 	2 Annie, Burning Child
-	2 Rare White 4-Drop
 	1 Sahn-Uzal, Warlord
 	1 Zed, Master of Shadows
 	2 Tail of the Dragon
@@ -3986,7 +1937,6 @@
 	12 Wuju Disciple
 	12 Imperial Demolitionist
 	2 Lady Elise
-	2 Yasuo, the Unforgiven
 	2 Sett, the Boss
 	2 LeBlanc, the Deceiver
 	1 The Darkin Fan
@@ -4046,249 +1996,82 @@
 	6 Blazing Crescendo
 	6 Legionary Charge
 	6 Facebreaker
-	6 Greenglade Duo
+	6 Navori Bladescout
 	6 Greenglade Lookout
 	6 Inspiring Mentor
 	6 Bout Security
-	6 Navori Bladescout
-	6 Kindly Tavernkeeper
+	6 Greenglade Duo
+	15 Kindly Tavernkeeper
 	6 Pit Professional
 	6 Guardian Tree
-	6 CG10 Noncreature
-	6 CG11 Noncreature
+	6 Show Stopper
+	6 Strength in Forgetting
 	6 Deadly Dance
 	6 Spirit Tree's Guidance
-	6 Emerald Awakener
-	6 CA01 Small Creature
-	6 CA02 MediumWall Creature
-	6 CA03 Large Creature
-	6 CA04 Noncreature
-	6 CA05 Noncreature
-	6 CA06 Noncreature
-	6 CA07 Noncreature
-	6 CA08 Noncreature
-	6 CL01 Noncreature
-	6 CL02 Noncreature
-	6 CL03 Noncreature
+	6 Greenglade Elder
 	6 Forest
-	6 CL05 Noncreature
-	6 CL06 Noncreature
-	6 CL07 Noncreature
-	6 CL08 Noncreature
 	6 Island
 	6 Mountain
 	6 Plains
-	6 CL12 Noncreature
-	6 CL13 Noncreature
 	6 Swamp
-	6 CL15 Noncreature
-	6 CL16 Noncreature
 	6 Wastes
-	6 CL18 Noncreature
 	15 Kinkou Student
-	15 UW02 Small Creature
-	15 UW03 Small Creature
-	15 UW04 Small Creature
-	15 UW05 Small Creature
-	15 UW06 Small Creature
-	15 UW07 Small Creature
-	6 Shadow Apprentice
-	15 UW09 Medium Creature
-	15 UW10 Medium Creature
-	15 UW11 Medium Creature
-	15 UW12 Medium Creature
-	15 UW13 Noncreature
-	15 Honor
-	15 afsdgadsfgearg
-	15 UW16 Noncreature
-	15 UW17 Noncreature
-	15 UU01 Small Creature
-	15 UU02 Small Creature
+	6 Crimson Curator
 	15 Ionian Hookmaster
 	15 Solitary Monk
-	15 UU05 Large Creature
 	15 Sai'nen Thousand-Tailed
-	15 UU07 Noncreature
-	15 UU08 Noncreature
-	15 UU09 Noncreature
 	15 Shadow Assassin
-	15 UU11 Noncreature
-	15 UU12 Noncreature
-	15 UU13 Noncreature
-	15 UU14 Noncreature
-	15 UU15 Noncreature
-	15 UU16 Noncreature
-	15 UB01 Small Creature
 	15 Legion Saboteur
-	15 UB03 Small Creature
-	15 UB04 Small Creature
-	15 UB05 Small Creature
 	15 Hapless Aristocrat
 	15 Arachnoid Host
-	15 UB08 Medium Creature
-	15 UB09 Medium Creature
-	15 UB10 Medium Creature
-	15 UB11 Medium Creature
-	15 UB12 Noncreature
-	15 UB13 Noncreature
-	15 UB14 Noncreature
-	15 UB15 Noncreature
-	15 UB16 Noncreature
-	15 UR01 Small Creature
+	15 Great Hammers
+	15 Reckoner Training
 	15 Arena Battlecaster
 	15 Trifarian Hopeful
 	6 Iron Ballista
 	15 Legion Marauder
-	15 UR06 Medium Creature
-	15 UR07 Medium Creature
 	15 Horns of the Dragon
-	15 UR09 Noncreature
-	15 UR10 Noncreature
 	15 Swain's Vision
-	15 UR12 Noncreature
-	15 UR13 Noncreature
-	15 UR14 Noncreature
-	15 UR15 Noncreature
-	15 UR16 Noncreature
-	15 UG01 Small Creature
-	15 UG02 Small Creature
-	15 UG03 Small Creature
-	15 UG04 Small Creature
-	15 UG05 Small Creature
-	15 UG06 Medium Creature
+	6 Portal Pioneer
 	15 Scaled Snapper
-	15 UG08 Medium Creature
-	15 UG09 Large Creature
-	15 UG10 Large Creature
-	15 UG11 Noncreature
-	15 UG12 Noncreature
-	15 UG13 Noncreature
-	15 UG14 Noncreature
-	15 UG15 Noncreature
-	15 UG16 Noncreature
 	15 Greenglade Caretaker
-	15 UM02 Small Creature
 	15 Eye of the Dragon
 	15 Cloud Drinker
-	15 UM05 Small Creature
+	15 Shadows of the Past
 	15 Kinkou Wayfinder
-	15 UM07 Small Creature
+	15 Shadow Apprentice
 	15 Windsinger
 	15 Legion General
-	15 UM10 Small Creature
 	15 Scales of the Dragon
-	15 UM12 Medium Creature
+	15 Rugged Recruiter
 	15 Silent Shadowseer
 	15 Thorn of the Rose
-	15 UM16 Medium Creature
 	15 Navori Highwaymen
-	15 UM18 Large Creature
-	15 UM19 Large Creature
-	15 UM20 Large Creature
-	15 UA01 SmallWall Creature
-	15 UA02 Large Creature
-	15 UA03 Noncreature
-	15 UA04 Noncreature
-	15 UA05 Noncreature
-	15 UL01 Noncreature
-	15 UL02 Noncreature
-	15 UL03 Noncreature
-	7 Rare White 1-Drop
-	7 RW03 Small Creature
-	7 RW04 Small Creature
+	15 Master Bingwen, the Sieve
 	7 All-Seeing Oracle
-	7 RW08 Medium Creature
-	7 RW09 Medium Creature
 	7 Bard's Intervention
-	7 RW11 Noncreature
-	7 RW12 Noncreature
-	7 RU01 Small Creature
-	7 Rare 3-Drop
-	7 RU03 Medium Creature
-	7 RU04 MediumWall Creature
-	7 RU05 Large Creature
-	7 RU06 Large Creature
+	7 Beguiling Cobra
 	7 Dancing Droplet
-	7 RU08 Noncreature
-	7 RU09 Noncreature
-	7 RU10 Noncreature
-	7 RB01 Small Creature
-	7 RB04 Medium Creature
-	7 RB05 Medium Creature
-	7 RB06 Medium Creature
-	7 RB07 Medium Creature
-	7 RB08 Large Creature
-	7 RB09 Large Creature
-	7 RB10 Noncreature
-	7 RB11 Noncreature
 	7 Death Mark
-	7 RR03 Small Creature
-	7 RR04 SmallWall Creature
-	7 RR05 Medium Creature
-	7 RR06 Medium Creature
 	7 Trifarian Assessor
 	7 Sion, Undead Juggernaut
 	7 Grand Reckoning
-	7 RR11 Noncreature
-	7 RR12 Noncreature
 	7 Riven, the Exile
-	7 RG02 Medium Creature
 	7 Ivern, the Green Father
-	7 RG04 MediumWall Creature
-	7 RG05 Large Creature
-	7 RG06 Noncreature
-	7 RG07 Noncreature
-	7 RG08 Noncreature
-	7 RG09 Noncreature
-	7 RM01 Small Creature
-	7 RM02 Small Creature
-	7 RM03 Small Creature
 	7 Draven, Glorious Executioner
 	7 Akali, Rogue Assassin
 	7 Lissandra, the Last Iceborn
 	7 AHRI
 	7 Khada Jhin, the Virtuoso
-	7 RM13 MediumWall Creature
-	7 RA01 Noncreature
-	7 RA02 Noncreature
-	7 RA03 Noncreature
-	7 RA04 Noncreature
-	7 RA05 Noncreature
-	7 RA06 Noncreature
-	7 RL01 Noncreature
-	7 RL02 Noncreature
-	7 RL03 Noncreature
-	7 RL04 Noncreature
-	7 RL05 Noncreature
-	7 RL06 Noncreature
-	7 RL07 Noncreature
-	7 RL08 Noncreature
-	7 RX01 Medium Creature
 	4 Irelia, the Defiant Blade
-	4 MU01 Medium Creature
-	4 MU02 Medium Creature
-	4 MB01 Small Creature
-	4 MR01 Large Creature
-	4 MR02 Noncreature
-	4 MG01 Medium Creature
-	4 MG02 LargeWall Creature
-	4 MM01 SmallWall Creature
-	4 MM02 Medium Creature
-	4 MM03 Medium Creature
-	4 MM04 Medium Creature
+	4 Enraged Firespitter
 	4 Bard, the Wandering Caretaker
 	7 Usan, Kinkou Heir
 	4 Invasion of Ionia
 	4 Yasuo, the Unforgiven
-	4 MM09 Large Creature
-	4 MA01 Noncreature
-	4 MA02 Noncreature
-	4 MX01 Large Creature
-	7 RR08
 	7 Darius, Hand of Noxus
 	7 Shen, the Eye of Twilight
 	7 Annie, Burning Child
-	7 Rare White 4-Drop
 	4 Sahn-Uzal, Warlord
 	4 Zed, Master of Shadows
 	7 Tail of the Dragon
@@ -4299,7 +2082,6 @@
 	6 Wuju Disciple
 	6 Imperial Demolitionist
 	7 Lady Elise
-	7 Yasuo, the Unforgiven
 	7 Sett, the Boss
 	7 LeBlanc, the Deceiver
 	4 The Darkin Fan
