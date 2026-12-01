@@ -1,0 +1,1298 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Twin Disciplines",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Instant",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/0.png"
+			}
+		},
+		{
+			"name": "Tornado Warrior",
+			"rarity": "common",
+			"mana_cost": "{1}{G/W}",
+			"type": "Creature — Yordle Ninja",
+			"collector_number": "70",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/1.png"
+			}
+		},
+		{
+			"name": "Legion Veteran",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Human Soldier Advisor",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/2.png"
+			}
+		},
+		{
+			"name": "Rally the Legion",
+			"rarity": "common",
+			"mana_cost": "{R/W}",
+			"type": "Sorcery",
+			"collector_number": "68",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/3.png"
+			}
+		},
+		{
+			"name": "Jeweled Protector",
+			"rarity": "common",
+			"mana_cost": "{4}{W}",
+			"type": "Creature — Cat",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/4.png"
+			}
+		},
+		{
+			"name": "Windfarer Hatchling",
+			"rarity": "common",
+			"mana_cost": "{W/U}",
+			"type": "Creature — Otter Bird",
+			"collector_number": "71",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/5.png"
+			}
+		},
+		{
+			"name": "Blossoming Blade",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Human Warrior",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/6.png"
+			}
+		},
+		{
+			"name": "Kinkou Lifeblade",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Human Ninja",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/7.png"
+			}
+		},
+		{
+			"name": "Bahrl Jay",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Bird",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/8.png"
+			}
+		},
+		{
+			"name": "The Empyrean",
+			"rarity": "common",
+			"mana_cost": "{4}{W}{W}",
+			"type": "Legendary Creature — Dragon",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/9.png"
+			}
+		},
+		{
+			"name": "Spirit's Refuge",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Instant",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/10.png"
+			}
+		},
+		{
+			"name": "Path of Most Resistance",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Enchantment",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/11.png"
+			}
+		},
+		{
+			"name": "Steel Tempest",
+			"rarity": "common",
+			"mana_cost": "{4}{W}",
+			"type": "Instant",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/12.png"
+			}
+		},
+		{
+			"name": "Black Rose Pigeons",
+			"rarity": "common",
+			"mana_cost": "{2}{U/B}",
+			"type": "Creature — Bird",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/13.png"
+			}
+		},
+		{
+			"name": "Fae Bladetwirler",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Yordle Ninja",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/14.png"
+			}
+		},
+		{
+			"name": "Rivershaper",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Fish Sorcerer",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/15.png"
+			}
+		},
+		{
+			"name": "Spirit of Wuju",
+			"rarity": "common",
+			"mana_cost": "{3}{G/U}",
+			"type": "Creature — Spirit",
+			"collector_number": "69",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/16.png"
+			}
+		},
+		{
+			"name": "Claws of the Dragon",
+			"rarity": "common",
+			"mana_cost": "{4}{U/R}",
+			"type": "Creature — Human Monk",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/17.png"
+			}
+		},
+		{
+			"name": "Royal Shimmerwing",
+			"rarity": "common",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Bird",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/18.png"
+			}
+		},
+		{
+			"name": "Gruesome Theatre",
+			"rarity": "common",
+			"mana_cost": "{3}{U}{U}",
+			"type": "Sorcery",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/19.png"
+			}
+		},
+		{
+			"name": "Will of Ionia",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/20.png"
+			}
+		},
+		{
+			"name": "Moral Support",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Instant",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/21.png"
+			}
+		},
+		{
+			"name": "Deny",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/22.png"
+			}
+		},
+		{
+			"name": "Manasoul Student",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Lizard Wizard",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/23.png"
+			}
+		},
+		{
+			"name": "Whispered Words",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Instant",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/24.png"
+			}
+		},
+		{
+			"name": "Prancing Sea Spirits",
+			"rarity": "common",
+			"mana_cost": "{5}{U}",
+			"type": "Creature — Fish Spirit",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/25.png"
+			}
+		},
+		{
+			"name": "Navori Conspirator",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Human Ninja Rogue",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/26.png"
+			}
+		},
+		{
+			"name": "Basilisk Rider",
+			"rarity": "common",
+			"mana_cost": "{5}{B/G}",
+			"type": "Creature — Human Basilisk Soldier",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/27.png"
+			}
+		},
+		{
+			"name": "Legion Rearguard",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/28.png"
+			}
+		},
+		{
+			"name": "Trifarian Gloryseeker",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/29.png"
+			}
+		},
+		{
+			"name": "House Spider",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Spider",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/30.png"
+			}
+		},
+		{
+			"name": "Incisive Tactician",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Human Soldier Rogue",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/31.png"
+			}
+		},
+		{
+			"name": "Armored Tuskrider",
+			"rarity": "common",
+			"mana_cost": "{5}{B}",
+			"type": "Creature — Elephant Soldier",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/32.png"
+			}
+		},
+		{
+			"name": "Noxian Guillotine",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Instant",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/33.png"
+			}
+		},
+		{
+			"name": "Twice Slain, Thrice Born",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Instant",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/34.png"
+			}
+		},
+		{
+			"name": "LeBlanc's Guile",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Instant",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/35.png"
+			}
+		},
+		{
+			"name": "For Glory!",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Instant",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/36.png"
+			}
+		},
+		{
+			"name": "Strength in Strength",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Sorcery",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/37.png"
+			}
+		},
+		{
+			"name": "Elegant Edge",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Creature — Human Mercenary",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/38.png"
+			}
+		},
+		{
+			"name": "Solemn Stagehand",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Human Artificer",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/39.png"
+			}
+		},
+		{
+			"name": "Harsh Winds",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/40.png"
+			}
+		},
+		{
+			"name": "Shrieking Spinner",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Spider",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/41.png"
+			}
+		},
+		{
+			"name": "Crowd Favorite",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/42.png"
+			}
+		},
+		{
+			"name": "Trifarian Shieldbreaker",
+			"rarity": "common",
+			"mana_cost": "{4}{R}{R}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/43.png"
+			}
+		},
+		{
+			"name": "Brutal Skirmish",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Instant",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/44.png"
+			}
+		},
+		{
+			"name": "Legion Grenadier",
+			"rarity": "common",
+			"mana_cost": "{1}{B/R}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/45.png"
+			}
+		},
+		{
+			"name": "Blazing Crescendo",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Instant",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/46.png"
+			}
+		},
+		{
+			"name": "Legionary Charge",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Instant",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/47.png"
+			}
+		},
+		{
+			"name": "Facebreaker",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Instant",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/48.png"
+			}
+		},
+		{
+			"name": "Navori Bladescout",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Yordle Ninja Scout",
+			"collector_number": "56",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/49.png"
+			}
+		},
+		{
+			"name": "Greenglade Lookout",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Yordle Scout",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/50.png"
+			}
+		},
+		{
+			"name": "Inspiring Mentor",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Human Ninja Monk",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/51.png"
+			}
+		},
+		{
+			"name": "Bout Security",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Human Mercenary",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/52.png"
+			}
+		},
+		{
+			"name": "Greenglade Duo",
+			"rarity": "common",
+			"mana_cost": "{4}{G}",
+			"type": "Creature — Human Yordle Ninja",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/53.png"
+			}
+		},
+		{
+			"name": "Pit Professional",
+			"rarity": "common",
+			"mana_cost": "{3}{R/G}",
+			"type": "Creature — Human Warrior",
+			"collector_number": "67",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/54.png"
+			}
+		},
+		{
+			"name": "Guardian Tree",
+			"rarity": "common",
+			"mana_cost": "{4}{G}{G}",
+			"type": "Creature — Treefolk Spirit",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/55.png"
+			}
+		},
+		{
+			"name": "Show Stopper",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Instant",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/56.png"
+			}
+		},
+		{
+			"name": "Strength in Forgetting",
+			"rarity": "common",
+			"mana_cost": "{3}{G}",
+			"type": "Enchantment — Aura",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/57.png"
+			}
+		},
+		{
+			"name": "Deadly Dance",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Instant",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/58.png"
+			}
+		},
+		{
+			"name": "Spirit Tree's Guidance",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Instant",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/59.png"
+			}
+		},
+		{
+			"name": "Greenglade Elder",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Human Ninja",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/60.png"
+			}
+		},
+		{
+			"name": "The Mourned",
+			"rarity": "common",
+			"mana_cost": "{4}",
+			"type": "Creature — Satyr Druid",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/61.png"
+			}
+		},
+		{
+			"name": "Shadowtech Mech",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Artifact — Vehicle",
+			"collector_number": "78",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/62.png"
+			}
+		},
+		{
+			"name": "Noxian Battering Ram",
+			"rarity": "common",
+			"mana_cost": "{6}",
+			"type": "Artifact — Vehicle",
+			"collector_number": "76",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/63.png"
+			}
+		},
+		{
+			"name": "Noxian Tellstones",
+			"rarity": "common",
+			"mana_cost": "{1}",
+			"type": "Artifact",
+			"collector_number": "77",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/64.png"
+			}
+		},
+		{
+			"name": "Legion-Issued Handaxe",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Artifact — Equipment",
+			"collector_number": "75",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/65.png"
+			}
+		},
+		{
+			"name": "Ionian Tellstones",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Artifact",
+			"collector_number": "74",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/66.png"
+			}
+		},
+		{
+			"name": "Heart of the Tree",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Artifact",
+			"collector_number": "73",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/67.png"
+			}
+		},
+		{
+			"name": "Citybreaker",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Artifact — Vehicle",
+			"collector_number": "72",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/68.png"
+			}
+		},
+		{
+			"name": "Hirana Monastery",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "83",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/69.png"
+			}
+		},
+		{
+			"name": "Encroaching Battlefront",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "82",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/70.png"
+			}
+		},
+		{
+			"name": "Conquered Kingdom",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "80",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/71.png"
+			}
+		},
+		{
+			"name": "Weh'le Market",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "89",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/72.png"
+			}
+		},
+		{
+			"name": "Spellbound Coastline",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "87",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/73.png"
+			}
+		},
+		{
+			"name": "Noxtorra Gateway",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "84",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/74.png"
+			}
+		},
+		{
+			"name": "Dalamor Plain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "81",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/75.png"
+			}
+		},
+		{
+			"name": "Azure Farms",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "79",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/76.png"
+			}
+		},
+		{
+			"name": "Sion Memorial",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "86",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/77.png"
+			}
+		},
+		{
+			"name": "Reckoner's Arena",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "85",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/78.png"
+			}
+		},
+		{
+			"name": "Temple of Thanjuul",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "88",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/79.png"
+			}
+		},
+		{
+			"name": "Crimson Curator",
+			"rarity": "common",
+			"mana_cost": "{2}{W/B}",
+			"type": "Creature — Human Warlock",
+			"collector_number": "65",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/80.png"
+			}
+		},
+		{
+			"name": "Iron Ballista",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Artifact — Vehicle",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/81.png"
+			}
+		},
+		{
+			"name": "Portal Pioneer",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Yordle Scout",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/82.png"
+			}
+		},
+		{
+			"name": "Black Rose Spy",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Human Rogue",
+			"collector_number": "14",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://borfotron.github.io/sets/IOIC-files/img/83_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/83_front.png"
+			}
+		},
+		{
+			"name": "Vastayan Disciple",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Creature — Ape Ninja",
+			"collector_number": "61",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://borfotron.github.io/sets/IOIC-files/img/85_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/85_front.png"
+			}
+		},
+		{
+			"name": "Wuju Disciple",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Rat Ninja Artificer",
+			"collector_number": "13",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://borfotron.github.io/sets/IOIC-files/img/87_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/87_front.png"
+			}
+		},
+		{
+			"name": "Imperial Demolitionist",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "43",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://borfotron.github.io/sets/IOIC-files/img/89_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/89_front.png"
+			}
+		},
+		{
+			"name": "The Wings and the Wave",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Bird Frog Sorcerer",
+			"collector_number": "37",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://borfotron.github.io/sets/IOIC-files/img/91_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/91_front.png"
+			}
+		},
+		{
+			"name": "Reckless Trifarian",
+			"rarity": "common",
+			"mana_cost": "{4}{R}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "46",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://borfotron.github.io/sets/IOIC-files/img/93_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://borfotron.github.io/sets/IOIC-files/img/93_front.png"
+			}
+		},
+	]
+
+[rare(1)]
+[uncommon(3)]
+[common(6)]
+	8 Twin Disciplines
+	8 Tornado Warrior
+	8 Legion Veteran
+	8 Rally the Legion
+	8 Jeweled Protector
+	8 Windfarer Hatchling
+	8 Blossoming Blade
+	8 Kinkou Lifeblade
+	8 Bahrl Jay
+	8 The Empyrean
+	8 Spirit's Refuge
+	8 Path of Most Resistance
+	8 Steel Tempest
+	8 Black Rose Pigeons
+	8 Fae Bladetwirler
+	8 Rivershaper
+	8 Spirit of Wuju
+	8 Claws of the Dragon
+	8 Royal Shimmerwing
+	8 Gruesome Theatre
+	8 Will of Ionia
+	8 Moral Support
+	8 Deny
+	8 Manasoul Student
+	8 Whispered Words
+	8 Prancing Sea Spirits
+	8 Navori Conspirator
+	8 Basilisk Rider
+	8 Legion Rearguard
+	8 Trifarian Gloryseeker
+	8 House Spider
+	8 Incisive Tactician
+	8 Armored Tuskrider
+	8 Noxian Guillotine
+	8 Twice Slain, Thrice Born
+	8 LeBlanc's Guile
+	8 For Glory!
+	8 Strength in Strength
+	8 Elegant Edge
+	8 Solemn Stagehand
+	8 Harsh Winds
+	8 Shrieking Spinner
+	8 Crowd Favorite
+	8 Trifarian Shieldbreaker
+	8 Brutal Skirmish
+	8 Legion Grenadier
+	8 Blazing Crescendo
+	8 Legionary Charge
+	8 Facebreaker
+	8 Navori Bladescout
+	8 Greenglade Lookout
+	8 Inspiring Mentor
+	8 Bout Security
+	8 Greenglade Duo
+	8 Pit Professional
+	8 Guardian Tree
+	8 Show Stopper
+	8 Strength in Forgetting
+	8 Deadly Dance
+	8 Spirit Tree's Guidance
+	8 Greenglade Elder
+	8 The Mourned
+	8 Shadowtech Mech
+	8 Noxian Battering Ram
+	8 Noxian Tellstones
+	8 Legion-Issued Handaxe
+	8 Ionian Tellstones
+	8 Heart of the Tree
+	8 Citybreaker
+	8 Hirana Monastery
+	8 Encroaching Battlefront
+	8 Conquered Kingdom
+	8 Weh'le Market
+	8 Spellbound Coastline
+	8 Noxtorra Gateway
+	8 Dalamor Plain
+	8 Azure Farms
+	8 Sion Memorial
+	8 Reckoner's Arena
+	8 Temple of Thanjuul
+	8 Crimson Curator
+	8 Iron Ballista
+	8 Portal Pioneer
+	8 Black Rose Spy
+	8 Vastayan Disciple
+	8 Wuju Disciple
+	8 Imperial Demolitionist
+	8 The Wings and the Wave
+	8 Reckless Trifarian
+[common | masterpiece(1)]
+	8 Twin Disciplines
+	8 Tornado Warrior
+	8 Legion Veteran
+	8 Rally the Legion
+	8 Jeweled Protector
+	8 Windfarer Hatchling
+	8 Blossoming Blade
+	8 Kinkou Lifeblade
+	8 Bahrl Jay
+	8 The Empyrean
+	8 Spirit's Refuge
+	8 Path of Most Resistance
+	8 Steel Tempest
+	8 Black Rose Pigeons
+	8 Fae Bladetwirler
+	8 Rivershaper
+	8 Spirit of Wuju
+	8 Claws of the Dragon
+	8 Royal Shimmerwing
+	8 Gruesome Theatre
+	8 Will of Ionia
+	8 Moral Support
+	8 Deny
+	8 Manasoul Student
+	8 Whispered Words
+	8 Prancing Sea Spirits
+	8 Navori Conspirator
+	8 Basilisk Rider
+	8 Legion Rearguard
+	8 Trifarian Gloryseeker
+	8 House Spider
+	8 Incisive Tactician
+	8 Armored Tuskrider
+	8 Noxian Guillotine
+	8 Twice Slain, Thrice Born
+	8 LeBlanc's Guile
+	8 For Glory!
+	8 Strength in Strength
+	8 Elegant Edge
+	8 Solemn Stagehand
+	8 Harsh Winds
+	8 Shrieking Spinner
+	8 Crowd Favorite
+	8 Trifarian Shieldbreaker
+	8 Brutal Skirmish
+	8 Legion Grenadier
+	8 Blazing Crescendo
+	8 Legionary Charge
+	8 Facebreaker
+	8 Navori Bladescout
+	8 Greenglade Lookout
+	8 Inspiring Mentor
+	8 Bout Security
+	8 Greenglade Duo
+	8 Pit Professional
+	8 Guardian Tree
+	8 Show Stopper
+	8 Strength in Forgetting
+	8 Deadly Dance
+	8 Spirit Tree's Guidance
+	8 Greenglade Elder
+	8 The Mourned
+	8 Shadowtech Mech
+	8 Noxian Battering Ram
+	8 Noxian Tellstones
+	8 Legion-Issued Handaxe
+	8 Ionian Tellstones
+	8 Heart of the Tree
+	8 Citybreaker
+	8 Hirana Monastery
+	8 Encroaching Battlefront
+	8 Conquered Kingdom
+	8 Weh'le Market
+	8 Spellbound Coastline
+	8 Noxtorra Gateway
+	8 Dalamor Plain
+	8 Azure Farms
+	8 Sion Memorial
+	8 Reckoner's Arena
+	8 Temple of Thanjuul
+	8 Crimson Curator
+	8 Iron Ballista
+	8 Portal Pioneer
+	8 Black Rose Spy
+	8 Vastayan Disciple
+	8 Wuju Disciple
+	8 Imperial Demolitionist
+	8 The Wings and the Wave
+	8 Reckless Trifarian
+[foil(1)]
+	12 Twin Disciplines
+	12 Tornado Warrior
+	12 Legion Veteran
+	12 Rally the Legion
+	12 Jeweled Protector
+	12 Windfarer Hatchling
+	12 Blossoming Blade
+	12 Kinkou Lifeblade
+	12 Bahrl Jay
+	12 The Empyrean
+	12 Spirit's Refuge
+	12 Path of Most Resistance
+	12 Steel Tempest
+	12 Black Rose Pigeons
+	12 Fae Bladetwirler
+	12 Rivershaper
+	12 Spirit of Wuju
+	12 Claws of the Dragon
+	12 Royal Shimmerwing
+	12 Gruesome Theatre
+	12 Will of Ionia
+	12 Moral Support
+	12 Deny
+	12 Manasoul Student
+	12 Whispered Words
+	12 Prancing Sea Spirits
+	12 Navori Conspirator
+	12 Basilisk Rider
+	12 Legion Rearguard
+	12 Trifarian Gloryseeker
+	12 House Spider
+	12 Incisive Tactician
+	12 Armored Tuskrider
+	12 Noxian Guillotine
+	12 Twice Slain, Thrice Born
+	12 LeBlanc's Guile
+	12 For Glory!
+	12 Strength in Strength
+	12 Elegant Edge
+	12 Solemn Stagehand
+	12 Harsh Winds
+	12 Shrieking Spinner
+	12 Crowd Favorite
+	12 Trifarian Shieldbreaker
+	12 Brutal Skirmish
+	12 Legion Grenadier
+	12 Blazing Crescendo
+	12 Legionary Charge
+	12 Facebreaker
+	12 Navori Bladescout
+	12 Greenglade Lookout
+	12 Inspiring Mentor
+	12 Bout Security
+	12 Greenglade Duo
+	12 Pit Professional
+	12 Guardian Tree
+	12 Show Stopper
+	12 Strength in Forgetting
+	12 Deadly Dance
+	12 Spirit Tree's Guidance
+	12 Greenglade Elder
+	12 The Mourned
+	12 Shadowtech Mech
+	12 Noxian Battering Ram
+	12 Noxian Tellstones
+	12 Legion-Issued Handaxe
+	12 Ionian Tellstones
+	12 Heart of the Tree
+	12 Citybreaker
+	12 Hirana Monastery
+	12 Encroaching Battlefront
+	12 Conquered Kingdom
+	12 Weh'le Market
+	12 Spellbound Coastline
+	12 Noxtorra Gateway
+	12 Dalamor Plain
+	12 Azure Farms
+	12 Sion Memorial
+	12 Reckoner's Arena
+	12 Temple of Thanjuul
+	12 Crimson Curator
+	12 Iron Ballista
+	12 Portal Pioneer
+	12 Black Rose Spy
+	12 Vastayan Disciple
+	12 Wuju Disciple
+	12 Imperial Demolitionist
+	12 The Wings and the Wave
+	12 Reckless Trifarian
+[wildcard(1)]
+	6 Twin Disciplines
+	6 Tornado Warrior
+	6 Legion Veteran
+	6 Rally the Legion
+	6 Jeweled Protector
+	6 Windfarer Hatchling
+	6 Blossoming Blade
+	6 Kinkou Lifeblade
+	6 Bahrl Jay
+	6 The Empyrean
+	6 Spirit's Refuge
+	6 Path of Most Resistance
+	6 Steel Tempest
+	6 Black Rose Pigeons
+	6 Fae Bladetwirler
+	6 Rivershaper
+	6 Spirit of Wuju
+	6 Claws of the Dragon
+	6 Royal Shimmerwing
+	6 Gruesome Theatre
+	6 Will of Ionia
+	6 Moral Support
+	6 Deny
+	6 Manasoul Student
+	6 Whispered Words
+	6 Prancing Sea Spirits
+	6 Navori Conspirator
+	6 Basilisk Rider
+	6 Legion Rearguard
+	6 Trifarian Gloryseeker
+	6 House Spider
+	6 Incisive Tactician
+	6 Armored Tuskrider
+	6 Noxian Guillotine
+	6 Twice Slain, Thrice Born
+	6 LeBlanc's Guile
+	6 For Glory!
+	6 Strength in Strength
+	6 Elegant Edge
+	6 Solemn Stagehand
+	6 Harsh Winds
+	6 Shrieking Spinner
+	6 Crowd Favorite
+	6 Trifarian Shieldbreaker
+	6 Brutal Skirmish
+	6 Legion Grenadier
+	6 Blazing Crescendo
+	6 Legionary Charge
+	6 Facebreaker
+	6 Navori Bladescout
+	6 Greenglade Lookout
+	6 Inspiring Mentor
+	6 Bout Security
+	6 Greenglade Duo
+	6 Pit Professional
+	6 Guardian Tree
+	6 Show Stopper
+	6 Strength in Forgetting
+	6 Deadly Dance
+	6 Spirit Tree's Guidance
+	6 Greenglade Elder
+	6 The Mourned
+	6 Shadowtech Mech
+	6 Noxian Battering Ram
+	6 Noxian Tellstones
+	6 Legion-Issued Handaxe
+	6 Ionian Tellstones
+	6 Heart of the Tree
+	6 Citybreaker
+	6 Hirana Monastery
+	6 Encroaching Battlefront
+	6 Conquered Kingdom
+	6 Weh'le Market
+	6 Spellbound Coastline
+	6 Noxtorra Gateway
+	6 Dalamor Plain
+	6 Azure Farms
+	6 Sion Memorial
+	6 Reckoner's Arena
+	6 Temple of Thanjuul
+	6 Crimson Curator
+	6 Iron Ballista
+	6 Portal Pioneer
+	6 Black Rose Spy
+	6 Vastayan Disciple
+	6 Wuju Disciple
+	6 Imperial Demolitionist
+	6 The Wings and the Wave
+	6 Reckless Trifarian

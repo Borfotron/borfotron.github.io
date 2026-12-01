@@ -1,0 +1,1700 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>IOIC</name>
+			<longname>Invasion of Ionia Commons</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-11-30</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Twin Disciplines</name>
+			<text>Choose one — 
+• Destroy target creature with power 4 or greater.
+• Target creature you control gets +2/+3 until end of turn.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/0.png" num="12">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Tornado Warrior</name>
+			<text>Sneak {1}{GW} (You may cast this spell for {1}{GW} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
+Vigilance
+When this creature enters, if a creature left the battlefield without dying this turn, put a +1.+1 counter on it.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/1.png" num="70">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Yordle Ninja</type>
+				<maintype>Creature</maintype>
+				<manacost>1G/W</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Legion Veteran</name>
+			<text>{W}, Exile this card from your graveyard: Recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/2.png" num="8">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Rally the Legion</name>
+			<text>Create a 1/1 white Human Soldier creature token. If this card was cast from a graveyard, put two +1/+1 counters on up to one target Soldier you control.
+Flashback {3}{RW} (You may cast this card from your graveyard for its flashback cost. Then exile it.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/3.png" num="68">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>R/W</manacost>
+				<cmc>1</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Jeweled Protector</name>
+			<text>Flying
+When this creature enters, return target creature card with mana value 3 or less from your graveyard to your hand.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/4.png" num="6">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cat</type>
+				<maintype>Creature</maintype>
+				<manacost>4W</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Windfarer Hatchling</name>
+			<text>Flying
+When this creature enters or leaves the battlefield, surveil 1.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/5.png" num="71">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Otter Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>W/U</manacost>
+				<cmc>1</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Blossoming Blade</name>
+			<text>Vigilance
+When this creature enters, surveil 1.
+Whenever one or more cards leave your graveyard, this creature gets +1/+1 until end of turn.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/6.png" num="3">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Kinkou Lifeblade</name>
+			<text>Sneak {2}{W} (You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
+Lifelink
+Whenever a creature you control leaves the battlefield without dying, this creature gets +1/+1 until end of turn.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/7.png" num="7">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Ninja</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bahrl Jay</name>
+			<text>Flying
+When this creature enters, choose one — 
+• Return another target permanent you control to its owner&apos;s hand.
+• Exile up to one target card from a graveyard. You gain 2 life.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/8.png" num="2">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Empyrean</name>
+			<text>Flying
+When this creature enters, create two 1/1 white Ninja creature tokens with &quot;This creature can&apos;t be blocked if it hasn&apos;t dealt damage yet.&quot;
+Basic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/9.png" num="4">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>4WW</manacost>
+				<cmc>6</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Spirit&apos;s Refuge</name>
+			<text>Return target creature card with mana value 3 or less from your graveyard to the battlefield tapped with an additional +1/+1 counter on it.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/10.png" num="10">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Path of Most Resistance</name>
+			<text>When this enchantment enters, exile up to two target creatures controlled by different players until this enchantment leaves the battlefield. If a creature you control was exiled this way, return it to the battlefield under its owner&apos;s control at the beginning of the next end step.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/11.png" num="9">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Steel Tempest</name>
+			<text>This spell costs {2} less to cast if it targets a tapped creature.
+Exile target nonland permanent.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/12.png" num="11">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>4W</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Black Rose Pigeons</name>
+			<text>Flying
+As long as you&apos;ve drawn two or more cards this turn, this creature gets +1/+0.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/13.png" num="63">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>2U/B</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fae Bladetwirler</name>
+			<text>Vigilance
+Whenever a creature leaves the battlefield without dying during your turn, put a +1/+1 counter on this creature. This ability triggers only once each turn.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/14.png" num="16">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Yordle Ninja</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Rivershaper</name>
+			<text>Prowess
+When this creature enters, draw a card.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/15.png" num="22">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Fish Sorcerer</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Spirit of Wuju</name>
+			<text>Vigilance
+Your spirit realm costs {1} less to cast.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/16.png" num="69">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>3G/U</manacost>
+				<cmc>4</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Claws of the Dragon</name>
+			<text>When this creature enters, return target instant card, sorcery card, or card with Tactical from your graveyard to your hand.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/17.png" num="64">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Monk</type>
+				<maintype>Creature</maintype>
+				<manacost>4U/R</manacost>
+				<cmc>5</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Royal Shimmerwing</name>
+			<text>Flash
+Flying, vigilance
+When this creature enters, untap target creature you control. Surveil 1.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/18.png" num="23">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Gruesome Theatre</name>
+			<text>The owner of target creature puts it into their library fourth from the top or on the bottom.
+Basic landcycling {2}</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/19.png" num="17">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3UU</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Will of Ionia</name>
+			<text>Choose one — 
+• Return target creature to its owner&apos;s hand.
+• Target creature gets -5/-0 until end of turn.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/20.png" num="25">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Moral Support</name>
+			<text>Exile target creature you control, then return that card to the battlefield under its owner&apos;s control. The top card of your library enters the spirit realm. (Look at it, then exile it face down. You may pay {7} once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/21.png" num="20">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Deny</name>
+			<text>Choose one — 
+• Counter target spell unless its controller pays {2}.
+• Counter target activated or triggered ability from a nonland source unless its controller pays {2}.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/22.png" num="15">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Manasoul Student</name>
+			<text>Defender
+Whenever you cast a noncreature spell, add {U}. Until end of turn, this creature can attack as though it didn&apos;t have defender. This ability triggers only once each turn.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/23.png" num="19">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Whispered Words</name>
+			<text>Draw two cards. If you cast this spell during your main phase, put a +1/+1 counter on up to one target creature you control.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/24.png" num="24">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Prancing Sea Spirits</name>
+			<text>Flash
+{U}, Discard this card: Up to one target creature gets -2/-0 until end of turn. The top card of your library enters the spirit realm. (Look at them, then exile them face down. You may pay {7} once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/25.png" num="21">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Fish Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>5U</manacost>
+				<cmc>6</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Navori Conspirator</name>
+			<text>Sneak {3}{B} (You may cast this spell for {3}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
+When this creature enters, if the sneak cost was paid, put a +1/+1 counter and a flying counter on up to one target creature.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/26.png" num="32">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Ninja Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Basilisk Rider</name>
+			<text>Deathtouch
+{1}{BG}, Discard this card: Put a +1/+1 counter and a deathtouch counter on target creature you control.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/27.png" num="62">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Basilisk Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>5B/G</manacost>
+				<cmc>6</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Legion Rearguard</name>
+			<text>This creature can&apos;t block unless you control another Soldier.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/28.png" num="31">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Trifarian Gloryseeker</name>
+			<text>When this creature enters, destroy up to one target creature that was dealt damage this turn.
+{2}{B}: Put a +1/+1 counter on this creature.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/29.png" num="35">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>House Spider</name>
+			<text>When this creature enters, mill three cards. When you do, if there are seven or more cards in your graveyard, put a menace counter on target creature you control.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/30.png" num="28">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spider</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Incisive Tactician</name>
+			<text>When this creature enters, each opponent discards a card. Recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/31.png" num="29">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Armored Tuskrider</name>
+			<text>Menace
+Whenever this creature enters or attacks, surveil 2.
+Basic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/32.png" num="26">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elephant Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>5B</manacost>
+				<cmc>6</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Noxian Guillotine</name>
+			<text>Destroy target creature. Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/33.png" num="33">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Twice Slain, Thrice Born</name>
+			<text>Until end of turn, target creature gets +2/+0 and gains &quot;When this creature dies, return it to the battlefield under its owner&apos;s control with your choice of a +1/+1 counter or menace counter on it.&quot;</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/34.png" num="36">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>LeBlanc&apos;s Guile</name>
+			<text>Surveil 1, then recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.)
+Flashback {2}{B} (You may cast this card from your graveyard for its flashback cost. Then exile it.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/35.png" num="30">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>For Glory!</name>
+			<text>Return up to two target creature cards from your graveyard to your hand. If a Soldier was returned this way, each opponent loses 2 life.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/36.png" num="27">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Strength in Strength</name>
+			<text>As an additional cost to cast this spell, you may sacrifice a creature, discard a creature card, or pay {3}.
+Destroy target creature.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/37.png" num="34">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Elegant Edge</name>
+			<text>Menace
+At the beginning of combat on your turn, this creature gets +1/+1 until end of turn for each creature you control with power 4 or greater.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/38.png" num="41">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Mercenary</type>
+				<maintype>Creature</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Solemn Stagehand</name>
+			<text>This creature has first strike during your turn.
+Whenever you cast your first noncreature spell each turn, put a +1/+1 counter on this creature.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/39.png" num="48">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Harsh Winds</name>
+			<text>Enchant creature
+When this Aura enters, tap enchanted creature.
+Enchanted creature doesn&apos;t untap during its controller&apos;s untap step, and its activated abilities can&apos;t be activated.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/40.png" num="18">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Shrieking Spinner</name>
+			<text>Reach, prowess</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/41.png" num="47">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spider</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Crowd Favorite</name>
+			<text>Trample
+This creature enters with a +1/+1 counter on it for each other creature you control.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/42.png" num="40">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Trifarian Shieldbreaker</name>
+			<text>Haste, menace
+Basic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/43.png" num="49">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>4RR</manacost>
+				<cmc>6</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>6/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Brutal Skirmish</name>
+			<text>Choose one — 
+• Brutal Skirmish deals 2 damage to target creature.
+• Destroy target artifact.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/44.png" num="39">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Legion Grenadier</name>
+			<text>Haste
+When this creature dies, it deals 1 damage to any target.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/45.png" num="66">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>1B/R</manacost>
+				<cmc>2</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Blazing Crescendo</name>
+			<text>Target creature gets +3/+1 until end of turn.
+Exile the top card of your library. Until the end of your next turn, you may play that card.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/46.png" num="38">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Legionary Charge</name>
+			<text>Draw a card. If this spell was cast from a graveyard, draw two cards instead.
+Flashback—{1}{R}{R}, Discard a card. (You may cast this card from your graveyard for its flashback cost. Then exile it.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/47.png" num="45">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Facebreaker</name>
+			<text>Kicker {2}{R} (You may pay an additional {2}{R} as you cast this spell.)
+Facebreaker deals 3 damage to target creature. If this spell was kicked, it deals 6 damage to that creature instead.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/48.png" num="42">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Navori Bladescout</name>
+			<text>This creature can&apos;t be blocked as long as it hasn&apos;t dealt damage.
+Whenever this creature deals combat damage to a player, the top card of your library enters the spirit realm. (Look at it, then exile it face down. You may pay {7} once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/49.png" num="56">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Yordle Ninja Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Greenglade Lookout</name>
+			<text>When this creature enters, the top card of your library enters the spirit realm. (Look at it, then exile it face down. You may pay {7} once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)
+{T}: Add {G}.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/50.png" num="54">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Yordle Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Inspiring Mentor</name>
+			<text>When this creature enters, create a 1/1 white Ninja creature token with &quot;This creature can&apos;t be blocked if it hasn&apos;t dealt damage yet.&quot;</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/51.png" num="5">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Ninja Monk</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bout Security</name>
+			<text>When this creature enters, if you control a creature with power 4 or greater, draw a card.
+{1}, Sacrifice this creature: Destroy target artifact or enchantment.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/52.png" num="50">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Mercenary</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Greenglade Duo</name>
+			<text>Sneak {3}{G} (You may cast this spell for {3}{G} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
+Whenever this creature deals combat damage to a player, create a 1/1 white Ninja creature token with &quot;This creature can&apos;t be blocked as long as it hasn&apos;t dealt damage.&quot;</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/53.png" num="52">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Yordle Ninja</type>
+				<maintype>Creature</maintype>
+				<manacost>4G</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Pit Professional</name>
+			<text>Trample
+When this creature enters, create a Treasure token.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/54.png" num="67">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>3R/G</manacost>
+				<cmc>4</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Guardian Tree</name>
+			<text>Trample
+Ward—Discard two land cards or pay {2}.
+Basic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/55.png" num="55">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Treefolk Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>4GG</manacost>
+				<cmc>6</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Show Stopper</name>
+			<text>Kicker {4} (You may pay an additional {4} as you cast this spell.)
+Put two +1/+1 counters on target creature you control if this spell was kicked. Then it fights target creature you don&apos;t control.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/56.png" num="58">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Strength in Forgetting</name>
+			<text>Flash
+Enchanted creature gets +2/+3 and has trample.
+When this Aura is put into a graveyard from the battlefield, draw a card.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/57.png" num="60">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Deadly Dance</name>
+			<text>Target creature you control deals damage equal to its power to target creature you don&apos;t control.
+The top card of your library enters the spirit realm. (Look at it, then exile it face down. You may pay 7 once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/58.png" num="51">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Spirit Tree&apos;s Guidance</name>
+			<text>Search your library for a basic land card, put it onto the battlefield tapped, then shuffle. When you search your library this way, put a +1/+1 counter and your choice of a vigilance, reach, or trample counter on target creature you control.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/59.png" num="59">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Greenglade Elder</name>
+			<text>Vigilance
+{4}{G}, Exile this card from your graveyard: Put a +1/+1 counter on each creature you control.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/60.png" num="53">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Ninja</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Mourned</name>
+			<text>Sneak {2} (You may cast this spell for {2} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
+When this creature leaves the battlefield, you gain 2 life.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/61.png" num="1">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Satyr Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Shadowtech Mech</name>
+			<text>Flying
+When this Vehicle enters, create two 1/1 white Ninja creature tokens with &quot;This creature can&apos;t be blocked if it hasn&apos;t dealt damage yet.&quot;
+Crew 2 (Tap any number of creatures you control with total power 2 or more: This Vehicle becomes an artifact creature until end of turn.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/62.png" num="78">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Noxian Battering Ram</name>
+			<text>Vigilance, trample
+Whenever you attack, recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.)
+Crew 4 (Tap any number of creatures you control with total power 4 or more: This Vehicle becomes an artifact creature until end of turn.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/63.png" num="76">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>6</manacost>
+				<cmc>6</cmc>
+				<pt>7/7</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Noxian Tellstones</name>
+			<text>{1}, {T}, Sacrifice this artifact: Recruit. Activate only as a sorcery. (To recruit, draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.)
+{6}, {T}, Sacrifice this artifact: Destroy target nonland permanent.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/64.png" num="77">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>1</manacost>
+				<cmc>1</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Legion-Issued Handaxe</name>
+			<text>When this Equipment enters, recruit. If a token is created this way, attach this Equipment to it. (To recruit, draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.)
+Equipped creature gets +1/+1.
+Equip {1}</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/65.png" num="75">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Ionian Tellstones</name>
+			<text>When this artifact enters, search your library for a basic land card, put that card into your hand, then shuffle.
+{2}, {T}, Sacrifice this artifact: Draw a card.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/66.png" num="74">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Heart of the Tree</name>
+			<text>{T}: Add one mana of any color.
+{4}: This land becomes a 4/4 Spirit Construct artifact creature until end of turn.
+Whenever you cast your spirit realm, put four +1/+1 counters on this artifact.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/67.png" num="73">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Citybreaker</name>
+			<text>Reach
+{2}: Put target card from your graveyard on the bottom of your library. This Vehicle becomes an artifact creature until end of turn.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/68.png" num="72">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Hirana Monastery</name>
+			<text>This land enters tapped.
+{T}: Add {U} or {R}.
+{4}, {T}, Sacrifice this land: Create a 1/1 white Ninja creature token with &quot;This creature can&apos;t be blocked if it hasn&apos;t dealt damage yet.&quot;</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/69.png" num="83">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Encroaching Battlefront</name>
+			<text>{T}: Add {C}.
+{1}, {T}: Add one mana of any color.
+{6}, {T}, Sacrifice this land: Put two +1/+1 counters on target creature you control. Activate only as a sorcery.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/70.png" num="82">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Conquered Kingdom</name>
+			<text>This land enters tapped.
+{T}: Add {B} or {G}.
+{4}, {T}, Sacrifice this land: Recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/71.png" num="80">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Weh&apos;le Market</name>
+			<text>This land enters tapped.
+{T}: Add {R} or {G}.
+{4}, {T}, Sacrifice this land: Create a 1/1 white Ninja creature token with &quot;This creature can&apos;t be blocked if it hasn&apos;t dealt damage yet.&quot;</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/72.png" num="89">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>RG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Spellbound Coastline</name>
+			<text>This land enters tapped.
+{T}: Add {G} or {U}.
+{4}, {T}, Sacrifice this land: Create a 1/1 white Ninja creature token with &quot;This creature can&apos;t be blocked if it hasn&apos;t dealt damage yet.&quot;</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/73.png" num="87">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Noxtorra Gateway</name>
+			<text>This land enters tapped.
+{T}: Add {W} or {B}.
+{4}, {T}, Sacrifice this land: Recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/74.png" num="84">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Dalamor Plain</name>
+			<text>This land enters tapped.
+{T}: Add {R} or {W}.
+{4}, {T}, Sacrifice this land: Recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/75.png" num="81">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Azure Farms</name>
+			<text>This land enters tapped.
+{T}: Add {W} or {U}.
+{4}, {T}, Sacrifice this land: Create a 1/1 white Ninja creature token with &quot;This creature can&apos;t be blocked if it hasn&apos;t dealt damage yet.&quot;</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/76.png" num="79">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Sion Memorial</name>
+			<text>This land enters tapped.
+{T}: Add {U} or {B}.
+{4}, {T}, Sacrifice this land: Recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/77.png" num="86">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Reckoner&apos;s Arena</name>
+			<text>This land enters tapped.
+{T}: Add {B} or {R}.
+{4}, {T}, Sacrifice this land: Recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/78.png" num="85">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Temple of Thanjuul</name>
+			<text>This land enters tapped.
+{T}: Add {G} or {W}.
+{4}, {T}, Sacrifice this land: Create a 1/1 white Ninja creature token with &quot;This creature can&apos;t be blocked if it hasn&apos;t dealt damage yet.&quot;</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/79.png" num="88">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Crimson Curator</name>
+			<text>When this creature enters, recruit. (Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier creature token.)
+{1}{WB}, Exile a creature card from your graveyard: Put a +1/+1 counter on this creature.</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/80.png" num="65">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>2W/B</manacost>
+				<cmc>3</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Iron Ballista</name>
+			<text>Trample
+When this Vehicle enters, it deals 3 damage to any target.
+Crew 2 (Tap any number of creatures you control with total power 2 or more: This Vehicle becomes an artifact creature until end of turn.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/81.png" num="44">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Portal Pioneer</name>
+			<text>When this creature enters, create a Treasure token. The top card of your library enters the spirit realm. (Look at it, then exile it face down. You may pay {7} once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/82.png" num="57">IOIC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Yordle Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Black Rose Spy</name>
+			<text>Whenever you draw your second card each turn, this creature gets +1/+0 until end of turn and can&apos;t be blocked this turn.
+Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
+---
+(Back): Glean Secrets</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/83_front.png" num="14a">IOIC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Creature — Human Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Glean Secrets</related>
+		</card>
+		<card>
+			<name>Glean Secrets</name>
+			<text>Draw a card.
+---
+(Front): Black Rose Spy</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/83_back.png" num="14b">IOIC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Sorcery — Tactic</type>
+				<maintype>Sorcery</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+			<related attach="transform">Black Rose Spy</related>
+		</card>
+		<card>
+			<name>Vastayan Disciple</name>
+			<text>This creature can&apos;t be blocked by creatures with power 2 or less.
+Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
+---
+(Back): Shimon Wind</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/85_front.png" num="61a">IOIC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Creature — Ape Ninja</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Shimon Wind</related>
+		</card>
+		<card>
+			<name>Shimon Wind</name>
+			<text>Mill three cards, then you may return a permanent card from among them to your hand.
+---
+(Front): Vastayan Disciple</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/85_back.png" num="61b">IOIC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Instant — Tactic</type>
+				<maintype>Instant</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+			<related attach="transform">Vastayan Disciple</related>
+		</card>
+		<card>
+			<name>Wuju Disciple</name>
+			<text>Vigilance
+This creature gets +2/+0 as long as you&apos;ve cast two or more spells this turn.
+Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
+---
+(Back): Preparation</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/87_front.png" num="13a">IOIC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Creature — Rat Ninja Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Preparation</related>
+		</card>
+		<card>
+			<name>Preparation</name>
+			<text>Put a +1/+1 counter on target creature.
+Draw a card.
+---
+(Front): Wuju Disciple</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/87_back.png" num="13b">IOIC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Sorcery — Tactic</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+			<related attach="transform">Wuju Disciple</related>
+		</card>
+		<card>
+			<name>Imperial Demolitionist</name>
+			<text>Whenever you cast your second spell each turn, this creature deals 2 damage to each opponent.
+Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
+---
+(Back): Explosive Setup</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/89_front.png" num="43a">IOIC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Explosive Setup</related>
+		</card>
+		<card>
+			<name>Explosive Setup</name>
+			<text>Exile the top card of your library. You may play it this turn.
+---
+(Front): Imperial Demolitionist</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/89_back.png" num="43b">IOIC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Sorcery — Tactic</type>
+				<maintype>Sorcery</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+			<related attach="transform">Imperial Demolitionist</related>
+		</card>
+		<card>
+			<name>The Wings and the Wave</name>
+			<text>Flying
+Whenever one or more cards leave your graveyard, put a +1/+1 counter on this creature. This ability triggers only once each turn.
+Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
+---
+(Back): First or Last</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/91_front.png" num="37a">IOIC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Creature — Bird Frog Sorcerer</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">First or Last</related>
+		</card>
+		<card>
+			<name>First or Last</name>
+			<text>Choose one — 
+• Return target creature card from your graveyard to your hand.
+• You may exile target creature card from your graveyard. If you do, draw a card.
+---
+(Front): The Wings and the Wave</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/91_back.png" num="37b">IOIC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Sorcery — Tactic</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+			<related attach="transform">The Wings and the Wave</related>
+		</card>
+		<card>
+			<name>Reckless Trifarian</name>
+			<text>Whenever this creature attacks, creatures you control get +1/+0 until end of turn.
+Tactical (When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)
+---
+(Back): Elixir of Wrath</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/93_front.png" num="46a">IOIC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>4R</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Elixir of Wrath</related>
+		</card>
+		<card>
+			<name>Elixir of Wrath</name>
+			<text>Creatures you control get +2/+0 until end of turn. Surveil 1.
+---
+(Front): Reckless Trifarian</text>
+			<set rarity="common" picurl="https://borfotron.github.io/sets/IOIC-files/img/93_back.png" num="46b">IOIC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Sorcery — Tactic</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+			<related attach="transform">Reckless Trifarian</related>
+		</card>
+	</cards>
+</cockatrice_carddatabase>
