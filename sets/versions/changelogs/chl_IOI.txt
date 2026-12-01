@@ -1,4 +1,265 @@
-﻿VERSION 4 CHANGELOG
+﻿VERSION 5 CHANGELOG
+====================
+
+The Mourned added.
+Shadowtech Mech added.
+Noxian Battering Ram added.
+Noxian Tellstones added.
+Legion-Issued Handaxe added.
+Ionian Tellstones added.
+Heart of the Tree added.
+Citybreaker added.
+Hirana Monastery added.
+Encroaching Battlefront added.
+Conquered Kingdom added.
+Weh'le Market added.
+Spellbound Coastline added.
+Noxtorra Gateway added.
+Dalamor Plain added.
+Azure Farms added.
+Sion Memorial added.
+Reckoner's Arena added.
+Temple of Thanjuul added.
+Trusty Adnere added.
+The Darkin Ballista added.
+
+Forest removed.
+Island removed.
+Mountain removed.
+Plains removed.
+Swamp removed.
+Wastes removed.
+AHRI removed.
+
+Twin Disciplines
+rules_text: Choose one — 
+• Destroy target creature with power 4 or greater.
+• Surveil 1, then draw a card. [i](To surveil 1, look at the top card of your library. You may put it into your graveyard.)[/i] => Choose one — 
+• Destroy target creature with power 4 or greater.
+• Target creature you control gets +2/+3 until end of turn.
+
+Tornado Warrior
+rules_text: Sneak {1}{GW} [i](You may cast this spell for {1}{GW} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+Vigilance
+This creature enters with a +1/+1 counter on it if it was cast for its sneak cost. => Sneak {1}{GW} [i](You may cast this spell for {1}{GW} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+Vigilance
+When this creature enters, if a creature left the battlefield without dying this turn, put a +1.+1 counter on it.
+
+Rally the Legion
+rules_text: Create a 1/1 white Human Soldier creature token.
+Flashback {1}{RW} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i] => Create a 1/1 white Human Soldier creature token. If this card was cast from a graveyard, put two +1/+1 counters on up to one target Soldier you control.
+Flashback {3}{RW} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i]
+
+Spirit's Refuge
+rules_text: Choose one — 
+• Put two +1/+1 counters on target creature you control. It gains lifelink and indestructible until end of turn.
+• Return target creature card with mana value 3 or less from your graveyard to the battlefield with an additional +1/+1 counter on it. => Return target creature card with mana value 3 or less from your graveyard to the battlefield tapped with an additional +1/+1 counter on it.
+
+Spirit of Wuju
+rules_text: When this creature enters, the top two cards of your library enter the spirit realm. [i](Look at them, then exile them face down. You may pay {7} once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)[/i] => Vigilance
+Your spirit realm costs {1} less to cast.
+
+Prancing Sea Spirits
+rules_text: Flash
+{1}{U}, Discard this card: Up to one target creature gets -2/-0 until end of turn. The top two cards of your library enter the spirit realm. [i](Look at them, then exile them face down. You may pay {7} once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)[/i] => Flash
+{U}, Discard this card: Up to one target creature gets -2/-0 until end of turn. The top card of your library enters the spirit realm. [i](Look at them, then exile them face down. You may pay {7} once a turn as a sorcery to play any number of cards in your spirit realm without paying their mana costs.)[/i]
+
+Harsh Winds
+
+Brutal Skirmish
+
+Legion Grenadier
+rules_text: Haste
+When this creature dies, choose one — 
+• Discard a card, then draw a card.
+• It deals 1 damage to any target. => Haste
+When this creature dies, it deals 1 damage to any target.
+
+Strength in Forgetting
+rules_text: Flash
+When this Aura enters, untap enchanted creature. It gains indestructible until end of turn.
+Enchanted creature gets +2/+3 and has trample. => Flash
+Enchanted creature gets +2/+3 and has trample.
+When this Aura is put into a graveyard from the battlefield, draw a card.
+
+Kinkou Student
+
+Crimson Curator
+
+Ionian Hookmaster
+
+Solitary Monk
+
+Sai'nen Thousand-Tailed
+
+Shadow Assassin
+
+Legion Saboteur
+
+Hapless Aristocrat
+rules_text: When this creature leaves the battlefield or your graveyard, create a 2/1 black Spider creature token with reach. => When Hapless Aristocrat leaves the battlefield or your graveyard, create a 2/1 black Spider creature token with reach.
+
+Arachnoid Host
+
+Great Hammers
+
+Reckoner Training
+
+Arena Battlecaster
+
+Trifarian Hopeful
+
+Iron Ballista
+
+Legion Marauder
+
+Horns of the Dragon
+
+Swain's Vision
+
+Portal Pioneer
+
+Scaled Snapper
+
+Greenglade Caretaker
+
+Eye of the Dragon
+
+Cloud Drinker
+
+Shadows of the Past
+
+Kinkou Wayfinder
+
+Shadow Apprentice
+
+Windsinger
+
+Legion General
+
+Scales of the Dragon
+
+Rugged Recruiter
+
+Silent Shadowseer
+
+Thorn of the Rose
+
+Navori Highwaymen
+
+Master Bingwen, the Sieve
+
+All-Seeing Oracle
+
+Bard's Intervention
+
+Beguiling Cobra
+
+Dancing Droplet
+
+Death Mark
+
+Trifarian Assessor
+
+Sion, Undead Juggernaut
+
+Grand Reckoning
+type: Instant => Sorcery
+rules_text: Grand Reckoning deals 2 damage to each creature. If you control a creature with power 4 or greater, it deals 4 damage to each creature instead. => Grand Reckoning deals 2 damage to each creature. If you control a creature with power 4 or greater, it deals 2 damage to each creature you don't control instead.
+
+Riven, the Exile
+
+Ivern, the Green Father
+
+Draven, Glorious Executioner
+
+Akali, Rogue Assassin
+
+Lissandra, the Last Iceborn
+
+Khada Jhin, the Virtuoso
+
+Irelia, the Defiant Blade
+
+Enraged Firespitter
+
+Bard, the Wandering Caretaker
+rules_text: As a loyalty ability of Bard resolves, you may exile target creature. Return that card to the battlefield under its owner's control at the beginning of the next end step.
+[+1]: Create a 1/1 white Spirit creature token named Meep with flying and “When this creature leaves the battlefield, draw a card.”
+[-1]: Bard phases out. [i](Treat it and anything attached to it as though they don't exist until its controller's next turn.)[/i]
+[-3]: Until end of turn, if a permanent entering or leaving the battlefield causes an ability of a permanent you control to trigger, that ability triggers an additional time. => Whenever a loyalty ability of Bard resolves, you may exile target creature. Return that card to the battlefield under its owner's control at the beginning of the next end step.
+[+1]: Create a 1/1 white Spirit creature token with flying and “When this creature leaves the battlefield, draw a card.”
+[-1]: Bard phases out.
+[-3]: Until end of turn, if a permanent entering or leaving the battlefield causes an ability of a permanent you control to trigger, that ability triggers an additional time.
+special_text: As a loyalty ability of Bard resolves, you may exile target creature. Return that card to the battlefield under its owner's control at the beginning of the next end step.
+[+1]: Create a 1/1 white Spirit creature token named Meep with flying and “When this creature leaves the battlefield, draw a card.”
+[-1]: Bard phases out. [i](Treat it and anything attached to it as though they don't exist until its controller's next turn.)[/i]
+[-3]: Until end of turn, if a permanent entering or leaving the battlefield causes an ability of a permanent you control to trigger, that ability triggers an additional time. => Whenever a loyalty ability of Bard resolves, you may exile target creature. Return that card to the battlefield under its owner's control at the beginning of the next end step.
+[+1]: Create a 1/1 white Spirit creature token with flying and “When this creature leaves the battlefield, draw a card.”
+[-1]: Bard phases out.
+[-3]: Until end of turn, if a permanent entering or leaving the battlefield causes an ability of a permanent you control to trigger, that ability triggers an additional time.
+
+Usan, Kinkou Heir
+
+Invasion of Ionia
+
+Yasuo, the Unforgiven
+rules_text: First strike
+When Yasuo enters, return up to one target creature to its owner's hand.
+If a creature an opponent controls would be returned to its owner's hand, instead Yasuo deals damage equal to his power to that creature. => First strike
+When Yasuo enters, return up to one target creature to its owner's hand.
+If a creature an opponent controls would be returned to its owner's hand, you may have Yasuo deal damage equal to his power to that creature instead.
+
+Darius, Hand of Noxus
+
+Shen, the Eye of Twilight
+
+Annie, Burning Child
+
+Sahn-Uzal, Warlord
+
+Zed, Master of Shadows
+
+Tail of the Dragon
+
+Black Rose Spy
+
+Lee Sin, the Blind Monk
+
+Minah Swiftfoot
+rules_text: First strike
+When Minah is put into exile, you may cast her Tactic. [i](You still pay its costs.)[/i]
+Tactical [i](When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)[/i] => When Minah enters, return up to two target nonland permanents to their owner's hands.
+Tactical [i](When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)[/i]
+
+Vastayan Disciple
+
+Wuju Disciple
+
+Imperial Demolitionist
+rules_text: Formation [i](Whenever you cast your second spell each turn, you may activate one of this creature's abilities without paying its costs.)[/i]
+{4}{R}: This creature deals 2 damage to each opponent.
+Tactical [i](When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)[/i] => Whenever you cast your second spell each turn, this creature deals 2 damage to each opponent.
+Tactical [i](When this creature dies, exile it from your graveyard. You may cast its Tactic from exile on a later turn.)[/i]
+
+Lady Elise
+
+Sett, the Boss
+
+LeBlanc, the Deceiver
+
+The Darkin Fan
+
+The Wings and the Wave
+
+Precious Pet
+
+Fallen Rider
+
+Reckless Trifarian
+
+
+VERSION 4 CHANGELOG
 ====================
 
 No changes.
